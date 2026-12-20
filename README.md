@@ -16,4 +16,5 @@ La salida queda en `libro/_build/html`. Cada cambio en `main` se publica automá
 ## Estructura
 
 - `libro/`: capítulos (`01_…` a `18_…`), configuración, bibliografía e imágenes.
-- `libro/figuras/`: scripts que generan las figuras (`figuras.py`) y datos del Valle de Aburrá tomados de la Tabla 1 de Aristizábal et al. (2005).
+- `libro/figuras/`: scripts que generan las figuras (`figuras.py`, `figuras2.py`, `figuras3.py`) y datos del Valle de Aburrá tomados de la Tabla 1 de Aristizábal et al. (2005).
+- `libro/images/web/`: fotografías y figuras de Wikimedia Commons con licencia Creative Commons; autor y licencia en cada pie de figura.

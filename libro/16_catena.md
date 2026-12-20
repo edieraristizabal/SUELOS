@@ -2,15 +2,21 @@
 
 Los suelos de una ladera no son individuos independientes. El agua, los solutos, los coloides y el sedimento que salen de una posición entran en otra, de modo que la ladera funciona como un sistema de transferencia. Ese es el contenido del concepto de catena.
 
+El capítulo presenta el concepto, la geometría de la ladera, los flujos que la conectan, los tipos de balance, el efecto del clima, el caso tropical y el método de estudio.
+
 ## Origen y alcance del concepto
 
 {cite:t}`milne1935` introdujo en África oriental el término **catena** (cadena, en latín) para designar una sucesión de suelos distintos que se repite a lo largo de las laderas y que la cartografía debía representar como una unidad. Desde el principio admitió dos situaciones: una ladera sobre una sola roca, donde las diferencias se deben al drenaje y al transporte, y una ladera que atraviesa formaciones distintas. El término **toposecuencia** se usa con frecuencia como sinónimo, aunque en sentido estricto designa la secuencia en la que solo varía el relieve.
+
+La idea central es que las propiedades de un punto dependen de lo que ocurre aguas arriba y, en menor medida, aguas abajo, a través del nivel de base de la ladera. Eso contradice el tratamiento de cada perfil como una columna vertical independiente, supuesto implícito en muchos balances de masa. El concepto se extendió después de la cartografía a la geoquímica y la hidrología de laderas.
 
 ## Geometría de la ladera
 
 ### Posiciones elementales
 
 La descripción más extendida divide la ladera en **cima** (*summit*), **hombro** (*shoulder*), **pendiente media** (*backslope*), **pie** (*footslope*) y **base** (*toeslope*). El hombro es convexo y exporta; el pie es cóncavo y acumula.
+
+Cada posición combina una pendiente, una curvatura y un balance de materia. En la cima plana el flujo es vertical; en el hombro la convexidad diverge el agua y la erosión supera al aporte; en la pendiente media el transporte es máximo y el balance de sólidos tiende a ser neutro; en el pie la concavidad reduce la pendiente y el material se deposita; en la base el nivel freático está cerca de la superficie.
 
 ### El modelo de nueve unidades
 
@@ -23,9 +29,13 @@ La descripción más extendida divide la ladera en **cima** (*summit*), **hombro
 Modelo de nueve unidades de la superficie del terreno, redibujado de forma simplificada a partir del concepto de {cite:t}`dalrymple1968`.
 ```
 
+Su valor práctico es obligar a preguntar qué proceso domina cada tramo: infiltración y lavado vertical, lixiviación lateral, reptación, caída, transporte en masa, depósito coluvial, depósito aluvial o erosión de la orilla. En laderas andinas, con quiebres múltiples y depósitos de movimientos en masa, es frecuente encontrar varias secuencias anidadas.
+
 ### Curvatura y convergencia
 
 La posición a lo largo del perfil no basta. La **curvatura en planta** decide si el agua converge (hondonadas) o diverge (espolones), y con ello la humedad, el espesor del suelo y el potencial redox. Los índices derivados de modelos de elevación, como el índice topográfico de humedad $\ln(a/\tan\beta)$, donde $a$ es el área drenada por unidad de contorno y $\beta$ la pendiente, resumen esa convergencia.
+
+En el índice de humedad, valores altos corresponden a áreas de gran aporte y poca pendiente, donde se esperan suelos más profundos, saturados y ricos en materia orgánica. El índice supone que el gradiente hidráulico sigue la topografía y que la transmisividad es uniforme, hipótesis que falla cuando el saprolito o la roca fracturada conducen agua en direcciones propias; las observaciones de piezómetros son entonces imprescindibles.
 
 ## Procesos que conectan la ladera
 
@@ -100,13 +110,19 @@ Catena idealizada en una ladera tropical húmeda.
 
 El paso rojo–amarillo–gris refleja el aumento del tiempo de saturación. La hematita desaparece primero hacia abajo, porque su formación requiere baja actividad de agua y su disolución se favorece con materia orgánica y humedad; domina entonces la goethita, a veces con más sustitución de Al; finalmente el Fe se reduce y se exporta. En la alta Amazonia esta transición, de Acrisoles plínticos a Plinthosoles y Gleysoles, se acompaña de exportación lateral de hierro con las aguas altas y de su fijación como plintita nodular al descender el nivel freático {cite:p}`fritsch2006`.
 
+La secuencia de color es una herramienta de campo para inferir el régimen hídrico, con dos precauciones. Un color gris puede heredarse de la roca o de un depósito, y el enrojecimiento puede ser antiguo en un suelo que hoy permanece saturado. Las reacciones rápidas de campo para Fe²⁺ y las mediciones de nivel freático en la época de lluvias confirman si el proceso es actual.
+
 ### Acumulaciones ferruginosas de pie de ladera
 
 No toda coraza es relicta de una cima. En el sur de Camerún, bajo selva, hay ferricretas en formación en la base de las laderas, por encima del nivel freático medio {cite:p}`temgoua2023`.
 
+La fuente del Fe es la ladera situada encima, desde la que llega en forma reducida o complejada; la precipitación ocurre donde el agua aflora o el nivel oscila. La consecuencia para el balance de masa es un τ positivo de Fe en el pie y negativo arriba, ejemplo de catena de acumulación para ese elemento y, a la vez, de lixiviación para los cationes básicos.
+
 ### El papel de la biota
 
 La vegetación puede contrarrestar el gradiente de lavado al reciclar sílice hacia la superficie y mantener caolinita donde la química inorgánica predeciría gibbsita {cite:p}`lucas1993`. Termitas y hormigas elevan material fino, contribuyen a las líneas de piedra y homogeneizan los horizontes superiores.
+
+La fauna del suelo actúa además de forma distinta según la posición, porque depende del drenaje: las termitas evitan los fondos saturados, y sus montículos concentran arcilla y bases en las posiciones altas. La caída de árboles en pendientes fuertes es un mecanismo de transporte y mezcla difícil de distinguir de la reptación en el registro final.
 
 ## Balance de masa en laderas
 
@@ -128,6 +144,10 @@ La velocidad de erosión fija cuánto puede diferenciarse una catena: si es muy 
 6. **Analizar** con los mismos métodos: granulometría, difracción, extracciones de Fe (ditionito y oxalato), elementos mayores y Zr, densidad aparente.
 7. **Calcular** τ por posición respecto a la misma roca y comprobar la constancia de Ti/Zr antes de atribuir diferencias a la química.
 
+La posición de los puntos debe fijarse según los cambios de forma y no a distancias iguales, y conviene replicar la transecta en laderas vecinas para separar la variabilidad local del patrón sistemático. La topografía LiDAR o de dron permite calcular curvaturas e índices antes de ir a campo y diseñar el muestreo.
+
 ## Aplicaciones
 
 En **cartografía**, la catena es la base de la predicción de suelos a partir de atributos del terreno. En **amenaza por movimientos en masa**, localiza dónde converge el agua, dónde hay coluviones sobre saprolito y dónde los contrastes de permeabilidad generan presiones de poro. En **hidrología**, explica por qué la escorrentía por saturación nace en las posiciones bajas. En **exploración geoquímica**, indica cómo se dispersan lateralmente los elementos desde una mineralización.
+
+En los modelos físicos de estabilidad de laderas, la catena aporta la distribución espacial de espesor, conductividad y resistencia que suele suponerse uniforme. Asignar parámetros por posición topográfica y material, y no solo por unidad geológica, es una mejora de bajo costo cuando se dispone de unas pocas transectas bien descritas.

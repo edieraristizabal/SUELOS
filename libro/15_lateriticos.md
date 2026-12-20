@@ -2,6 +2,8 @@
 
 Las lateritas son los productos más evolucionados de la meteorización y algunos de los materiales más antiguos expuestos en los continentes. Forman suelos, corazas que sostienen mesetas y yacimientos de Al, Fe, Ni, Co, Mn, Au y elementos de tierras raras.
 
+Este capítulo precisa la terminología, explica la desilicificación y la redistribución del hierro, describe el perfil, separa los controles del Fe y el Al, discute cómo se fechan y cuánto tardan, y cierra con los depósitos de níquel y las implicaciones geotécnicas.
+
 ## Terminología
 
 El término **laterita** se ha usado para cosas tan distintas que conviene precisar.
@@ -23,6 +25,8 @@ El término **laterita** se ha usado para cosas tan distintas que conviene preci
 
 La **ferralitización** combina hidrólisis intensa, **desilicificación** y acumulación residual durante 10⁵ a 10⁷ años. Exige calor, excedente de agua, drenaje al menos estacional y una superficie que se erosione más despacio de lo que avanza la meteorización.
 
+El balance de agua es el motor. Cada litro que atraviesa el perfil exporta unos pocos miligramos de sílice, de modo que disolver los silicatos de varios metros de roca requiere el paso acumulado de una columna de agua enorme. Con una infiltración de centenares de milímetros al año, eso significa tiempos de cientos de miles a millones de años. Esta aritmética explica que las lateritas maduras se asocien a superficies antiguas y que el clima actual de un sitio no baste para predecir su presencia.
+
 ### La desilicificación paso a paso
 
 $$\mathrm{2\,KAlSi_3O_8 + 2H^+ + 9H_2O \rightarrow Al_2Si_2O_5(OH)_4 + 2K^+ + 4H_4SiO_4}$$
@@ -30,13 +34,19 @@ $$\mathrm{Al_2Si_2O_5(OH)_4 + 5H_2O \rightarrow 2\,Al(OH)_3 + 2\,H_4SiO_4}$$
 
 La segunda reacción solo avanza si la actividad de H₄SiO₄ permanece por debajo del equilibrio caolinita–gibbsita, del orden de 10⁻⁵ a 10⁻⁴ mol/L a 25 °C según las constantes adoptadas. Por eso la gibbsita abunda en posiciones muy bien drenadas y la caolinita donde el agua se demora.
 
+El paso de caolinita a gibbsita reduce además el volumen sólido y crea porosidad, lo que favorece el drenaje y refuerza la propia desilicificación. La reacción inversa (resilicificación) ocurre cuando agua rica en sílice invade material gibbsítico, por ascenso del nivel freático o aporte lateral, y genera caolinita secundaria dentro de bauxitas y corazas.
+
 ### La vegetación frena la desilicificación
 
 La geoquímica inorgánica no basta. En la Amazonia central, la caolinita se mantiene en los horizontes superiores, por encima de materiales gibbsíticos, porque la selva recicla sílice: las raíces la extraen en profundidad y la hojarasca la devuelve a la superficie, donde alimenta la resilicificación {cite:p}`lucas1993`. Es un ejemplo de cómo la biota invierte el gradiente que predeciría un lavado descendente.
 
+La sílice biológica circula en forma de fitolitos, mucho más solubles que el cuarzo. El flujo anual que las plantas devuelven al suelo puede ser comparable o superior al que exporta el drenaje, de modo que la deforestación interrumpe el reciclaje y puede alterar el equilibrio mineral en la parte superior del perfil a escala de siglos.
+
 ### Enriquecimiento relativo y absoluto
 
 El enriquecimiento en Fe o Al tiene dos componentes: **relativo**, porque otros elementos salen, y **absoluto**, porque Fe o Al llegan desde otra parte del perfil o de la ladera. Se separan con el factor τ respecto a un elemento inmóvil ({doc}`capítulo 10 <10_indices>`): τ_Fe ≈ 0 indica acumulación puramente residual; τ_Fe > 0, importación. Cabe esperar τ_Fe positivo en zonas de acumulación (moteados densos, corazas de pie de ladera) y negativo en las zonas pálidas.
+
+Como ejemplo, una coraza con el doble de Fe₂O₃ que el saprolito puede haberse formado sin importar un solo átomo de Fe si la masa total se redujo a la mitad. Solo si la concentración crece más que la del Zr hay aporte externo. La distinción decide dónde buscar la fuente: en el mismo perfil, en unidades desaparecidas por erosión o en la ladera situada encima.
 
 ## El perfil
 
@@ -90,6 +100,8 @@ Meteorización en capas concéntricas (de cebolla) conservada en una laterita: l
 
 Si la erosión o el descenso del nivel de base exponen la plintita, esta se seca y endurece. Una coraza formada en una depresión resiste luego más que las laderas vecinas y puede terminar coronando mesetas (**inversión del relieve**). Las superficies escalonadas con corazas de distinta edad son por ello marcadores geomorfológicos de antiguos niveles de base.
 
+La secuencia tiene implicaciones para la cartografía: una coraza en una cima actual puede registrar un antiguo fondo de valle, y los clastos ferruginosos en coluviones aguas abajo indican su desmantelamiento. Para reconstruir la historia se combinan la morfología escalonada, la petrografía de los óxidos y las edades de las distintas generaciones.
+
 ## ¿Hierro o aluminio?
 
 ```{table} Factores que separan ferricretas de bauxitas
@@ -114,6 +126,8 @@ La distribución de goethita, hematita y caolinita no depende solo de la composi
 $$\mathrm{2\,\alpha\text{-}FeOOH \rightleftharpoons \alpha\text{-}Fe_2O_3 + H_2O}$$
 
 En poros muy finos el agua capilar tiene actividad menor que 1, lo que desplaza este equilibrio hacia la hematita aun en climas húmedos.
+
+Las consecuencias se observan en el perfil: dominio de goethita en la zona moteada profunda y en la cobertura rehidratada, y de hematita en el interior de nódulos y corazas. La sustitución de Al modifica la solubilidad de los óxidos y su respuesta a las extracciones, por lo que debe considerarse al interpretar el Fe extraíble con ditionito.
 
 ## Cronología: fechar la meteorización
 
@@ -143,6 +157,8 @@ En la región de Carajás, los óxidos de Mn supergénicos registran meteorizaci
 
 Tiempo mínimo para formar un espesor dado con las tasas de avance citadas por {cite:t}`nahon2003`, suponiendo tasa constante y sin erosión.
 ```
+
+Las tasas suponen continuidad, pero la formación real es episódica, con pausas climáticas y truncamientos. Comparadas con tasas de erosión de paisajes tectónicamente activos, de 0,1 a más de 1 mm por año, las velocidades de avance del frente lateríticas, del orden de 0,004 a 0,04 mm por año, muestran por qué los mantos gruesos no sobreviven en frentes orogénicos.
 
 ## Lateritas de níquel
 
@@ -180,6 +196,8 @@ Variación química con la profundidad en una laterita sobre serpentinita de Kal
 
 El depósito colombiano de Cerro Matoso, en Montelíbano (Córdoba), desarrollado sobre peridotita, es un ejemplo de referencia cuya mineralogía y geoquímica describen {cite:t}`gleeson2004`. Domina la mena de tipo silicato hidratado de Mg, con sectores que tienen características de tipo óxido: un mismo depósito puede pertenecer a más de una categoría según la parte del perfil.
 
+La lectura de un yacimiento de este tipo aplica todo lo anterior: protolito ultramáfico, pérdida masiva de Mg y Si, concentración residual de Fe, redistribución descendente de Ni y control de las fracturas sobre la geometría de la mena. La variabilidad lateral a pocas decenas de metros obliga a una malla de perforación densa.
+
 ## Propiedades de los suelos lateríticos
 
 Los Ferralsols y materiales afines tienen agregados muy estables cementados por óxidos, alta porosidad en dos escalas (macroporos entre agregados y microporos dentro de ellos), permeabilidad elevada pese a su contenido de arcilla, baja CIC, pH ácido y fuerte fijación de fosfato.
@@ -200,6 +218,10 @@ Los Ferralsols y materiales afines tienen agregados muy estables cementados por 
 
 En el noroccidente y suroriente del valle hay fuerte enriquecimiento en sesquióxidos, con goethita, hematita, hidróxidos de aluminio, caolinita y cuarzo. Algunos materiales granulares o nodulares muestran removilización y reconcentración del hierro y pueden describirse como ferricretas. Entre depósitos de ladera sucesivos hay niveles de nódulos ferruginosos redondeados, interpretados como registro de niveles freáticos fluctuantes en condiciones distintas de las actuales {cite:p}`aristizabal2005`. Esas capas introducen contrastes de permeabilidad, marcan antiguas superficies dentro de la ladera y dan una cronología relativa de los depósitos.
 
+Desde el punto de vista geomorfológico, la presencia de niveles ferruginosos entre depósitos sucesivos indica pausas de estabilidad lo bastante largas para movilizar y reconcentrar hierro. Con los datos disponibles no se les puede asignar edad absoluta, y sería una línea de investigación aplicar (U–Th)/He en óxidos o métodos isotópicos a esos niveles.
+
 ## Valor paleoambiental y sus límites
 
 Lateritas y bauxitas fósiles indican meteorización intensa bajo climas cálidos y húmedos y superficies estables. Su lectura requiere tres cautelas: el **tiempo** puede compensar condiciones menos extremas; una coraza puede formarse por acumulación lateral local y no reflejar un clima regional; y cada generación de minerales debe datarse por separado.
+
+Los isótopos de oxígeno e hidrógeno de caolinitas y óxidos añaden información sobre el agua en la que se formaron, siempre que se conozca la generación muestreada. La reconstrucción más sólida combina petrografía, mineralogía, geocronología por fases y posición geomorfológica.

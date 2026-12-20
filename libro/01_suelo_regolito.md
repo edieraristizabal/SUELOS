@@ -21,6 +21,20 @@ Para la **geomorfología y la geoquímica de la zona crítica**, interesa el con
 | Geoquímica | Sistema agua–mineral reactivo | Frente de meteorización | Roca oxidada a 20 m de profundidad |
 ```
 
+### El suelo como cuerpo natural y como concepto operativo
+
+Ninguna de las definiciones anteriores es «la correcta»: cada una fija un límite inferior distinto porque responde a una pregunta distinta. El pedólogo quiere saber hasta dónde llega la organización producida por la interacción con la atmósfera y la biota; el ingeniero, hasta dónde el material se deforma como un medio granular o cohesivo; el geoquímico, hasta dónde el agua todavía reacciona con minerales fuera del equilibrio. En una ladera tropical esos tres límites pueden estar, respectivamente, a 2 m, 25 m y 60 m de profundidad. Todo informe debería declarar cuál usa.
+
+La pedología describe además unidades tridimensionales. El **pedón** es el volumen mínimo que permite describir todos los horizontes y su variabilidad (del orden de 1 a 10 m² en superficie); el conjunto de pedones semejantes contiguos forma un **polipedón**, unidad que se representa en la cartografía {cite:p}`soilsurvey2022`.
+
+### La zona crítica
+
+El concepto de **zona crítica** integra el volumen que va desde la copa de la vegetación hasta el límite inferior del agua subterránea que circula activamente. Su interés es que trata como un solo sistema procesos que las disciplinas separaban: fotosíntesis y respiración, infiltración, reacciones agua–mineral, fracturamiento, erosión. El suelo es su interfaz más reactiva, pero buena parte del almacenamiento de agua y de la producción de solutos ocurre en el saprolito y la roca fracturada {cite:p}`anderson2013,west2012`.
+
+La escala temporal es parte del concepto. La respiración del suelo responde en horas, la química de los manantiales en días a meses, el inventario de carbono en décadas a milenios y el espesor del regolito en cientos de miles de años. Una medida puntual de solutos describe la meteorización de hoy, mientras que un perfil de elementos integra toda la historia del material desde que cruzó el frente. Cuando ambas estimaciones discrepan, la diferencia no es necesariamente un error: puede indicar un cambio de clima, de vegetación, de erosión o de uso del suelo.
+
+Para el trabajo aplicado, la zona crítica ofrece un esquema de balance. En una cuenca, el agua que entra como lluvia sale por evapotranspiración, escorrentía y recarga; cada trayectoria tiene un tiempo de residencia distinto y, por tanto, una firma química distinta. Las trayectorias superficiales, rápidas, apenas reaccionan; las profundas, lentas, llegan cerca de la saturación. La química de un río es la mezcla ponderada de todas ellas y cambia entre estiaje y crecida.
+
 ## El regolito
 
 El **regolito** es todo el manto de material no consolidado o alterado que recubre la roca fresca, cualquiera que sea su origen. Incluye el suelo pedológico, el saprolito, la roca parcialmente meteorizada y los depósitos transportados (aluviales, coluviales, eólicos, volcánicos, glaciares). En el trópico húmedo puede superar el centenar de metros. En el Valle de Aburrá, los perfiles sobre granitoides alcanzan más de 50 m de suelo residual y saprolito sobre hasta 100 m de roca meteorizada y desintegrada, mientras que sobre rocas ultrabásicas y metamórficas se reportan espesores totales entre 50 y 80 m {cite:p}`aristizabal2005`.
@@ -33,6 +47,30 @@ Relación entre solum, suelo residual, saprolito, roca parcialmente meteorizada 
 ```
 
 La base del regolito recibe el nombre de **frente de meteorización**. No es una superficie plana: sigue fracturas, contactos y zonas de cizalla, y puede dejar **núcleos de roca** (*corestones*) rodeados por material completamente alterado.
+
+### Qué controla el espesor del regolito
+
+El espesor es el resultado de dos frentes: uno inferior que avanza en la roca y uno superior que retira material. Sobre el frente inferior se discuten tres controles, no excluyentes.
+
+```{table} Hipótesis sobre la posición del frente de meteorización
+:name: tab-hipotesis-frente
+
+| Control | Idea central | Predicción |
+|---|---|---|
+| Erosión y suministro (desde arriba) | El frente avanza mientras la erosión retira material; el espesor depende de ambas tasas | Regolito grueso donde la erosión es lenta |
+| Drenaje de la roca fresca (desde abajo) | La roca permanece saturada y protegida hasta que drena hacia los cauces {cite:p}`rempe2014` | Zona alterada más gruesa bajo las divisorias, con forma ligada al espaciamiento de la red de drenaje |
+| Esfuerzos topográficos y tectónicos | El campo de esfuerzos cerca de la superficie abre o cierra fracturas {cite:p}`stclair2015` | El perfil profundo puede reflejar o invertir la topografía según el régimen de compresión |
+```
+
+Las imágenes geofísicas de {cite:t}`stclair2015` en varios sitios muestran que la geometría de la zona de baja velocidad sísmica cambia con la relación entre la compresión tectónica regional y la carga topográfica. La consecuencia práctica es que el espesor de regolito **no puede extrapolarse** de un afloramiento a la ladera vecina sin un modelo del mecanismo.
+
+### Reconocer el frente en campo y en profundidad
+
+La tomografía de resistividad eléctrica distingue saprolito húmedo y arcilloso (baja resistividad) de roca (alta); la sísmica de refracción delimita zonas de velocidad baja, asociadas a porosidad y fracturas; el georradar penetra bien en materiales arenosos y mal en arcillas. Las perforaciones con recuperación de núcleo y los registros de RQD calibran esas imágenes.
+
+Cada método mide una propiedad física, no el grado de meteorización, y la traducción exige calibración. La resistividad depende a la vez de la humedad, la salinidad y el contenido de arcilla, de modo que un saprolito seco puede confundirse con roca. La velocidad sísmica crece de forma bastante regular al bajar la meteorización, pero la refracción supone que la velocidad aumenta con la profundidad y no detecta capas lentas bajo capas rápidas, situación frecuente donde hay núcleos de roca. La sísmica de ondas superficiales y la tomografía ayudan a resolver esa geometría irregular.
+
+En sondeos, conviene registrar metro a metro el grado de meteorización, el porcentaje de recuperación, el RQD, las fracturas con óxidos y la profundidad a la que aparece el primer mineral fresco, el primer óxido en una diaclasa y el nivel freático. Estos tres límites rara vez coinciden. El frente de oxidación suele estar muy por debajo del frente de disolución de la plagioclasa, porque el oxígeno disuelto penetra por las fracturas antes de que la matriz se altere.
 
 ## Saprolito, saprock y suelo residual
 
@@ -74,6 +112,24 @@ Tres advertencias prácticas. Primero, en montaña tropical una fracción grande
 
 El Valle de Aburrá ilustra los dos primeros puntos: sus laderas medias y bajas están cubiertas por depósitos de flujos y deslizamientos de escombros, masivos y mal seleccionados, con matriz limo-arcillosa rojiza, derivados de cuatro conjuntos de roca fuente. La comparación química entre roca fresca, saprolito, bloques y matriz muestra un enriquecimiento progresivo en Al₂O₃, Fe₂O₃ y TiO₂ y una pérdida de CaO, Na₂O, K₂O y SiO₂ {cite:p}`aristizabal2005`.
 
+## Cómo se establece el origen de un material
+
+```{table} Criterios para distinguir material residual de transportado
+:name: tab-criterios-origen
+
+| Criterio | Residual | Transportado |
+|---|---|---|
+| Estructuras de la roca | Vetas, diques y foliación continuos hacia abajo | Interrumpidas o ausentes |
+| Clastos | De la misma litología, en posición original | Litologías mezcladas, orientaciones variadas |
+| Contacto basal | Gradual | Neto, a veces con gravas o paleosuelo |
+| Minerales pesados y relaciones inmóviles (Ti/Zr) | Constantes en profundidad | Saltos bruscos |
+| Granulometría del cuarzo | Semejante a la de la roca | Seleccionada o bimodal |
+```
+
+La relación Ti/Zr es especialmente útil porque ambos elementos se mueven poco: si cambia de forma abrupta, lo más probable es que cambie el material parental y no la meteorización. Debe usarse junto con la observación de campo, ya que en algunas litologías el Ti sí se redistribuye {cite:p}`buss2017`.
+
 ## Síntesis
 
 El suelo pedológico es la parte superior y organizada del regolito. Saprolito y suelo residual son productos in situ que se diferencian por la conservación de la estructura. Antes de interpretar cualquier análisis químico o mineralógico debe establecerse si el material es residual o transportado, porque de ello depende la elección de la roca de referencia.
+
+La definición elegida determina qué se muestrea, contra qué se compara y qué tasa se calcula. Los capítulos siguientes usan *regolito* para todo el manto alterado o no consolidado, *saprolito* para el material in situ con estructura conservada, *suelo residual* para el material in situ sin ella y *solum* para los horizontes A, E y B.

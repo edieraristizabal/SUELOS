@@ -2,6 +2,8 @@
 
 El **perfil** es la sección vertical desde la superficie hasta la roca fresca. Existen dos tradiciones de descripción, complementarias: la pedológica, que subdivide con detalle el metro o los pocos metros superiores, y la de ingeniería geológica, que subdivide todo el regolito según el grado de meteorización y el comportamiento mecánico.
 
+Ninguna de las dos es una versión simplificada de la otra. El mismo metro de material puede ser un horizonte B óxico para el pedólogo y suelo residual de grado VI para el geotecnista; los 30 m subyacentes son un único horizonte C para el primero y, para el segundo, varias zonas con comportamientos muy distintos. Un informe completo de un sitio tropical suele necesitar ambos lenguajes y una tabla de correspondencia explícita.
+
 ## Horizontes según la pedología
 
 ```{figure} images/horizontes.png
@@ -45,6 +47,10 @@ El **solum** es el conjunto A + E + B. En el trópico, el horizonte C es con fre
 
 El color se describe con la notación Munsell. En suelos bien drenados, los tonos rojos (2.5YR a 10R) indican hematita, que pigmenta intensamente aun en pequeña proporción; los pardo-amarillentos (7.5YR a 10YR) indican goethita sin hematita; el negro y pardo oscuro, materia orgánica u óxidos de manganeso; el gris y verdoso, hierro reducido o ausencia de óxidos.
 
+El color debe anotarse en húmedo y, si es posible, también en seco, con su matiz, valor y croma, tanto de la matriz como de los moteados y su abundancia. El **índice de rojez** combina matiz, croma y valor y se correlaciona con la proporción de hematita en suelos bien drenados de una misma región, aunque la relación cambia con la litología y el contenido de materia orgánica {cite:p}`churchman2012`.
+
+Hay que distinguir el color heredado del adquirido. En un saprolito de anfibolita, las bandas rojizas y amarillas reproducen la distribución de minerales ferromagnesianos; en el suelo residual superior la mezcla homogeniza el color. Los moteados grises en una matriz roja indican reducción actual o pasada, y solo medidas del nivel freático o ensayos de campo para Fe²⁺ permiten saber cuál de las dos.
+
 ### Sistemas de clasificación de suelos
 
 Los dos sistemas de uso internacional son *Soil Taxonomy* {cite:p}`soilsurvey2022` y la *World Reference Base* (WRB) {cite:p}`wrb2022`. Ambos se basan en horizontes y propiedades diagnósticas cuantitativas.
@@ -54,7 +60,7 @@ Los dos sistemas de uso internacional son *Soil Taxonomy* {cite:p}`soilsurvey202
 
 | Soil Taxonomy | WRB (aproximado) | Rasgo diagnóstico | Ambiente típico |
 |---|---|---|---|
-| Oxisols | Ferralsols | Horizonte óxico: CIC (pH 7) ≤ 16 cmol₍c₎/kg de arcilla | Superficies antiguas, lavado intenso |
+| Oxisols | Ferralsols | Horizonte óxico: CIC (pH 7) ≤ 16 y CIC efectiva ≤ 12 cmol₍c₎/kg de arcilla | Superficies antiguas, lavado intenso |
 | Ultisols | Acrisols, Alisols | Horizonte argílico o kándico, baja saturación de bases | Laderas húmedas estables |
 | Alfisols | Luvisols, Lixisols | Horizonte argílico, saturación de bases alta | Climas estacionales |
 | Inceptisols | Cambisols | Desarrollo incipiente | Laderas erosionadas |
@@ -67,9 +73,34 @@ Los dos sistemas de uso internacional son *Soil Taxonomy* {cite:p}`soilsurvey202
 
 Las equivalencias son orientativas, porque los límites diagnósticos de ambos sistemas no coinciden.
 
+### Horizontes diagnósticos cuantitativos
+
+Los símbolos de campo (A, B, C) describen; la clasificación exige **criterios medibles**. Estos son los de la WRB 2022 más relevantes en el trópico {cite:p}`wrb2022`.
+
+```{table} Criterios diagnósticos seleccionados de la WRB 2022
+:name: tab-wrb
+
+| Horizonte o propiedad | Criterios principales |
+|---|---|
+| Ferrálico | Textura franco arenosa o más fina con ≥ 8 % de arcilla; CIC (NH₄OAc, pH 7) < 16 cmol₍c₎/kg de arcilla; < 10 % (por conteo) de minerales fácilmente meteorizables en 0,05–0,2 mm; sin propiedades ándicas o vítricas; espesor ≥ 30 cm |
+| Plíntico | ≥ 15 % del área con rasgos de oxidación más rojos y de mayor croma; Fe libre (ditionito) ≥ 2,5 % en la tierra fina o ≥ 10 % en los rasgos, o endurecimiento irreversible; Fe oxalato/ditionito < 0,1; espesor ≥ 15 cm |
+| Nítico | ≥ 30 % de arcilla; estructura en bloques o poliédrica con caras de presión en ≥ 25 % de las superficies; Fe ditionito ≥ 4 %, Fe oxalato ≥ 0,2 % y razón ≥ 0,05; espesor ≥ 30 cm |
+| Propiedades ándicas | Densidad aparente ≤ 0,9 kg/dm³; Al oxalato + ½ Fe oxalato ≥ 2 %; retención de fosfato ≥ 85 % |
+```
+
+*Soil Taxonomy* define sus propios horizontes (óxico, kándico, argílico) con límites parecidos pero no idénticos {cite:p}`soilsurvey2022`, por lo que un mismo perfil puede recibir nombres que no se corresponden uno a uno.
+
+### Nombres en la WRB
+
+La WRB asigna un **grupo de referencia** y lo precisa con calificadores principales y suplementarios; por ejemplo, un Ferralsol puede ser ródico (muy rojo), húmico o gíbsico. La secuencia de la clave importa: un suelo que cumple los requisitos de varios grupos se clasifica en el primero que aparece.
+
+Los calificadores principales describen rasgos típicos del grupo y se escriben antes del nombre; los suplementarios añaden textura, material parental u otras propiedades entre paréntesis. Así, *Rhodic Ferralsol (Clayic, Humic)* comunica en una línea color, grupo, textura y contenido de carbono. La WRB ofrece además reglas para construir leyendas de mapas a distintas escalas {cite:p}`wrb2022`. Para publicar, es indispensable indicar la edición usada, porque los criterios cambian entre versiones.
+
 ## El perfil de meteorización en ingeniería geológica
 
 Los esquemas de ingeniería responden a una pregunta distinta: ¿cómo se comporta el material al excavarlo, fundar sobre él o dejarlo en un talud? {cite:t}`little1969` propuso para suelos residuales tropicales una graduación en seis clases que está en la base de los sistemas posteriores.
+
+Todos estos esquemas comparten dos supuestos que conviene verificar: que el material es residual y que la meteorización decrece hacia abajo. Ambos fallan con frecuencia. En coluviones meteorizados el grado puede invertirse; en rocas bandeadas o falladas se intercalan franjas de grado V dentro de roca de grado II; y en rocas carbonatadas el paso de suelo a roca es abrupto, sin grados intermedios. Ante esos casos es preferible cartografiar unidades de material con sus propiedades medidas antes que forzar una secuencia de grados.
 
 ### Clasificación de Dearman
 
@@ -126,6 +157,22 @@ Correspondencia aproximada entre los grados de Dearman y las zonas de Deere y Pa
 | Roca fresca | R | II–I | III |
 ```
 
+### Más allá del grado: índices mecánicos de la meteorización
+
+La clasificación por grados es cualitativa. Se complementa con mediciones que cambian de manera sistemática desde I hasta VI: velocidad de ondas sísmicas, rebote del esclerómetro (martillo Schmidt), ensayo de carga puntual, durabilidad al humedecimiento y secado, porosidad, densidad seca y absorción. Ninguna es universal; cada litología requiere su propia calibración.
+
+Para combinar varias medidas conviene elegir las que responden en intervalos distintos. El esclerómetro y la carga puntual discriminan bien los grados I a III y dejan de funcionar en material deleznable; la densidad seca y la porosidad son útiles en todo el perfil; los ensayos de penetración solo sirven en los grados IV a VI. Los índices químicos del {doc}`capítulo 10 <10_indices>` pueden correlacionarse con propiedades mecánicas en una litología y sitio dados, pero las correlaciones no deben trasladarse a otra roca, porque la resistencia depende de la microfábrica y de la cementación además de la pérdida química.
+
+### Discontinuidades heredadas
+
+En los grados IV y V el material es un suelo por su resistencia intacta, pero un macizo por su estructura: las diaclasas, fallas y foliaciones se conservan, a menudo rellenas de arcilla u óxidos de manganeso, con resistencia mucho menor que la de la matriz. Una muestra pequeña de laboratorio no las incluye y sobrestima la resistencia de la ladera. La inspección de cortes y el registro estructural del saprolito son por ello parte de la caracterización, no un complemento.
+
+Para cada familia conviene registrar orientación, espaciamiento, persistencia, relleno, espesor del relleno y señales de movimiento, igual que en un macizo rocoso. El análisis cinemático de rotura plana o en cuña es aplicable al saprolito cuando las discontinuidades persisten, y suele explicar fallas que un análisis de masa homogénea no predice. Los rellenos negros de óxidos de manganeso, lisos al tacto, son una señal de alerta frecuente en cortes tropicales.
+
 ## Cómo describir un perfil en campo
 
 Conviene seguir un orden fijo: localizar y describir la posición en la ladera; establecer si el material es residual o transportado; delimitar capas por cambios de color, textura, estructura y resistencia; registrar para cada una el color Munsell, la textura al tacto, la estructura, la consistencia, las estructuras heredadas, los nódulos y moteados, las raíces y la naturaleza del límite; y muestrear incluyendo la roca de referencia más fresca posible. Sin esa muestra no hay balance de masa ni índice relativo que pueda calcularse ({doc}`capítulo 10 <10_indices>`).
+
+Antes de describir se limpia el corte hasta retirar el material seco y alterado por la exposición, y se fotografía con escala y carta de color. Se registran coordenadas, altitud, pendiente, orientación, curvatura, posición en la ladera, vegetación y uso. En cada capa se anota además la densidad aparente mediante cilindro o terrón parafinado, imprescindible para convertir concentraciones en masas, y se guarda una muestra sin perturbar para micromorfología.
+
+El muestreo para balance de masa difiere del agronómico: interesa muestrear a profundidad creciente hasta la roca, con mayor densidad cerca de los frentes donde cambian color y consistencia, y tomar varias muestras de roca fresca para estimar la variabilidad del protolito.

@@ -6,6 +6,18 @@ La **meteorización** es la alteración de rocas y minerales en o cerca de la su
 
 La respuesta de una roca depende de dos conjuntos de propiedades. Las **mineralógicas y químicas** determinan qué reacciones son posibles. Las **estructurales y texturales** determinan por dónde entra el agua: porosidad conectada, tamaño de grano, foliación, diaclasas, fallas, contactos. Una roca de minerales muy reactivos pero impermeable se altera solo desde sus superficies expuestas; una de minerales menos reactivos pero con porosidad conectada puede alterarse a decenas de metros. En Virginia, con porosidades iniciales semejantes, el regolito sobre granito resultó unas veinte veces más profundo que sobre diabasa, pese a que los minerales de esta se disuelven más rápido, porque la oxidación de la biotita abre microfracturas y porosidad conectada en el granito {cite:p}`bazilevskaya2013`.
 
+### Cómo se rompe una roca
+
+Una roca contiene microgrietas, bordes de grano y poros que concentran esfuerzos. Una grieta de longitud $2c$ sometida a tensión $\sigma$ tiene un factor de intensidad de esfuerzos
+
+$$K_I = Y\,\sigma\sqrt{\pi c}$$
+
+donde $Y$ depende de la geometría. La fractura rápida ocurre cuando $K_I$ alcanza la **tenacidad** $K_{Ic}$ del material. Bajo esfuerzos menores las grietas crecen lentamente (**crecimiento subcrítico**), ayudado por el agua que ataca los enlaces en la punta. Como los esfuerzos ambientales (térmicos, de cristalización, de expansión) rara vez alcanzan la resistencia de la roca intacta, el crecimiento subcrítico y la fatiga por ciclos son los mecanismos relevantes, y la tasa depende tanto de la humedad como de la magnitud del esfuerzo.
+
+Las relaciones experimentales de crecimiento subcrítico suelen tener la forma $v = A\,K_I^{\,n}$, con $v$ la velocidad de la punta de la grieta y un exponente $n$ grande, de modo que un pequeño aumento del esfuerzo acelera mucho la propagación. La humedad desplaza toda la curva hacia velocidades mayores. De ello se sigue que la roca acumula daño de manera irreversible bajo ciclos modestos, y que la edad de exposición importa: el material que ha permanecido largo tiempo cerca de la superficie llega al frente químico ya fisurado.
+
+La anisotropía orienta el daño. En esquistos y gneises las grietas siguen la foliación y los planos de mica; en granitos aparecen en bordes de grano y en los clivajes de feldespatos y biotita; en rocas volcánicas vítreas siguen juntas de enfriamiento. Por eso la forma y el tamaño de los fragmentos que produce la meteorización física se heredan de la roca.
+
 ## Meteorización física
 
 La **meteorización física o mecánica** fragmenta la roca sin cambiar apreciablemente su composición. Actúa cuando los esfuerzos superan la resistencia a la tensión, por lo general mediante el crecimiento lento (subcrítico) de grietas preexistentes.
@@ -35,6 +47,8 @@ Mecanismos principales de fragmentación.
 
 El agua aumenta cerca de 9 % de volumen al congelarse, pero el daño principal proviene de la migración de agua hacia el frente de congelación y del crecimiento de lentes de hielo, más eficaz entre aproximadamente −3 y −8 °C. Modelos de la zona crítica muestran que el daño por heladas puede imprimir asimetrías en el espesor de la roca debilitada según la orientación de la ladera {cite:p}`anderson2013`, y que durante el último máximo glacial los procesos periglaciares pudieron producir sedimento en extensos paisajes no glaciados que hoy son templados {cite:p}`marshall2015`. En el trópico, este mecanismo se restringe a la alta montaña, pero recuerda que un regolito puede ser herencia de un clima distinto del actual.
 
+La herencia periglaciar es pertinente en los Andes por encima de unos 3000 a 3500 m, donde hubo hielo y heladas intensas en los periodos fríos del Pleistoceno. Depósitos de bloques angulares, laderas regularizadas y suelos delgados sobre roca muy fracturada pueden ser producto de ese clima y no del actual. Al estimar tasas con nucleidos cosmogénicos en esas zonas hay que considerar que el material pudo exponerse y enterrarse varias veces.
+
 ### Expansión química y fracturamiento
 
 En el trópico húmedo, el fracturamiento más importante en profundidad es consecuencia de reacciones químicas. La oxidación del Fe²⁺ de la biotita y la incorporación de agua aumentan su volumen; el grano, confinado, carga elásticamente a sus vecinos hasta que la matriz se fisura. Las fisuras admiten más agua y oxígeno, lo que acelera la oxidación: es una **retroalimentación positiva** {cite:p}`fletcher2006,goodfellow2022`.
@@ -42,6 +56,26 @@ En el trópico húmedo, el fracturamiento más importante en profundidad es cons
 Un modelo acoplado de transporte reactivo y mecánica de fractura predice que el espesor de la zona meteorizada en granitoides crece con la velocidad de infiltración y disminuye con la abundancia de biotita, porque mucha biotita consume el oxidante cerca de la superficie; los granitoides de grano fino requieren más biotita para fracturarse y desarrollan zonas más delgadas {cite:p}`goodfellow2022`.
 
 Cuando este proceso actúa sobre bloques delimitados por diaclasas, el frente avanza desde las caras y los vértices, la roca se desprende en láminas concéntricas y quedan **núcleos esferoidales**.
+
+### Descompresión y esfuerzos topográficos
+
+Al erosionarse la carga, el esfuerzo vertical cae más rápido que el horizontal. Cerca de superficies convexas sometidas a compresión horizontal aparecen esfuerzos de tracción perpendiculares a la superficie que abren **diaclasas de lajamiento** subparalelas al terreno. El mismo campo de esfuerzos controla la densidad de fracturas abiertas en profundidad y, con ella, el acceso del agua {cite:p}`stclair2015`.
+
+El lajamiento produce láminas cuyo espesor aumenta con la profundidad y cuya orientación copia la topografía que existía cuando se formaron. Si el relieve cambia después, las diaclasas pueden quedar oblicuas a la ladera actual. Cuando buzan paralelas a la pendiente son superficies de falla preferentes y vías de agua laterales, que concentran la alteración y dejan planos arcillosos dentro del saprolito. En excavaciones profundas, la descarga artificial puede provocar el mismo fenómeno en escalas de tiempo de ingeniería.
+
+### Cristalización de sales y humedecimiento
+
+La presión de cristalización aumenta con el grado de sobresaturación de la solución respecto a la sal; por eso los ciclos de humectación y secado son más destructivos que la mera presencia de sales. En lodolitas y lutitas, el desmoronamiento (*slaking*) combina hinchamiento de arcillas, succión y compresión del aire atrapado, y se evalúa con el ensayo de durabilidad.
+
+El daño salino requiere que la cristalización ocurra dentro de los poros (subflorescencia); las costras superficiales son vistosas pero poco destructivas. Los poros pequeños conectados con poros grandes favorecen presiones altas. En el trópico húmedo el mecanismo es marginal en la naturaleza, pero relevante en obras: concretos y rocas ornamentales cerca de la costa, y rellenos con sulfuros donde precipitan yeso y sulfatos de hierro que levantan pisos.
+
+El ensayo de durabilidad somete fragmentos a ciclos normalizados de secado, rotación en agua y pesaje; el porcentaje retenido tras dos ciclos clasifica la susceptibilidad. Es barato y distingue bien lodolitas que en estado fresco parecen roca competente y que se deshacen en semanas tras excavar.
+
+### Fuego, raíces y fauna
+
+Los incendios producen gradientes térmicos intensos que desprenden lajas; en el trópico las rozas y quemas son su principal forma. Las raíces ejercen presiones de crecimiento y, al morir, dejan conductos; el volcamiento de árboles arranca roca y mezcla el perfil. Los hongos penetran minerales y abren poros tubulares de pocos micrómetros, observados en feldespatos y hornblendas de horizontes eluviales {cite:p}`jongmans1997`.
+
+Las termitas y hormigas transportan material fino desde decenas de centímetros o metros de profundidad hasta la superficie y construyen montículos cuya textura y química difieren del suelo circundante. Las lombrices ingieren suelo y lo devuelven en agregados estables. A largo plazo esta mezcla crea una capa homogénea separada del saprolito por una línea de piedras, porque los clastos grandes no pueden ser transportados y se hunden relativamente. El mismo rasgo puede producirse por transporte en la ladera, de modo que su interpretación exige observar la litología y orientación de los clastos.
 
 ## Por qué importa fragmentar
 
@@ -63,3 +97,11 @@ donde $k$ es la constante cinética (dependiente de temperatura y pH), $A$ el á
 ## Interacción física–química
 
 La separación entre ambos tipos es didáctica. La fractura abre camino al agua; las reacciones debilitan los enlaces entre granos y facilitan la fractura; la biota hace las dos cosas a la vez. La relevancia mecánica alcanza al modelado del relieve: la resistencia de la roca y el tamaño del sedimento que produce la meteorización controlan la velocidad con la que los ríos inciden el lecho, ya que el sedimento sirve de herramienta abrasiva y, en exceso, de cobertura protectora {cite:p}`sklar2001`.
+
+Conviene pensar en el sistema como un frente donde se acoplan tres velocidades: la de suministro de reactivos, la de reacción y la de apertura de porosidad. Si el agua y el oxígeno solo entran por las diaclasas, los bloques se alteran desde fuera y el tamaño del bloque determina cuánto tiempo sobreviven los núcleos. Si la roca es porosa o la reacción la microfractura, el frente penetra el bloque de forma difusa. El espaciamiento de fracturas heredado de la tectónica condiciona así la distribución de núcleos, el tamaño de los bloques que llegan a las quebradas y, con ello, la carga de fondo de los ríos.
+
+## El caso de la meteorización esferoidal
+
+En la cuarzodiorita de Río Blanco, Puerto Rico, la roca se descompone en láminas concéntricas de unos 2,5 cm (*rindlets*) que forman una envoltura de 0,2 a 2 m alrededor de cada núcleo. {cite:t}`buss2008` combinaron química, petrografía y espectroscopía y concluyeron que la **oxidación de la biotita** es la reacción que más probablemente induce la fractura: el espaciado basal aumenta de 10,0 a 10,5 Å. La hornblenda desaparece en pocos centímetros en el contacto entre las láminas y el saprolito, con una de las tasas de campo más altas medidas para ese mineral.
+
+La secuencia es: difusión de oxígeno hacia la roca, oxidación y expansión de la biotita, acumulación de energía elástica, fractura, entrada de agua y disolución de plagioclasa y anfíbol en la nueva porosidad. La fractura no es previa a la química ni al revés: cada una habilita a la otra, y el avance del frente queda controlado por la velocidad de la reacción que fractura.

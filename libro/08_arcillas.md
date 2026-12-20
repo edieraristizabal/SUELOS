@@ -4,9 +4,13 @@
 
 *Arcilla* puede ser una fracción de tamaño (menor de 2 µm), un material plástico o un grupo mineral. Los **minerales de arcilla** son filosilicatos hidratados de grano fino. Los **secundarios** se forman en condiciones superficiales a partir de los productos de la meteorización; las micas, cloritas y serpentinas de la roca son filosilicatos **primarios**, aunque algunas puedan llegar heredadas a la fracción arcilla.
 
+El interés de estos minerales es desproporcionado respecto a su masa: concentran casi toda la superficie y buena parte de la carga del suelo, retienen agua y nutrientes, protegen materia orgánica y gobiernan plasticidad, expansión y resistencia residual. Además son el registro de las condiciones químicas en las que se formaron.
+
 ## Los bloques de construcción
 
 Hay dos láminas. La **tetraédrica (T)** está formada por tetraedros de Si⁴⁺ (con sustitución de Al³⁺) que comparten los tres oxígenos basales y dejan un oxígeno apical libre. La **octaédrica (O)** consta de octaedros que comparten aristas, con Al³⁺, Mg²⁺ o Fe en el centro, coordinados por seis O²⁻ u OH⁻. Los oxígenos apicales de la lámina T son comunes a ambas.
+
+La lámina tetraédrica ideal es algo mayor que la octaédrica, y ambas solo encajan si los tetraedros rotan y las láminas se inclinan o curvan. Ese desajuste explica los tubos de halloysita y de crisotilo, las láminas onduladas de antigorita y el pequeño tamaño de los cristales de muchas arcillas. La sustitución isomórfica modifica las dimensiones de cada lámina y, con ellas, la forma del cristal.
 
 ### Por qué tetraedro u octaedro
 
@@ -33,9 +37,25 @@ Cuando la lámina octaédrica tiene Al³⁺, solo dos de cada tres sitios se ocu
 
 Las arcillas no se arman lámina por lámina en un orden universal. En la neoformación desde soluciones, los octaedros de Al suelen polimerizar primero (la imogolita es una lámina tipo gibbsita curvada con grupos de sílice adosados) y la sílice se une a ellos; en las transformaciones, la estructura heredada del mineral precursor sirve de plantilla {cite:p}`velde2008`.
 
+La neoformación exige superar una barrera de nucleación. Por eso, a partir de soluciones muy sobresaturadas aparecen primero geles y fases de orden de corto alcance, que después se reorganizan (maduración de Ostwald) en cristales más estables. La secuencia vidrio → alófana → halloysita → caolinita en cenizas es un ejemplo. La nucleación heterogénea sobre superficies preexistentes reduce la barrera y favorece el crecimiento orientado sobre feldespatos y micas.
+
 ## Carga de la capa
 
 La **sustitución isomórfica** (Al³⁺ por Si⁴⁺, Mg²⁺ por Al³⁺) deja un déficit de carga positiva que se compensa con cationes entre capas. Esta carga es **permanente**, independiente del pH. Su magnitud por fórmula unitaria, referida a O₁₀(OH)₂, define los grupos 2:1.
+
+La carga determina qué hay en la intercapa. Con carga casi nula no hay cationes y las capas se unen por fuerzas débiles (pirofilita, talco). Con carga baja los cationes se hidratan y el mineral se hincha. Con carga alta y K⁺, la atracción supera la energía de hidratación y la intercapa queda cerrada (micas). La distinción operativa entre esmectita y vermiculita es su respuesta al glicol y al K, no un límite natural abrupto: existe un continuo, y la densidad de carga puede variar entre capas de un mismo cristal.
+
+### Cómo se escribe y se calcula una fórmula estructural
+
+A partir de un análisis químico de una arcilla purificada, la fórmula se calcula repartiendo los cationes sobre la carga aniónica de la media celda, O₁₀(OH)₂ (22 cargas) para las 2:1. Primero se completa la lámina tetraédrica hasta cuatro con Si y Al; el Al restante, el Fe y el Mg van a los octaedros; Ca, Na y K quedan en la intercapa. Por ejemplo, una montmorillonita idealizada es
+
+$$\mathrm{M^+_{0{,}33}\,(Al_{1{,}67}Mg_{0{,}33})\,Si_4O_{10}(OH)_2}$$
+
+con la carga de −0,33 originada en el octaedro; en la beidellita,
+
+$$\mathrm{M^+_{0{,}33}\,Al_2\,(Si_{3{,}67}Al_{0{,}33})O_{10}(OH)_2}$$
+
+la carga está en el tetraedro, más cerca de la intercapa, lo que retiene los cationes con más fuerza. La posición de la carga afecta la expansión, la fijación de K y la acidez superficial.
 
 ## Familias
 
@@ -68,6 +88,23 @@ La **halloysita**, Al₂Si₂O₅(OH)₄·2H₂O en su forma hidratada (10 Å), 
 
 La **serpentina** es el análogo trioctaédrico de Mg, formado sobre todo por alteración hidrotermal y metamórfica ({doc}`capítulo 13 <13_dunitas_serpentinitas>`).
 
+### Propiedades derivadas de la estructura
+
+```{table} Valores orientativos de propiedades
+:name: tab-propiedades-arcillas
+
+| Mineral | Superficie específica (m²/g) | CIC (cmol₍c₎/kg) | Actividad y plasticidad | Fricción residual |
+|---|---|---|---|---|
+| Caolinita | 10–30 | 3–15 | Baja | Relativamente alta |
+| Halloysita | 20–100 | 5–40 | Baja a media; sensible al secado | Alta; sensibilidad elevada |
+| Ilita | 60–100 | 10–40 | Media | Media |
+| Vermiculita | 300–500 | 100–150 | Media | Media |
+| Esmectita | 600–800 | 80–150 | Muy alta, hinchamiento | Muy baja |
+| Alófana | 700–1500 | Muy variable con pH | Índices anómalos | Alta, con gran sensibilidad |
+```
+
+Son intervalos de manual, útiles para comparar; la composición, el tamaño de cristal y los recubrimientos de óxidos modifican mucho los valores. La superficie de alófana e imogolita es la reportada por {cite:t}`mcdaniel2012`.
+
 ## Arcillas 2:1
 
 En las capas T–O–T los oxígenos basales de capas contiguas quedan enfrentados, sin puentes de hidrógeno; la cohesión depende de la carga y de los cationes interlaminares.
@@ -81,6 +118,8 @@ La **ilita** tiene K⁺ deshidratado encajado en las cavidades hexagonales, que 
 ## Arcillas 2:1:1
 
 La **clorita** intercala una lámina octaédrica hidroxílica completa. Es sobre todo heredada y se altera con facilidad en ambientes ácidos.
+
+La clorita primaria, trioctaédrica y rica en Mg y Fe, procede de metabasitas, esquistos y alteración hidrotermal de ferromagnesianos. Al meteorizarse, la oxidación del Fe y la remoción parcial de la lámina hidroxílica producen interestratificados clorita–vermiculita, identificables por reflexiones entre 14 y 28 Å que colapsan de forma incompleta al calentar. Existe además una clorita «pedogénica» que es en realidad vermiculita o esmectita con polímeros de Al en la intercapa, propia de suelos ácidos.
 
 ## Fases no filosilicatadas de la fracción arcilla
 
@@ -103,6 +142,8 @@ La **clorita** intercala una lámina octaédrica hidroxílica completa. Es sobre
 
 Las arcillas de un suelo pueden ser **heredadas** del material parental, **transformadas** a partir de un filosilicato previo o **neoformadas** desde la solución. {cite:t}`wilson1999` concluye que las esquemas clásicos siguen siendo válidos, pero que se había exagerado el peso de la transformación respecto a la neoformación y la herencia. Las bacterias y hongos influyen en las tres vías {cite:p}`cuadros2017`.
 
+Para atribuir un origen se combinan la mineralogía de la roca, la variación con la profundidad y la micromorfología. Una arcilla presente en la roca fresca en la misma proporción es heredada; una que aparece donde desaparece su precursor, con pseudomorfos, es transformada; una que reviste poros alejados de cualquier precursor es neoformada o iluvial. La composición isotópica de oxígeno e hidrógeno puede separar arcillas hidrotermales, formadas a temperatura alta, de las supergénicas.
+
 ## Condiciones de formación y secuencias
 
 ```{figure} images/rutas_arcillas.png
@@ -114,6 +155,14 @@ Del mineral primario a los sesquióxidos según la intensidad del lavado.
 
 La secuencia no es un reloj obligatorio: un perfil con drenaje rápido puede neoformar caolinita o gibbsita directamente desde un feldespato, y en un mismo perfil coexisten microambientes distintos. Entre los modelos climáticos, {cite:t}`folkoff1987` encontraron que variables de balance hídrico y estacionalidad predicen la arcilla dominante en 80 de 99 suelos de Estados Unidos y propusieron la secuencia mica < montmorillonita < vermiculita < caolinita. En las cronosecuencias tropicales de Costa Rica, la esmectita temprana pasa a interestratificados caolinita–esmectita y después a caolinita y halloysita {cite:p}`pincus2017`.
 
+Las variables que realmente actúan son la actividad de H₄SiO₄, las relaciones cation/H⁺ y el tiempo de residencia del agua; el clima, el relieve y la roca influyen a través de ellas. Por eso en una misma ladera puede haber caolinita en la divisoria y esmectita en el pie sin cambio de clima ({doc}`capítulo 16 <16_catena>`), y en un mismo clima, halloysita sobre cenizas y vermiculita sobre esquistos micáceos.
+
+### Interestratificados
+
+Las capas de distinto tipo pueden apilarse en un mismo cristal de forma ordenada o aleatoria. Los **interestratificados** no son mezclas mecánicas: difractan como una fase propia, con reflexiones intermedias. En los perfiles tropicales es común la secuencia esmectita → caolinita–esmectita → caolinita, donde la proporción de capas de caolinita aumenta hacia arriba, y la secuencia biotita → hidrobiotita → vermiculita. Ignorarlos lleva a interpretar un pico ancho como caolinita «mal cristalizada».
+
+La identificación se basa en la posición no racional de las series de reflexiones basales y en la simulación de patrones con programas que calculan la difracción para distintas proporciones y órdenes de apilamiento. La proporción de capas de caolinita en un interestratificado caolinita–esmectita se ha usado como medida del grado de evolución de un suelo. Desde el punto de vista geotécnico, una fracción modesta de capas expansivas basta para aumentar la plasticidad muy por encima de la de una caolinita pura.
+
 ## Identificación
 
 La **difracción de rayos X** sobre agregados orientados, con saturación en Mg y K, solvatación con etilenglicol y calentamiento, es el método base: la esmectita se expande a unos 17 Å con glicol; la vermiculita saturada en K colapsa a 10 Å; la caolinita desaparece sobre 550 °C mientras la clorita conserva su reflexión de 14 Å. Se complementa con análisis térmico, espectroscopía infrarroja, microscopía electrónica y extracciones selectivas (oxalato para fases mal cristalizadas, ditionito para óxidos de Fe libres).
@@ -121,3 +170,25 @@ La **difracción de rayos X** sobre agregados orientados, con saturación en Mg 
 :::{note}
 La nomenclatura de **alteración argílica, propílica, fílica o potásica** procede de la geología de yacimientos y describe alteración hidrotermal. Algunos minerales coinciden con los de la meteorización, pero la fuente de calor, la geometría de las zonas y los fluidos son distintos. En perfiles supergénicos conviene nombrar los minerales y los grados de meteorización.
 :::
+
+### Protocolo de difracción de rayos X
+
+1. Dispersar sin destruir las arcillas (retirar carbonatos, materia orgánica y, si es necesario, óxidos de Fe).
+2. Separar la fracción menor de 2 µm por sedimentación o centrifugación.
+3. Medir el polvo desorientado para el pico 060, que separa dioctaédricas (≈ 1,49–1,50 Å) de trioctaédricas (≈ 1,52–1,54 Å).
+4. Preparar agregados orientados y registrar en estado natural, saturados con Mg, con Mg y glicol, y con K a temperatura ambiente, 300 y 550 °C.
+
+```{table} Comportamiento diagnóstico de la primera reflexión basal (Å)
+:name: tab-drx
+
+| Mineral | Mg, aire | Mg + glicol | K, 25 °C | K, 550 °C |
+|---|---|---|---|---|
+| Caolinita | 7,2 | 7,2 | 7,2 | desaparece |
+| Halloysita 10 Å | 10 | ~10–11 | 7,2–10 | desaparece |
+| Ilita/mica | 10 | 10 | 10 | 10 |
+| Vermiculita | 14 | 14 | 10 | 10 |
+| Esmectita | 14–15 | ~17 | 12 | 10 |
+| Clorita | 14 | 14 | 14 | 14 |
+```
+
+La caolinita y la halloysita se distinguen además por intercalación con formamida, que expande rápidamente la halloysita a 10 Å, y por la morfología al microscopio electrónico {cite:p}`joussein2005`. Los óxidos de Fe y Al se estudian por difracción diferencial (antes y después de extraerlos), espectroscopía y análisis térmico: la gibbsita pierde agua hacia 300 °C y la caolinita entre 500 y 550 °C.

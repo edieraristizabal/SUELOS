@@ -17,10 +17,12 @@ Libro web en español (Jupyter Book 1.x) para pregrado avanzado y posgrado en ge
 - Registrar cada cambio en la sección siguiente.
 
 ## Pendientes
-- Contrastar con los originales los umbrales de la tabla de Deere y Patton (1971) y los de CIC de horizontes óxicos.
+- Contrastar con los originales los umbrales de la tabla de Deere y Patton (1971) (la CIC de horizontes ferrálicos ya se contrastó con la WRB 2022: < 16 cmol(c)/kg de arcilla).
 - Releer en el original Tardy y Nahon (1985): el visor no dio texto y solo se usaron ideas cualitativas.
 - El CIA publicado de la muestra M69B (9) parece errata; el cálculo da ~49.
 
 ## Registro de cambios
+- 2026-12-20: ampliación en profundidad de los 18 capítulos (de ~23.000 a ~43.000 palabras): mecanismos, criterios WRB 2022, cinética, biota, protocolos de DRX y balance de masa; 6 referencias nuevas; figuras calculadas en `libro/figuras/figuras3.py`.
+- 2026-12-20: ampliación de catena, materiales volcánicos y suelos lateríticos, con figuras (`figuras2.py`) y fotografías de licencia abierta en `libro/images/web/` (créditos en cada pie de figura).
 - 2026-12-20: se incorporan al libro fuentes del cuaderno NotebookLM «Meteorización» (capítulos 5, 6, 7, 10, 15, 17 y 18; 9 referencias nuevas).
 - 2026-12-20: creación del libro (presentación, 18 capítulos, referencias, figuras, despliegue a GitHub Pages).
