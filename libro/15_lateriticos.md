@@ -21,6 +21,8 @@ El término **laterita** se ha usado para cosas tan distintas que conviene preci
 | *Stone line* | Nivel de gravas, nódulos o cuarzo entre el suelo superficial y el saprolito |
 ```
 
+La definición química más citada es la de {cite:t}`schellmann1981`: las lateritas son productos de meteorización subaérea intensa en los que el contenido de Fe o Al es mayor, y el de Si menor, que en la roca parental simplemente caolinizada. Fijar el límite respecto a la roca caolinizada, y no respecto a la roca fresca, evita llamar laterita a cualquier saprolito rojo. En geotecnia se emplea además para suelos residuales muy meteorizados, pobres en sílice, con concentración de sesquióxidos y algún grado de cementación {cite:p}`blight1997,aristizabal2011`. Los **sesquióxidos** agrupan óxidos, oxihidróxidos e hidróxidos de Fe y Al (y, por extensión en este uso, de Mn), que condicionan el color, las propiedades físicas y químicas y la clasificación del suelo.
+
 ## Cómo se forman
 
 La **ferralitización** combina hidrólisis intensa, **desilicificación** y acumulación residual durante 10⁵ a 10⁷ años. Exige calor, excedente de agua, drenaje al menos estacional y una superficie que se erosione más despacio de lo que avanza la meteorización.

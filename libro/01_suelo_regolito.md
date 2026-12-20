@@ -50,7 +50,7 @@ La base del regolito recibe el nombre de **frente de meteorización**. No es una
 
 ### Qué controla el espesor del regolito
 
-El espesor es el resultado de dos frentes: uno inferior que avanza en la roca y uno superior que retira material. Sobre el frente inferior se discuten tres controles, no excluyentes.
+El espesor es el resultado de dos frentes: uno inferior que avanza en la roca (frente de meteorización) y uno superior que retira material (frente de erosión). Sobre el frente inferior se discuten tres controles, no excluyentes.
 
 ```{table} Hipótesis sobre la posición del frente de meteorización
 :name: tab-hipotesis-frente
@@ -74,15 +74,31 @@ En sondeos, conviene registrar metro a metro el grado de meteorización, el porc
 
 ## Saprolito, saprock y suelo residual
 
+El **suelo residual** es el material formado in situ en el que la estructura de la roca ha desaparecido por colapso, bioturbación, expansión y contracción, y translocación de arcilla. Ambos, saprolito y suelo residual, son autóctonos; lo que los separa es la conservación de la estructura heredada.
+
 El **saprolito** (del griego *sapros*, podrido) es roca químicamente alterada que conserva la estructura, la textura y el volumen originales: se reconocen la foliación, las vetas, las diaclasas y las formas de los cristales, pero el material se rompe con la mano. La conservación del volumen (*meteorización isovolumétrica*) es la propiedad que permite calcular balances de masa, porque la pérdida química se expresa como disminución de densidad y aumento de porosidad y no como colapso.
 
 El **saprock** o roca parcialmente meteorizada es la transición inferior: la alteración se concentra en bordes de grano, clivajes y fracturas, y el material aún requiere martillo para romperse.
 
-El **suelo residual** es el material formado in situ en el que la estructura de la roca ha desaparecido por colapso, bioturbación, expansión y contracción, y translocación de arcilla. Ambos, saprolito y suelo residual, son autóctonos; lo que los separa es la conservación de la estructura heredada.
-
 :::{note}
 La escuela francesa y brasileña usa **isalterita** para el material alterado que conserva volumen y estructura, y **alloterita** (o aloalterita) para el que los ha perdido. Corresponden aproximadamente a saprolito y a la parte no bioturbada del suelo residual {cite:p}`delvigne1998`. Son términos especializados; en este libro se usan saprolito y suelo residual.
 :::
+
+### Definiciones de la literatura
+
+Los mismos materiales reciben nombres distintos según la escuela. {cite:t}`voicu2002`, en un estudio geoquímico del Escudo de Guyana, separan el **saprorock** (transición a la roca, con menos de un 20 % de los minerales meteorizables alterados), el **saprolito fino** o *lithomarge* (fábrica conservada y minerales primarios meteorizables prácticamente transformados) y el **pedolito**, parte superior sin fábrica heredada, con moteados, ferricretas o latosoles.
+
+```{table} Equivalencias aproximadas entre términos
+:name: tab-equivalencias-terminos
+
+| Material | Voicu y Bardoux | Deere y Patton | Grado |
+|---|---|---|---|
+| Suelo sin fábrica heredada | Pedolito | IA, IB | VI |
+| Material blando con fábrica conservada | Saprolito fino (*lithomarge*) | IC | V |
+| Transición a la roca | Saprorock | IIA, IIB | IV–III |
+```
+
+El saprolito se define por tres rasgos: es un material blando producido por meteorización química, contiene minerales secundarios que reemplazan de forma seudomórfica a los originales y conserva la estructura y la fábrica porque no ha habido transporte. La formación es isovolumétrica aunque puede perderse cerca de la mitad de la masa de la roca por lixiviación, sobre todo de sílice y bases {cite:p}`fookes1997,voicu2002`. En la zonificación de {cite:t}`deere1971` corresponde a la subzona IC, con menos del 10 % de bloques de roca. Las correspondencias de la tabla son orientativas, porque cada autor fija sus límites con criterios distintos {cite:p}`aristizabal2011`.
 
 ## Suelos in situ y suelos transportados
 

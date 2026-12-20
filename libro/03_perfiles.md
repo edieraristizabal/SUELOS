@@ -102,6 +102,37 @@ Los esquemas de ingeniería responden a una pregunta distinta: ¿cómo se compor
 
 Todos estos esquemas comparten dos supuestos que conviene verificar: que el material es residual y que la meteorización decrece hacia abajo. Ambos fallan con frecuencia. En coluviones meteorizados el grado puede invertirse; en rocas bandeadas o falladas se intercalan franjas de grado V dentro de roca de grado II; y en rocas carbonatadas el paso de suelo a roca es abrupto, sin grados intermedios. Ante esos casos es preferible cartografiar unidades de material con sus propiedades medidas antes que forzar una secuencia de grados.
 
+### Historia de las clasificaciones
+
+La necesidad de describir la roca meteorizada con fines de ingeniería surgió en las obras sobre granitos profundamente alterados. {cite:t}`moye1955`, en el proyecto hidroeléctrico de las Snowy Mountains (Australia), y {cite:t}`ruxton1957`, en Hong Kong, propusieron las primeras divisiones del perfil granítico. {cite:t}`little1969` planteó después un perfil para suelos residuales tropicales afín al de Moye, con límites entre horizontes por lo general poco claros, y {cite:t}`deere1971` lo redujeron a tres unidades principales: suelo residual, roca meteorizada y roca no meteorizada.
+
+La etapa siguiente fue la normalización y la extensión a cualquier tipo de roca, lo que llevó a preferir el término **suelo residual** sobre «suelo granítico». La comisión de cartografía geotécnica de la IAEG {cite:p}`iaeg1981`, la norma británica BS 5930 {cite:p}`bs5930_1981`, la oficina geotécnica de Hong Kong {cite:p}`gco1988` y los grupos de trabajo de la Sociedad Geológica de Londres {cite:p}`anon1990,anon1995` consolidaron y revisaron la escala de seis grados, de I (roca fresca) a VI (suelo residual). Más tarde se buscaron criterios específicos para suelos residuales que incluyeran composición mineralógica, microestructura y estructura heredada {cite:p}`wesley1997,blight1997,fookes1997`.
+
+```{table} Hitos en la clasificación de perfiles de meteorización
+:name: tab-historia-perfiles
+
+| Año | Propuesta | Aporte |
+|---|---|---|
+| 1955 | Moye | Gradación del granito para obras hidroeléctricas en Australia |
+| 1957 | Ruxton y Berry | Zonificación del perfil granítico en Hong Kong |
+| 1969 | Little | Perfil para suelos residuales tropicales |
+| 1971 | Deere y Patton | Tres zonas, con subzonas, orientadas a estabilidad de taludes |
+| 1976 | Dearman | Seis grados para el macizo rocoso |
+| 1981 | IAEG; BS 5930 | Normalización para cartografía e investigación del subsuelo |
+| 1988 | GCO (Hong Kong), *Geoguide 3* | Guía local de descripción de rocas y suelos |
+| 1990 | Grupo de trabajo, Sociedad Geológica | Definición y caracterización de suelos residuales tropicales |
+| 1995 | Grupo de trabajo, Sociedad Geológica | Revisión de la clasificación de rocas meteorizadas |
+| 1997 | Wesley e Irfan | Clasificación de suelos residuales por composición y estructura |
+```
+
+Esta historia es la base de una síntesis aplicada a dos perfiles sobre rocas ígneas del Valle de Aburrá, en la que se combinaron la graduación de {cite:t}`little1969` con los criterios británicos y de Hong Kong, y se distinguieron tres niveles: suelo residual (grado VI), completamente meteorizado (V) y altamente meteorizado (IV) {cite:p}`aristizabal2011`.
+
+### El límite entre comportamiento de suelo y de roca
+
+El perfil básico puede reducirse a cuatro elementos: horizontes móviles, roca totalmente meteorizada, roca parcialmente meteorizada y roca fresca. Lo decisivo para el ingeniero es qué controla la deformación: en la parte alta, la masa de suelo; en la baja, las discontinuidades del macizo. Entre ambas existe una zona de transición que no puede tratarse con seguridad solo como suelo ni solo como roca {cite:p}`aristizabal2011`.
+
+El informe de 1990 sobre suelos residuales tropicales agrupa bajo ese nombre el suelo residual en sentido estricto (grado VI) y el saprolito que todavía se comporta como suelo aunque conserve rasgos de la roca madre. Limitar el término al grado VI resulta demasiado restrictivo, porque buena parte del material que en la práctica se describe y ensaya como suelo está por debajo {cite:p}`anon1990,aristizabal2011`.
+
 ### Clasificación de Dearman
 
 {cite:t}`dearman1976` describe el macizo en seis grados según la proporción de roca descompuesta (químicamente alterada) o desintegrada (físicamente fragmentada) a suelo. El esquema fue adoptado, con variaciones, por la Sociedad Internacional de Mecánica de Rocas y por normas británicas.

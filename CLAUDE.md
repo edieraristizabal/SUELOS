@@ -13,7 +13,7 @@ Libro web en español (Jupyter Book 1.x) para pregrado avanzado y posgrado en ge
 - Antes de editar: `git pull` en `main`. Trabajar solo en `main`.
 - `gh-pages` la genera la Action `deploy.yml`; no editarla a mano.
 - Citar solo referencias verificables; las figuras son originales (no copiar de artículos, el sitio es público).
-- No incluir material del Valle de Aburrá distinto del publicado en Aristizábal et al. (2005).
+- No incluir material del Valle de Aburrá distinto del publicado en Aristizábal et al. (2005); de Aristizábal et al. (2011) solo definiciones, historia y método de descripción.
 - Registrar cada cambio en la sección siguiente.
 
 ## Pendientes
@@ -22,6 +22,7 @@ Libro web en español (Jupyter Book 1.x) para pregrado avanzado y posgrado en ge
 - El CIA publicado de la muestra M69B (9) parece errata; el cálculo da ~49.
 
 ## Registro de cambios
+- 2026-12-20: definiciones e historia de las clasificaciones de perfiles a partir de Aristizábal et al. (2011), aportado por el autor (capítulos 1, 3, 4 y 15; 14 referencias). De ese artículo no se incluyeron los datos de laboratorio.
 - 2026-12-20: se oculta la barra superior con buscador; queda el buscador del menú lateral (`_static/custom.css`).
 - 2026-12-20: nombre SUELOS en el menú lateral, encima del logo (`_config.yml` y `_static/custom.css`).
 - 2026-12-20: ampliación en profundidad de los 18 capítulos (de ~23.000 a ~43.000 palabras): mecanismos, criterios WRB 2022, cinética, biota, protocolos de DRX y balance de masa; 6 referencias nuevas; figuras calculadas en `libro/figuras/figuras3.py`.
