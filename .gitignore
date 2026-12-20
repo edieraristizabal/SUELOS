@@ -1,0 +1,4 @@
+libro/_build/
+__pycache__/
+desktop.ini
+*.log

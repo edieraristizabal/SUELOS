@@ -1,0 +1,42 @@
+format: jb-book
+root: intro
+parts:
+  - caption: "Parte I: El suelo y su perfil"
+    numbered: true
+    chapters:
+    - file: 01_suelo_regolito
+    - file: 02_pedogenesis
+    - file: 03_perfiles
+  - caption: "Parte II: Procesos de meteorización"
+    numbered: true
+    chapters:
+    - file: 04_meteorizacion_fisica
+    - file: 05_meteorizacion_quimica
+  - caption: "Parte III: Meteorización de minerales"
+    numbered: true
+    chapters:
+    - file: 06_silicatos
+    - file: 07_sulfuros_carbonatos
+  - caption: "Parte IV: Productos secundarios e índices"
+    numbered: true
+    chapters:
+    - file: 08_arcillas
+    - file: 09_cic_ph
+    - file: 10_indices
+  - caption: "Parte V: Litologías y ambientes"
+    numbered: true
+    chapters:
+    - file: 11_graniticas
+    - file: 12_basicas
+    - file: 13_dunitas_serpentinitas
+    - file: 14_volcanicos
+    - file: 15_lateriticos
+  - caption: "Parte VI: Paisaje y clima"
+    numbered: true
+    chapters:
+    - file: 16_catena
+    - file: 17_paisaje
+    - file: 18_clima
+  - caption: "Referencias"
+    chapters:
+    - file: referencias

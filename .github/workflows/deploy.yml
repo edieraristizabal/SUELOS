@@ -1,0 +1,39 @@
+# Construye el libro (Jupyter Book) y lo publica en gh-pages.
+#   https://edieraristizabal.github.io/SUELOS/
+# Nunca se edita gh-pages a mano: todo se hace en main.
+name: Publicar libro
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build-deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+          cache-dependency-path: libro/requirements.txt
+      - name: Instalar Jupyter Book
+        run: pip install -r libro/requirements.txt
+      - name: Construir libro
+        run: jupyter-book build libro
+      - name: Publicar en gh-pages
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./libro/_build/html
+          publish_branch: gh-pages
+          force_orphan: true
+          commit_message: "Publicar libro"
