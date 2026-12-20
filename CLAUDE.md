@@ -22,6 +22,7 @@ Libro web en español (Jupyter Book 1.x) para pregrado avanzado y posgrado en ge
 - El CIA publicado de la muestra M69B (9) parece errata; el cálculo da ~49.
 
 ## Registro de cambios
+- 2026-12-20: se oculta la barra superior con buscador; queda el buscador del menú lateral (`_static/custom.css`).
 - 2026-12-20: nombre SUELOS en el menú lateral, encima del logo (`_config.yml` y `_static/custom.css`).
 - 2026-12-20: ampliación en profundidad de los 18 capítulos (de ~23.000 a ~43.000 palabras): mecanismos, criterios WRB 2022, cinética, biota, protocolos de DRX y balance de masa; 6 referencias nuevas; figuras calculadas en `libro/figuras/figuras3.py`.
 - 2026-12-20: ampliación de catena, materiales volcánicos y suelos lateríticos, con figuras (`figuras2.py`) y fotografías de licencia abierta en `libro/images/web/` (créditos en cada pie de figura).

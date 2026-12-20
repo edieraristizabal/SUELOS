@@ -10,3 +10,13 @@
   font-weight: 700;
   letter-spacing: 0.08em;
 }
+
+/* Sin barra superior: el buscador queda solo en el menú lateral, bajo la figura */
+.bd-header .search-button-field,
+.bd-header .search-button__button {
+  display: none !important;
+}
+@media (min-width: 992px) {
+  :root { --pst-header-height: 0px; }
+  .bd-header { display: none !important; }
+}
