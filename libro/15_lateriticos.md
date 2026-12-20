@@ -42,6 +42,14 @@ En la estación húmeda el nivel freático sube, los microorganismos consumen el
 
 En condiciones oxidantes y pH de 4,5 a 8, Fe³⁺ y Al son muy poco solubles ({numref}`fig-solubilidad`); separarlos requiere reducción (que moviliza solo el Fe) o complejación y acidez (que movilizan sobre todo el Al). La deshidratación favorece hematita y las fases menos hidratadas.
 
+### Actividad del agua y concreciones
+
+La distribución de goethita, hematita y caolinita en bauxitas y corazas no depende solo de la composición global. La actividad del agua, la actividad de la sílice y el tamaño de los poros controlan qué fase es estable y cuánto aluminio sustituye al hierro en sus estructuras; al disminuir la actividad del agua las fases hidratadas dan paso a las deshidratadas, proceso ligado a la formación de concreciones y nódulos {cite:p}`tardy1985`.
+
+### Cuánto tarda en formarse
+
+En una revisión de la zona tropical, {cite:t}`nahon2003` recoge tasas de formación de mantos lateríticos de 4 a 40 m por millón de años y estima que un manto de 20 m de espesor requiere del orden de 500 000 años; muchas cubiertas acumulan de medio millón a varios millones de años. Los datos isotópicos indican además que el frente basal puede avanzar cerca del doble de rápido que la erosión de la superficie, de modo que algunas coberturas seguirían engrosándose.
+
 ## Propiedades
 
 Las lateritas y Ferralsols tienen agregados muy estables cementados por óxidos, alta porosidad, permeabilidad elevada pese a su contenido de arcilla, baja CIC y bajo contenido de nutrientes, con fuerte fijación de fosfato. En ingeniería, la remoldeación rompe la cementación y cambia la granulometría y los límites medidos; los ensayos deben respetar la humedad natural.

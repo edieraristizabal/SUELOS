@@ -167,3 +167,5 @@ Los óxidos e hidróxidos de hierro y aluminio comparten con las arcillas el tam
 ## Controles de la velocidad
 
 **Temperatura.** La constante cinética sigue la ley de Arrhenius, $k = A e^{-E_a/RT}$. Con energías de activación de 50 a 80 kJ/mol, un aumento de 10 °C cerca de 20 °C multiplica la tasa por dos o tres. **Agua.** Controla la saturación; muchas reacciones de campo están limitadas por el transporte de solutos y no por la cinética de superficie {cite:p}`maher2014`. **pH.** La disolución de silicatos tiene un mínimo cerca de la neutralidad y aumenta en medio ácido y alcalino. **Mineralogía, área reactiva y edad.** Las tasas medidas en campo son menores que las de laboratorio en varios órdenes de magnitud y decrecen con la duración de la exposición, por agotamiento de sitios reactivos, recubrimientos secundarios y soluciones cercanas al equilibrio {cite:p}`white2003`.
+
+Una revisión general de estos controles y de su expresión en perfiles tropicales puede consultarse en {cite:t}`formoso2006`.

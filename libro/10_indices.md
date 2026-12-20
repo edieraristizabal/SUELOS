@@ -54,6 +54,10 @@ El saprolito M09A de la misma suite (24,53; 0,04; 0,08; 0,07) da CIA = 99: las p
 
 El índice de móviles (Imob), propuesto por Irfan y aplicado en el Valle de Aburrá, compara los álcalis y el calcio del material con los de la roca de referencia {cite:p}`aristizabal2005,duzgorenaydin2002`.
 
+### Rocas parentales heterogéneas
+
+Cuando el protolito varía de una capa a otra, como en secuencias metasedimentarias o gneises bandeados, las diferencias entre rocas pueden confundirse con meteorización. {cite:t}`price2003` compararon varios índices en perfiles sobre rocas metamórficas félsicas heterogéneas y concluyeron que el WIP es el más apropiado, porque usa solo álcalis y alcalinotérreos, muy móviles, y no supone que el aluminio sea inmóvil.
+
 ## Diagramas ternarios
 
 ### A–CN–K
@@ -147,6 +151,10 @@ Formas típicas de perfiles de τ: agotamiento con frente profundo, agotamiento 
 ### Supuestos que deben comprobarse
 
 El elemento de referencia puede no ser inmóvil, y el protolito puede no ser homogéneo. En Puerto Rico, el Ti no se conserva en los perfiles sobre rocas volcaniclásticas, mientras que el Zr es efectivamente inmóvil salvo cerca de la superficie, donde el polvo aporta Zr adicional {cite:p}`buss2017`. Conviene comparar relaciones Ti/Zr en todo el perfil, muestrear varias rocas frescas y evitar aplicar τ a depósitos transportados de fuentes mezcladas.
+
+### Selección de partículas y fauna
+
+En una ladera, el enriquecimiento aparente de un elemento en la parte baja puede no ser químico. {cite:t}`wackett2018` muestran que la excavación biológica de cuarzo y la posterior selección de partículas por el flujo superficial producen gradientes mineralógicos y geoquímicos que pueden interpretarse erróneamente como cambios en la tasa de meteorización. Antes de aplicar un balance de masa conviene revisar la granulometría y separar las posiciones que erosionan de las que acumulan.
 
 ## Qué índice usar
 

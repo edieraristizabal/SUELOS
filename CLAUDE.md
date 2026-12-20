@@ -18,8 +18,9 @@ Libro web en español (Jupyter Book 1.x) para pregrado avanzado y posgrado en ge
 
 ## Pendientes
 - Contrastar con los originales los umbrales de la tabla de Deere y Patton (1971) y los de CIC de horizontes óxicos.
-- Incorporar el cuaderno de NotebookLM «Meteorización» (no se pudo autenticar).
+- Releer en el original Tardy y Nahon (1985): el visor no dio texto y solo se usaron ideas cualitativas.
 - El CIA publicado de la muestra M69B (9) parece errata; el cálculo da ~49.
 
 ## Registro de cambios
+- 2026-12-20: se incorporan al libro fuentes del cuaderno NotebookLM «Meteorización» (capítulos 5, 6, 7, 10, 15, 17 y 18; 9 referencias nuevas).
 - 2026-12-20: creación del libro (presentación, 18 capítulos, referencias, figuras, despliegue a GitHub Pages).

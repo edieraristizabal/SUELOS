@@ -36,6 +36,10 @@ La evidencia sobre la sensibilidad climática de la meteorización depende de la
 - En regolitos graníticos, la energía de activación aparente del Na varía entre 69 y 136 kJ/mol según el balance de agua {cite:p}`rasmussen2011`.
 - A escala de cuenca, la hidrología controla la retroalimentación: la concentración de solutos se acerca a un máximo termodinámico, y el flujo de meteorización depende de la escorrentía y del tiempo de residencia del agua, que el relieve modifica {cite:p}`maher2014`.
 
+### El peso de los basaltos
+
+A partir de la química de ríos, {cite:t}`dupre2003` estiman que los basaltos continentales explican cerca del 30 % del CO₂ consumido por la meteorización de silicatos continentales, con una alterabilidad unas ocho veces mayor que la del granito. Su modelo da un consumo global de 11,7 × 10¹² mol de CO₂ por año para una atmósfera de 360 ppmv. De ahí que la posición latitudinal y la erupción de grandes provincias basálticas importen para el clima a escala geológica.
+
 ## Levantamiento de montañas y enfriamiento
 
 {cite:t}`raymo1992` plantearon que el levantamiento del Himalaya y el Tíbet aumentó la meteorización de silicatos y contribuyó al enfriamiento cenozoico. La idea depende de que la erosión incremente la meteorización de forma suficiente. Los modelos de suministro la apoyan {cite:p}`hilley2010`; la no linealidad en paisajes con deslizamientos la atenúa {cite:p}`gabet2007`; y el papel de la meteorización en roca profunda puede sostener la retroalimentación donde la erosión es alta {cite:p}`west2012`. Además, debe existir un mecanismo que equilibre el ciclo, o el CO₂ se agotaría en pocos millones de años.

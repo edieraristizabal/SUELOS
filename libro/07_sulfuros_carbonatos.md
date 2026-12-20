@@ -42,6 +42,10 @@ Cada mol de pirita libera cuatro moles de protones.
 
 En suelos inundados con materia orgánica y sulfato ocurre el proceso inverso: la reducción bacteriana forma sulfuros, y su drenaje posterior genera **suelos sulfatados ácidos**.
 
+### Cuando el sulfuro no se oxida
+
+La profundidad de la alteración y la del frente de oxidación no tienen que coincidir. En filitas grafitosas bajo un perfil laterítico en Malasia, la plagioclasa y la sericita se habían transformado en caolinita mientras la pirita y el grafito permanecían estables, señal de meteorización en condiciones anaerobias; la roca solo podía considerarse fresca unos 65 a 70 m por debajo del frente somero de oxidación {cite:p}`wiesner1999`. Un macizo de color oscuro y aspecto sano puede tener la resistencia de un suelo, y al exponerlo en una excavación la pirita todavía intacta comienza a oxidarse.
+
 ## Carbonatos
 
 La calcita (CaCO₃) y la dolomita (CaMg(CO₃)₂) se disuelven de forma esencialmente congruente:

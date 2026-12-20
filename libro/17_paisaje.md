@@ -23,6 +23,12 @@ Funciones de producción de suelo y espesor estacionario donde la producción ig
 
 Si la erosión excede la producción máxima $P_0$, la ladera pierde su manto y aflora la roca. La cuestión es la **relación entre tasas**, no la tasa de meteorización por sí sola.
 
+## La geometría del frente
+
+El balance anterior representa un frente único que desciende. {cite:t}`phillips2019` muestran que en muchos perfiles la transición es gradual, el frente es irregular y discontinuo, y los flujos de masa no son solo descendentes: también ascienden, por capilaridad y biota, o siguen lateralmente contactos, estructuras y límites texturales. Cuando hay un espesor importante de roca meteorizada, proponen un proceso en tres etapas (roca a roca alterada, roca alterada a regolito y regolito a suelo) que ocurren simultáneamente en distintos puntos del perfil.
+
+Los modelos de evolución del paisaje han empezado a acoplar esta evolución vertical con el transporte lateral, para que las propiedades del suelo y la topografía cambien juntas {cite:p}`minasny2015`.
+
 ## Regímenes limitados por suministro y por cinética
 
 ```{figure} images/erosion_meteorizacion.png

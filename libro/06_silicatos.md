@@ -121,6 +121,10 @@ $$\mathrm{Mg_2SiO_4 + 4CO_2 + 4H_2O \rightarrow 2Mg^{2+} + 4HCO_3^- + H_4SiO_4}$
 
 El componente fayalítico se oxida y precipita óxidos de hierro en las fracturas. El producto pardo-rojizo conocido como **iddingsita** es una mezcla submicroscópica de esmectita y goethita orientada según el cristal original.
 
+### Alteración orientada de olivino y piroxeno
+
+Los estudios de microscopía electrónica muestran que parte de la alteración no pasa por la disolución completa. En el olivino se forman canales de disolución que se rellenan con cristales de saponita orientados respecto al mineral huésped, acompañados de goethita; en una segunda etapa el agua circula con más libertad por los canales y ambas fases siguen creciendo. En piroxenos se ha descrito el paso de hedenbergita a nontronita con continuidad óptica y volumen constante {cite:p}`wilson2004`. La forma y la orientación del producto informan así sobre el mecanismo, algo que un análisis químico total no puede distinguir.
+
 ## Cuarzo
 
 El cuarzo se disuelve muy lentamente y domina la fracción arena de los suelos sobre rocas félsicas. No es inerte: en perfiles muy antiguos muestra corrosión y su disolución contribuye de forma apreciable a la sílice exportada.
