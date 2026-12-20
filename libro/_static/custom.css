@@ -1,0 +1,12 @@
+/* Nombre del libro encima de la figura en el menú lateral */
+.bd-sidebar-primary .navbar-brand.logo {
+  flex-direction: column;
+  align-items: center;
+}
+.bd-sidebar-primary .navbar-brand.logo .logo__title {
+  order: -1;
+  margin: 0 0 0.5rem 0;
+  font-size: 1.8rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
