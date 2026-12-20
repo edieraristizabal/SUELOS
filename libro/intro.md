@@ -12,7 +12,7 @@ Las ecuaciones de meteorización están balanceadas y conviene verificarlas, por
 
 La primera es el **desequilibrio**. Los minerales formados a alta temperatura y presión, o en ausencia de oxígeno y agua líquida, son inestables en la superficie terrestre. La meteorización es la respuesta del sistema a ese desequilibrio.
 
-La segunda es el **agua como reactivo y como transporte**. El agua aporta protones, oxígeno disuelto y ligandos, pero sobre todo retira los productos. Sin evacuación de solutos las reacciones se detienen al alcanzar la saturación, por lo que el drenaje controla qué mineral secundario se forma.
+La segunda es el **agua como reactivo y como transporte**. El agua aporta protones (iones H⁺, que son la acidez de la solución y se miden con el pH), oxígeno disuelto y ligandos, pero sobre todo retira los productos. Sin evacuación de solutos las reacciones se detienen al alcanzar la saturación, por lo que el drenaje controla qué mineral secundario se forma.
 
 La tercera es la **competencia de tasas**. Un perfil es el resultado transitorio o estacionario de la velocidad con que avanza el frente de meteorización frente a la velocidad con que la erosión retira material desde arriba.
 

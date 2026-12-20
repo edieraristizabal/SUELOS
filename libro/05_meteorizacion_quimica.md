@@ -8,7 +8,7 @@ El capítulo sigue el orden lógico del problema: qué enlaces y qué reactivos 
 
 En un **enlace iónico** predomina la atracción electrostática entre cationes y aniones (halita, y en buena medida la unión entre Ca²⁺ y CO₃²⁻ en la calcita). En un **enlace covalente** los átomos comparten electrones de forma direccional; el enlace Si–O tiene un carácter aproximadamente mitad covalente y es muy fuerte. Los puentes de hidrógeno y las fuerzas de van der Waals, mucho más débiles, mantienen unidas las capas de varios filosilicatos.
 
-La molécula de agua es **polar**: el oxígeno concentra carga negativa parcial y los hidrógenos carga positiva parcial. Por eso puede rodear iones (**solvatación**) y adherirse a superficies minerales, cuyos enlaces rotos exponen oxígenos con carga negativa y cationes con carga positiva. El agua además se disocia, $\mathrm{H_2O \rightleftharpoons H^+ + OH^-}$, y el protón, en realidad hidratado como hidronio, es pequeño y de alta densidad de carga.
+La molécula de agua es **polar**: el oxígeno concentra carga negativa parcial y los hidrógenos carga positiva parcial. Por eso puede rodear iones (**solvatación**) y adherirse a superficies minerales, cuyos enlaces rotos exponen oxígenos con carga negativa y cationes con carga positiva. El agua además se disocia, $\mathrm{H_2O \rightleftharpoons H^+ + OH^-}$, y el **protón** es el ion $\mathrm{H^+}$: un átomo de hidrógeno que ha perdido su único electrón y queda reducido a un núcleo con carga positiva. En agua no existe aislado, sino unido a una molécula de agua como ion hidronio ($\mathrm{H_3O^+}$), aunque por brevedad se escribe $\mathrm{H^+}$. Es la especie que define la acidez: el pH es $-\log a_{\mathrm{H^+}}$, de modo que una solución ácida es una solución con alta actividad de protones. Por su tamaño minúsculo y su carga concentrada, el protón es muy reactivo frente a los oxígenos de la superficie de los minerales, y de ahí viene el llamado ataque protónico (o ácido) a los silicatos.
 
 ### Fuentes de acidez
 
@@ -77,7 +77,7 @@ La {numref}`fig-solubilidad` explica la geoquímica de las lateritas: en el inte
 
 ## Hidrólisis
 
-Es la reacción más importante para los silicatos y la principal fuente de minerales de arcilla. El protón ataca los oxígenos de la superficie y los cationes pasan a la solución.
+Es la reacción más importante para los silicatos y la principal fuente de minerales de arcilla. El protón ($\mathrm{H^+}$, ver la sección «Enlaces, agua y protones») ataca los oxígenos de la superficie y los cationes pasan a la solución.
 
 Debe distinguirse del uso químico general del término, que designa la reacción de un ion con el agua. En meteorización, la hidrólisis de un silicato es el conjunto de protonación, extracción de cationes y ruptura de la red. Su indicio en campo es indirecto: feldespatos opacos y blanquecinos que se rayan con la uña, arcilla en pseudomorfos y, en el agua, bicarbonato como anión principal, porque el protón consumido procede del ácido carbónico y deja su base conjugada en solución.
 

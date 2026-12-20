@@ -13,6 +13,20 @@ Ninguna de las dos es una versión simplificada de la otra. El mismo metro de ma
 Horizontes maestros. No todos los perfiles los presentan todos.
 ```
 
+```{figure} images/web/sap_madagascar.jpg
+:name: fig-sap-mdg
+:width: 85%
+
+Perfil de saprolito en gneises precámbricos meteorizados, centro de Madagascar: la fábrica de la roca (bandas blancas de cuarzo y feldespato alterado) se conserva dentro de un material rojo ya arcilloso. Fotografía de Diorit, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Saprolite_central_Madagascar.JPG), licencia CC BY-SA 3.0.
+```
+
+```{figure} images/web/alisol.jpg
+:name: fig-alisol
+:width: 25%
+
+Monolito de un Alisol alumi-háplico de Perú (referencia PE006 en la exhibición): la transición gradual de color y estructura con la profundidad ilustra los horizontes. Fotografía de Rockwurm, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Alumi-haplic_Alisol.JPG), licencia CC BY-SA 3.0.
+```
+
 ```{table} Horizontes maestros
 :name: tab-horizontes
 

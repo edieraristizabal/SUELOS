@@ -46,6 +46,13 @@ El **regolito** es todo el manto de material no consolidado o alterado que recub
 Relación entre solum, suelo residual, saprolito, roca parcialmente meteorizada y regolito en un perfil desarrollado in situ.
 ```
 
+```{figure} images/web/sap_nuevomexico.jpg
+:name: fig-sap-nm
+:width: 85%
+
+Saprolito diaclasado en un corte de carretera, San Augustin Pass, montañas Organ, Nuevo México: la roca es muy friable y conserva las diaclasas y la fábrica heredada. Fotografía de James St. John, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Jointed_saprolite_(San_Augustin_Pass,_Organ_Mountains,_New_Mexico,_USA)_1.jpg), licencia CC BY 2.0.
+```
+
 La base del regolito recibe el nombre de **frente de meteorización**. No es una superficie plana: sigue fracturas, contactos y zonas de cizalla, y puede dejar **núcleos de roca** (*corestones*) rodeados por material completamente alterado.
 
 ### Qué controla el espesor del regolito

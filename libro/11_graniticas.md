@@ -30,6 +30,13 @@ Antes de interpretar un perfil conviene una descripción petrográfica de la roc
 Perfil idealizado sobre granitoide en clima tropical húmedo.
 ```
 
+```{figure} images/web/granito_huevos.jpg
+:name: fig-granito-huevos
+:width: 85%
+
+Bloques graníticos redondeados («huevos de granito») en Bull's Party, Namibia: la meteorización actúa desde las diaclasas y deja núcleos redondeados. Fotografía de Mozzihh, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bull's_Party_granite_eggs_1412-1603.jpg), licencia CC BY-SA 4.0.
+```
+
 El avance diferencial desde las diaclasas deja núcleos de roca redondeados embebidos en saprolito, que al exhumarse forman campos de bloques. En el interior de un perfil, el límite entre roca meteorizada y saprolito es muy irregular porque lo controlan el agua subterránea y las redes de diaclasas {cite:p}`aristizabal2005`.
 
 ## Por qué los perfiles son tan profundos
