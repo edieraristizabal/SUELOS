@@ -24,13 +24,6 @@ La anisotropía orienta el daño. En esquistos y gneises las grietas siguen la f
 
 La **meteorización física o mecánica** fragmenta la roca sin cambiar apreciablemente su composición. Actúa cuando los esfuerzos superan la resistencia a la tensión, por lo general mediante el crecimiento lento (subcrítico) de grietas preexistentes.
 
-```{figure} images/meteorizacion_fisica.png
-:name: fig-fisica
-:width: 95%
-
-Mecanismos principales de fragmentación.
-```
-
 ```{table} Mecanismos de meteorización física
 :name: tab-fisica
 
@@ -49,6 +42,13 @@ Mecanismos principales de fragmentación.
 
 El agua aumenta cerca de 9 % de volumen al congelarse, pero el daño principal proviene de la migración de agua hacia el frente de congelación y del crecimiento de lentes de hielo, más eficaz entre aproximadamente −3 y −8 °C. Modelos de la zona crítica muestran que el daño por heladas puede imprimir asimetrías en el espesor de la roca debilitada según la orientación de la ladera {cite:p}`anderson2013`, y que durante el último máximo glacial los procesos periglaciares pudieron producir sedimento en extensos paisajes no glaciados que hoy son templados {cite:p}`marshall2015`. En el trópico, este mecanismo se restringe a la alta montaña, pero recuerda que un regolito puede ser herencia de un clima distinto del actual.
 
+```{figure} images/web/fis_gelifraccion.jpg
+:name: fig-gelifraccion
+:width: 60%
+
+Bloque de roca fragmentado por ciclos de congelación y deshielo, sur de Islandia: las fracturas se abren siguiendo la anisotropía de la roca. Fotografía de Till Niermann, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Weathering_freeze_thaw_action_iceland.jpg), licencia CC BY-SA 3.0.
+```
+
 La herencia periglaciar es pertinente en los Andes por encima de unos 3000 a 3500 m, donde hubo hielo y heladas intensas en los periodos fríos del Pleistoceno. Depósitos de bloques angulares, laderas regularizadas y suelos delgados sobre roca muy fracturada pueden ser producto de ese clima y no del actual. Al estimar tasas con nucleidos cosmogénicos en esas zonas hay que considerar que el material pudo exponerse y enterrarse varias veces.
 
 ### Expansión química y fracturamiento
@@ -63,11 +63,25 @@ Cuando este proceso actúa sobre bloques delimitados por diaclasas, el frente av
 
 Al erosionarse la carga, el esfuerzo vertical cae más rápido que el horizontal. Cerca de superficies convexas sometidas a compresión horizontal aparecen esfuerzos de tracción perpendiculares a la superficie que abren **diaclasas de lajamiento** subparalelas al terreno. El mismo campo de esfuerzos controla la densidad de fracturas abiertas en profundidad y, con ella, el acceso del agua {cite:p}`stclair2015`.
 
+```{figure} images/web/fis_exfoliacion.jpg
+:name: fig-exfoliacion
+:width: 85%
+
+Lajas de exfoliación (diaclasas de lajamiento) en una ladera de granito, subparalelas a la superficie topográfica. Fotografía de Dexter Perkins (GeoDIL), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Exfoliation_(GeoDIL_number_-_553).jpg), dominio público (CC0).
+```
+
 El lajamiento produce láminas cuyo espesor aumenta con la profundidad y cuya orientación copia la topografía que existía cuando se formaron. Si el relieve cambia después, las diaclasas pueden quedar oblicuas a la ladera actual. Cuando buzan paralelas a la pendiente son superficies de falla preferentes y vías de agua laterales, que concentran la alteración y dejan planos arcillosos dentro del saprolito. En excavaciones profundas, la descarga artificial puede provocar el mismo fenómeno en escalas de tiempo de ingeniería.
 
 ### Cristalización de sales y humedecimiento
 
 La presión de cristalización aumenta con el grado de sobresaturación de la solución respecto a la sal; por eso los ciclos de humectación y secado son más destructivos que la mera presencia de sales. En lodolitas y lutitas, el desmoronamiento (*slaking*) combina hinchamiento de arcillas, succión y compresión del aire atrapado, y se evalúa con el ensayo de durabilidad.
+
+```{figure} images/web/fis_tafoni.jpg
+:name: fig-tafoni
+:width: 80%
+
+Cavidades alveolares (*tafoni*) en bloques de granito cerca de Corte, Córcega, un rasgo asociado a la cristalización de sales y a la desagregación granular desde el interior de la roca. Fotografía de Cardioceras, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Tafoni_in_granite_near_Corte_in_Corsica.jpg), licencia CC BY-SA 4.0.
+```
 
 El daño salino requiere que la cristalización ocurra dentro de los poros (subflorescencia); las costras superficiales son vistosas pero poco destructivas. Los poros pequeños conectados con poros grandes favorecen presiones altas. En el trópico húmedo el mecanismo es marginal en la naturaleza, pero relevante en obras: concretos y rocas ornamentales cerca de la costa, y rellenos con sulfuros donde precipitan yeso y sulfatos de hierro que levantan pisos.
 
@@ -76,6 +90,13 @@ El ensayo de durabilidad somete fragmentos a ciclos normalizados de secado, rota
 ### Fuego, raíces y fauna
 
 Los incendios producen gradientes térmicos intensos que desprenden lajas; en el trópico las rozas y quemas son su principal forma. Las raíces ejercen presiones de crecimiento y, al morir, dejan conductos; el volcamiento de árboles arranca roca y mezcla el perfil. Los hongos penetran minerales y abren poros tubulares de pocos micrómetros, observados en feldespatos y hornblendas de horizontes eluviales {cite:p}`jongmans1997`.
+
+```{figure} images/web/fis_raices.jpg
+:name: fig-raices
+:width: 45%
+
+Bloque de roca sedimentaria fracturado y colonizado por raíces y vegetación: las raíces penetran las grietas y las ensanchan por crecimiento. Fotografía de Tubogmichael, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Physical_weathering_(mechanical_breakdown)_of_sedimentary_rock_boulder_by_tree_roots.jpg), licencia CC BY-SA 4.0.
+```
 
 Las termitas y hormigas transportan material fino desde decenas de centímetros o metros de profundidad hasta la superficie y construyen montículos cuya textura y química difieren del suelo circundante. Las lombrices ingieren suelo y lo devuelven en agregados estables. A largo plazo esta mezcla crea una capa homogénea separada del saprolito por una línea de piedras, porque los clastos grandes no pueden ser transportados y se hunden relativamente. El mismo rasgo puede producirse por transporte en la ladera, de modo que su interpretación exige observar la litología y orientación de los clastos.
 

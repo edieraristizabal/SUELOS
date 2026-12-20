@@ -22,6 +22,7 @@ Libro web en español (Jupyter Book 1.x) para pregrado avanzado y posgrado en ge
 - El CIA publicado de la muestra M69B (9) parece errata; el cálculo da ~49.
 
 ## Registro de cambios
+- 2026-12-20: capítulo 4: el esquema de mecanismos de meteorización física se sustituye por cuatro fotografías de Wikimedia Commons (gelifracción, exfoliación, tafoni, raíces) con créditos y licencias en el pie; se retira `images/meteorizacion_fisica.png`. Las figuras de Pinterest del curso de Geomorfología no se usaron porque son de terceros con marca de agua.
 - 2026-12-20: definiciones e historia de las clasificaciones de perfiles a partir de Aristizábal et al. (2011), aportado por el autor (capítulos 1, 3, 4 y 15; 14 referencias). De ese artículo no se incluyeron los datos de laboratorio.
 - 2026-12-20: se oculta la barra superior con buscador; queda el buscador del menú lateral (`_static/custom.css`).
 - 2026-12-20: nombre SUELOS en el menú lateral, encima del logo (`_config.yml` y `_static/custom.css`).

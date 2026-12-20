@@ -125,8 +125,6 @@ La etapa siguiente fue la normalización y la extensión a cualquier tipo de roc
 | 1997 | Wesley e Irfan | Clasificación de suelos residuales por composición y estructura |
 ```
 
-Esta historia es la base de una síntesis aplicada a dos perfiles sobre rocas ígneas del Valle de Aburrá, en la que se combinaron la graduación de {cite:t}`little1969` con los criterios británicos y de Hong Kong, y se distinguieron tres niveles: suelo residual (grado VI), completamente meteorizado (V) y altamente meteorizado (IV) {cite:p}`aristizabal2011`.
-
 ### El límite entre comportamiento de suelo y de roca
 
 El perfil básico puede reducirse a cuatro elementos: horizontes móviles, roca totalmente meteorizada, roca parcialmente meteorizada y roca fresca. Lo decisivo para el ingeniero es qué controla la deformación: en la parte alta, la masa de suelo; en la baja, las discontinuidades del macizo. Entre ambas existe una zona de transición que no puede tratarse con seguridad solo como suelo ni solo como roca {cite:p}`aristizabal2011`.
