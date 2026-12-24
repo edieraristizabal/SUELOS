@@ -158,6 +158,13 @@ El informe de 1990 sobre suelos residuales tropicales agrupa bajo ese nombre el 
 | VI | Suelo residual | Estructura y fábrica destruidas; cambio de volumen | Suelo homogéneo, sin vetas reconocibles |
 ```
 
+```{figure} images/web/ehlen2005_grados.png
+:name: fig-ehlen-grados
+:width: 55%
+
+Perfil de meteorización con los grados I (roca fresca) a VI (suelo residual) y el suelo superficial, según la figura de {cite:t}`ehlen2005`. En el grado III las diaclasas se ensanchan y las superficies de los bloques se alteran; en el IV y el V quedan núcleos de roca dentro de una matriz de suelo cada vez mayor. Figura reproducida con fines didácticos; los derechos pertenecen a Elsevier.
+```
+
 ```{figure} images/dearman_talud.png
 :name: fig-dearman-talud
 :width: 95%
@@ -203,13 +210,9 @@ Correspondencia aproximada entre los grados de Dearman y las zonas de Deere y Pa
 | Roca fresca | R | II–I | III |
 ```
 
-### Más allá del grado: índices mecánicos de la meteorización
-
 La clasificación por grados es cualitativa. Se complementa con mediciones que cambian de manera sistemática desde I hasta VI: velocidad de ondas sísmicas, rebote del esclerómetro (martillo Schmidt), ensayo de carga puntual, durabilidad al humedecimiento y secado, porosidad, densidad seca y absorción. Ninguna es universal; cada litología requiere su propia calibración.
 
 Para combinar varias medidas conviene elegir las que responden en intervalos distintos. El esclerómetro y la carga puntual discriminan bien los grados I a III y dejan de funcionar en material deleznable; la densidad seca y la porosidad son útiles en todo el perfil; los ensayos de penetración solo sirven en los grados IV a VI. Los índices químicos del {doc}`capítulo 10 <10_indices>` pueden correlacionarse con propiedades mecánicas en una litología y sitio dados, pero las correlaciones no deben trasladarse a otra roca, porque la resistencia depende de la microfábrica y de la cementación además de la pérdida química.
-
-### Discontinuidades heredadas
 
 En los grados IV y V el material es un suelo por su resistencia intacta, pero un macizo por su estructura: las diaclasas, fallas y foliaciones se conservan, a menudo rellenas de arcilla u óxidos de manganeso, con resistencia mucho menor que la de la matriz. Una muestra pequeña de laboratorio no las incluye y sobrestima la resistencia de la ladera. La inspección de cortes y el registro estructural del saprolito son por ello parte de la caracterización, no un complemento.
 

@@ -22,6 +22,7 @@ Libro web en español (Jupyter Book 1.x) para pregrado avanzado y posgrado en ge
 - El CIA publicado de la muestra M69B (9) parece errata; el cálculo da ~49.
 
 ## Registro de cambios
+- 2026-12-24: capítulo 3: figura de los grados I–VI de Ehlen (2005, Geomorphology 67:7–21; DOI 10.1016/j.geomorph.2004.09.026), aportada por el autor, en `images/web/ehlen2005_grados.png`. Es la única figura de un artículo con derechos de terceros; se reproduce con crédito y por indicación del autor.
 - 2026-12-24: capítulo 3: figura original `dearman_talud` (corte de talud con los grados I–VI de Dearman) en la sección «Clasificación de Dearman»; se generó en `figuras.py`. No se encontró una figura de Dearman o Little con licencia abierta; el esquema de Little (1969) no se dibujó porque el libro no recoge sus seis clases.
 - 2026-12-24: capítulo 1: se distingue «depósito de vertiente» (gravedad) de «coluvial» (erosión y lavado de ladera) en texto, tablas y figura `insitu_transportado`. 
 - 2026-12-24: «coluvión/coluvial» revisado en los capítulos 2, 3, 14, 15 y 16: lo generado por gravedad pasa a «depósito de vertiente»; se conserva «coluvial» donde se habla de lavado y acumulación al pie de ladera (catena, tabla 16 y figuras).
