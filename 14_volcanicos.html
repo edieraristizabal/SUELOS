@@ -1,0 +1,874 @@
+
+<!DOCTYPE html>
+
+
+<html lang="es" data-content_root="./" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>14. Meteorización de materiales volcánicos &#8212; Meteorización y formación de suelos en ambientes tropicales</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="_static/styles/theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+<link href="_static/styles/pydata-sphinx-theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=03e43079" />
+    <link rel="stylesheet" type="text/css" href="_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
+    <link rel="stylesheet" type="text/css" href="_static/togglebutton.css?v=9c3e77be" />
+    <link rel="stylesheet" type="text/css" href="_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-thebe.css?v=4fa983c6" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=6a604523" />
+    <link rel="stylesheet" type="text/css" href="_static/custom.css?v=b11b0763" />
+  
+  <!-- So that users can add custom icons -->
+  <script defer src="_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb" />
+<link rel="preload" as="script" href="_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb" />
+
+    <script src="_static/documentation_options.js?v=78d55cf8"></script>
+    <script src="_static/doctools.js?v=9a2dae69"></script>
+    <script src="_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="_static/copybutton.js?v=f281be69"></script>
+    <script src="_static/scripts/sphinx-book-theme.js?v=fab101a9"></script>
+    <script>let toggleHintShow = 'Haz clic para mostrar';</script>
+    <script>let toggleHintHide = 'Haz clic para ocultar';</script>
+    <script>let toggleOpenOnPrint = 'true';</script>
+    <script src="_static/togglebutton.js?v=b8b12719"></script>
+    <script src="_static/translations.js?v=d190bf04"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="_static/design-tabs.js?v=fcb327ea"></script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script async="async" src="_static/sphinx-thebe.js?v=c100c467"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script>window.MathJax = {"options": {"processHtmlClass": "tex2jax_process|mathjax_process|math|output_area"}}</script>
+    <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = '14_volcanicos';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <link rel="canonical" href="https://edieraristizabal.github.io/SUELOS/14_volcanicos.html" />
+    <link rel="index" title="Índice" href="genindex.html" />
+    <link rel="search" title="Búsqueda" href="search.html" />
+    <link rel="next" title="15. Suelos lateríticos" href="15_lateriticos.html" />
+    <link rel="prev" title="13. Meteorización de dunitas y serpentinitas" href="13_dunitas_serpentinitas.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="docsearch:language" content="es"/>
+  <meta name="docsearch:version" content="" />
+  
+    
+    <script src="_static/searchtools.js"></script>
+    <script src="_static/language_data.js"></script>
+    <script src="searchindex.js"></script>
+  
+  </head>
+  <body data-default-mode="">
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Saltar al contenido principal</a></div>
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Volver arriba</button>
+  
+  
+  
+  
+  <dialog id="pst-search-dialog">
+    
+<form class="bd-search d-flex align-items-center"
+      action="search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search..."
+         aria-label="Search..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Advertencia de versión"></aside>
+</div>
+
+  
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Navegación del sitio">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Búsqueda" aria-label="Búsqueda" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Búsqueda</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Búsqueda" aria-label="Búsqueda" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Búsqueda</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+    <button class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="En esta página">
+      <span class="fa-solid fa-outdent"></span>
+    </button>
+  
+</div>
+
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+    
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="intro.html">
+  
+  
+  
+  
+  
+    
+    
+      
+    
+    
+    <img src="_static/logo.png" class="logo__image only-light" alt=""/>
+    <img src="_static/logo.png" class="logo__image only-dark pst-js-only" alt=""/>
+  
+  
+    <p class="title logo__title">SUELOS</p>
+  
+</a></div>
+        <div class="sidebar-primary-item">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Búsqueda" aria-label="Búsqueda" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Búsqueda</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button></div>
+        <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
+    <div class="bd-toc-item navbar-nav active">
+        <p aria-level="2" class="caption" role="heading"><span class="caption-text">Parte I: El suelo y su perfil</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="01_suelo_regolito.html">1. Suelo y regolito</a></li>
+<li class="toctree-l1"><a class="reference internal" href="02_pedogenesis.html">2. Pedología y procesos formadores del suelo</a></li>
+<li class="toctree-l1"><a class="reference internal" href="03_perfiles.html">3. El perfil de suelo y de meteorización</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Parte II: Procesos de meteorización</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="04_meteorizacion_fisica.html">4. La roca y la meteorización física</a></li>
+<li class="toctree-l1"><a class="reference internal" href="05_meteorizacion_quimica.html">5. Meteorización química</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Parte III: Meteorización de minerales</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="06_silicatos.html">6. Meteorización de los silicatos</a></li>
+<li class="toctree-l1"><a class="reference internal" href="07_sulfuros_carbonatos.html">7. Meteorización de sulfuros y carbonatos</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Parte IV: Productos secundarios e índices</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="08_arcillas.html">8. Arcillas secundarias: mineralogía y familias</a></li>
+<li class="toctree-l1"><a class="reference internal" href="09_cic_ph.html">9. Capacidad de intercambio catiónico y pH</a></li>
+<li class="toctree-l1"><a class="reference internal" href="10_indices.html">10. Índices de meteorización química</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Parte V: Litologías y ambientes</span></p>
+<ul class="current nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="11_graniticas.html">11. Meteorización de rocas graníticas</a></li>
+<li class="toctree-l1"><a class="reference internal" href="12_basicas.html">12. Meteorización de rocas básicas</a></li>
+<li class="toctree-l1"><a class="reference internal" href="13_dunitas_serpentinitas.html">13. Meteorización de dunitas y serpentinitas</a></li>
+<li class="toctree-l1 current active"><a class="current reference internal" href="#">14. Meteorización de materiales volcánicos</a></li>
+<li class="toctree-l1"><a class="reference internal" href="15_lateriticos.html">15. Suelos lateríticos</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Parte VI: Paisaje y clima</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="16_catena.html">16. La catena de suelos</a></li>
+<li class="toctree-l1"><a class="reference internal" href="17_paisaje.html">17. Meteorización y evolución del paisaje</a></li>
+<li class="toctree-l1"><a class="reference internal" href="18_clima.html">18. Meteorización de silicatos y regulación del clima</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Referencias</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="referencias.html">Referencias</a></li>
+</ul>
+
+    </div>
+</nav></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+
+<div class="sbt-scroll-pixel-helper"></div>
+
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item"><button class="sidebar-toggle primary-toggle btn btn-sm" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <span class="fa-solid fa-bars"></span>
+</button></div>
+      
+    </div>
+  
+  
+    <div class="header-article-items__end">
+      
+        <div class="header-article-item">
+
+<div class="article-header-buttons">
+
+
+
+
+
+<div class="dropdown dropdown-source-buttons">
+  <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Source repositories">
+    <i class="fab fa-github"></i>
+  </button>
+  <ul class="dropdown-menu">
+      
+      
+      
+      <li><a href="https://github.com/edieraristizabal/SUELOS" target="_blank"
+   class="btn btn-sm btn-source-repository-button dropdown-item"
+   title="Repositorio de origen"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fab fa-github"></i>
+  </span>
+<span class="btn__text-container">Repository</span>
+</a>
+</li>
+      
+      
+      
+      
+      <li><a href="https://github.com/edieraristizabal/SUELOS/issues/new?title=Issue%20on%20page%20%2F14_volcanicos.html&body=Your%20issue%20content%20here." target="_blank"
+   class="btn btn-sm btn-source-issues-button dropdown-item"
+   title="Abrir un problema"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-lightbulb"></i>
+  </span>
+<span class="btn__text-container">Open issue</span>
+</a>
+</li>
+      
+  </ul>
+</div>
+
+
+
+
+
+
+<div class="dropdown dropdown-download-buttons">
+  <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Descarga esta pagina">
+    <i class="fas fa-download"></i>
+  </button>
+  <ul class="dropdown-menu">
+      
+      
+      
+      <li><a href="_sources/14_volcanicos.md" target="_blank"
+   class="btn btn-sm btn-download-source-button dropdown-item"
+   title="Descargar archivo fuente"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file"></i>
+  </span>
+<span class="btn__text-container">.md</span>
+</a>
+</li>
+      
+      
+      
+      
+      <li>
+<button onclick="window.print()"
+  class="btn btn-sm btn-download-pdf-button dropdown-item"
+  title="Imprimir en PDF"
+  data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file-pdf"></i>
+  </span>
+<span class="btn__text-container">.pdf</span>
+</button>
+</li>
+      
+  </ul>
+</div>
+
+
+
+
+<button onclick="toggleFullScreen()"
+  class="btn btn-sm btn-fullscreen-button pst-navbar-icon"
+  title="Modo de pantalla completa"
+  data-bs-placement="bottom" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-expand"></i>
+  </span>
+
+</button>
+
+
+
+<button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button pst-js-only" aria-label="Tema" data-bs-title="Tema"  data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <i class="theme-switch fa-solid fa-sun                fa-lg" data-mode="light" title="Claro"></i>
+  <i class="theme-switch fa-solid fa-moon               fa-lg" data-mode="dark"  title="Oscuro"></i>
+  <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"  title="Sistema"></i>
+</button>
+
+
+<button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Búsqueda" aria-label="Búsqueda" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+</button>
+<button class="sidebar-toggle secondary-toggle btn btn-sm pst-navbar-icon" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <span class="fa-solid fa-list"></span>
+</button>
+</div></div>
+      
+    </div>
+  
+</div>
+</div>
+              
+              
+
+<div id="jb-print-docs-body" class="onlyprint">
+    <h1>Meteorización de materiales volcánicos</h1>
+    <!-- Table of contents -->
+    <div id="print-main-content">
+        <div id="jb-print-toc">
+            
+            <div>
+                <h2> Contenido </h2>
+            </div>
+            <nav aria-label="Page">
+                <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#el-material-de-partida">14.1. El material de partida</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#componentes-de-una-tefra">14.1.1. Componentes de una tefra</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#por-que-el-vidrio-es-inestable">14.1.2. Por qué el vidrio es inestable</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#hidratacion-y-disolucion">14.1.3. Hidratación y disolución</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#productos-de-la-alteracion">14.2. Productos de la alteración</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#alofana-e-imogolita">14.2.1. Alófana e imogolita</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#dos-familias-de-andisoles">14.2.2. Dos familias de Andisoles</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#halloysita-silice-y-arcillas-cristalinas">14.2.3. Halloysita, sílice y arcillas cristalinas</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#como-se-reconocen">14.2.4. Cómo se reconocen</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#andosoles-criterios-propiedades-y-consecuencias">14.3. Andosoles: criterios, propiedades y consecuencias</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#propiedades-andicas">14.3.1. Propiedades ándicas</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#morfologia">14.3.2. Morfología</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#quimica-de-carga-variable">14.3.3. Química de carga variable</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#carbono">14.3.4. Carbono</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#comportamiento-fisico-y-mecanico">14.3.5. Comportamiento físico y mecánico</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#halloysita-sensibilidad-e-inestabilidad">14.4. Halloysita, sensibilidad e inestabilidad</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#la-dimension-temporal">14.5. La dimensión temporal</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#profundizacion-agradacion-y-enterramiento">14.5.1. Profundización, agradación y enterramiento</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#velocidades">14.5.2. Velocidades</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#umbrales-pedogenicos-la-leccion-de-hawai">14.5.3. Umbrales pedogénicos: la lección de Hawái</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#materiales-volcaniclasticos-antiguos">14.6. Materiales volcaniclásticos antiguos</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#en-los-andes-del-norte">14.7. En los Andes del norte</a></li>
+</ul>
+            </nav>
+        </div>
+    </div>
+</div>
+
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <section class="tex2jax_ignore mathjax_ignore" id="meteorizacion-de-materiales-volcanicos">
+<h1><span class="section-number">14. </span>Meteorización de materiales volcánicos<a class="headerlink" href="#meteorizacion-de-materiales-volcanicos" title="Link to this heading">#</a></h1>
+<p>Las cenizas, pómez, escorias y demás piroclastos originan suelos cuyo comportamiento químico y mecánico no se parece al de los demás materiales tropicales. La razón es doble: el material de partida es muy reactivo y los primeros productos no son arcillas cristalinas sino sólidos de orden de corto alcance. Los Andisoles ocupan cerca de 124 millones de hectáreas, alrededor del 0,84 % de la superficie libre de hielo, concentrados en el Cinturón de Fuego del Pacífico y otras zonas de volcanismo activo o reciente <span class="bibtex-citation" id="id1">[<a class="reference internal" href="referencias.html#id102" title="P. A. McDaniel, D. J. Lowe, O. Arnalds, and C.-L. Ping. Andisols. In P. M. Huang, Y. Li, and M. E. Sumner, editors, Handbook of Soil Sciences: Properties and Processes, pages 33.29–33.48. CRC Press, 2 edition, 2012.">McDaniel <em>et al.</em>, 2012</a>]</span>.</p>
+<p>El capítulo sigue al material desde la erupción hasta el suelo maduro: qué contiene una tefra, qué sólidos precipitan y por qué, qué propiedades resultan, cómo se construye el perfil en el tiempo y qué implica para las laderas andinas.</p>
+<section id="el-material-de-partida">
+<h2><span class="section-number">14.1. </span>El material de partida<a class="headerlink" href="#el-material-de-partida" title="Link to this heading">#</a></h2>
+<section id="componentes-de-una-tefra">
+<h3><span class="section-number">14.1.1. </span>Componentes de una tefra<a class="headerlink" href="#componentes-de-una-tefra" title="Link to this heading">#</a></h3>
+<p>Una <strong>tefra</strong> contiene proporciones variables de vidrio, cristales (plagioclasa, piroxeno, anfíbol, olivino, cuarzo, óxidos de Fe y Ti) y fragmentos líticos. El vidrio domina en las fracciones finas de erupciones explosivas; sus esquirlas angulosas y los fragmentos vesiculares de pómez aportan porosidad interna, superficie y capacidad de retener agua <span class="bibtex-citation" id="id2">[<a class="reference internal" href="referencias.html#id102" title="P. A. McDaniel, D. J. Lowe, O. Arnalds, and C.-L. Ping. Andisols. In P. M. Huang, Y. Li, and M. E. Sumner, editors, Handbook of Soil Sciences: Properties and Processes, pages 33.29–33.48. CRC Press, 2 edition, 2012.">McDaniel <em>et al.</em>, 2012</a>]</span>.</p>
+<p>La proporción de cada componente cambia con la distancia al volcán por selección eólica: cerca se depositan líticos y cristales densos y pómez gruesa; lejos, predominan las esquirlas de vidrio. Por ello dos suelos de la misma erupción pueden tener materiales parentales químicamente distintos, y el protolito de un balance de masa debe muestrearse en la misma posición respecto a la fuente.</p>
+</section>
+<section id="por-que-el-vidrio-es-inestable">
+<h3><span class="section-number">14.1.2. </span>Por qué el vidrio es inestable<a class="headerlink" href="#por-que-el-vidrio-es-inestable" title="Link to this heading">#</a></h3>
+<p>El vidrio es un líquido sobreenfriado: carece de orden de largo alcance, tiene mayor energía libre que los minerales de igual composición y no presenta planos de clivaje que controlen el ataque, de modo que se disuelve por toda su superficie. Su reactividad disminuye al aumentar el contenido de sílice, porque una red más polimerizada tiene más puentes Si–O–Si que romper. En términos prácticos, el vidrio basáltico se altera antes que el andesítico y este antes que el riolítico. La granulometría y la permeabilidad pesan tanto como la composición: una ceniza fina y porosa expone mucha más superficie que una colada del mismo magma.</p>
+<p>La comparación cuantitativa entre vidrios debe hacerse por unidad de área y en condiciones controladas de pH y sílice disuelta, porque en el campo la diferencia composicional puede quedar oculta por la del tamaño de grano. En una secuencia de tefras de distinta composición, la capa más alterada no es necesariamente la más antigua.</p>
+</section>
+<section id="hidratacion-y-disolucion">
+<h3><span class="section-number">14.1.3. </span>Hidratación y disolución<a class="headerlink" href="#hidratacion-y-disolucion" title="Link to this heading">#</a></h3>
+<p>El ataque comienza con la difusión de agua en el vidrio y el intercambio de álcalis por protones, que deja una capa hidratada; continúa con la hidrólisis de la red y la liberación de Si, Al, Fe y bases. En basaltos subacuáticos o hidrotermales el producto es la palagonita; en suelos bien drenados, los sólidos de corto alcance que se describen abajo.</p>
+<p>La capa hidratada del vidrio engruesa con la raíz cuadrada del tiempo en condiciones de difusión, relación que ha servido para datar obsidianas. En granos finos la hidratación alcanza pronto todo el volumen y domina la disolución de la red. Los cristales de la tefra siguen mientras tanto su propia secuencia de Goldich, de modo que en suelos jóvenes sobreviven plagioclasa y anfíbol frescos dentro de una matriz ya transformada: esa combinación es un buen indicio de aporte de ceniza sobre un saprolito antiguo.</p>
+</section>
+</section>
+<section id="productos-de-la-alteracion">
+<h2><span class="section-number">14.2. </span>Productos de la alteración<a class="headerlink" href="#productos-de-la-alteracion" title="Link to this heading">#</a></h2>
+<figure class="align-default" id="fig-cenizas">
+<a class="reference internal image-reference" href="_images/secuencia_cenizas.png"><img alt="_images/secuencia_cenizas.png" src="_images/secuencia_cenizas.png" style="width: 98%;" />
+</a>
+<figcaption>
+<p><span class="caption-number">Figura 14.1 </span><span class="caption-text">Secuencia general de meteorización de tefras en clima húmedo.</span><a class="headerlink" href="#fig-cenizas" title="Link to this image">#</a></p>
+</figcaption>
+</figure>
+<p>La disolución rápida deja la solución sobresaturada respecto a varias fases a la vez. Precipitan primero las mal ordenadas, cinéticamente favorecidas, y no las cristalinas, que son más estables pero nuclean lentamente <span class="bibtex-citation" id="id3">[<a class="reference internal" href="referencias.html#id65" title="G. J. Churchman and D. J. Lowe. Alteration, formation, and occurrence of minerals in soils. In P. M. Huang, Y. Li, and M. E. Sumner, editors, Handbook of Soil Sciences. Vol. 1: Properties and Processes, pages 20.1–20.72. CRC Press, 2 edition, 2012.">Churchman and Lowe, 2012</a>, <a class="reference internal" href="referencias.html#id56" title="R. L. Parfitt. Allophane and imogolite: role in soil biogeochemical processes. Clay Minerals, 44:135–155, 2009. doi:10.1180/claymin.2009.044.1.135.">Parfitt, 2009</a>]</span>.</p>
+<div class="pst-scrollable-table-container"><table class="table" id="tab-fases-ceniza">
+<caption><span class="caption-number">Tabla 14.1 </span><span class="caption-text">Fases características de los suelos de ceniza</span><a class="headerlink" href="#tab-fases-ceniza" title="Link to this table">#</a></caption>
+<thead>
+<tr class="row-odd"><th class="head"><p>Fase</p></th>
+<th class="head"><p>Composición</p></th>
+<th class="head"><p>Morfología</p></th>
+<th class="head"><p>Superficie específica</p></th>
+<th class="head"><p>Extracción</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Alófana</p></td>
+<td><p>(1–2) SiO₂ · Al₂O₃ · (2–3) H₂O</p></td>
+<td><p>Esférulas huecas de 3,5–5 nm</p></td>
+<td><p>700–1500 m²/g (alófana e imogolita)</p></td>
+<td><p>Oxalato ácido de amonio</p></td>
+</tr>
+<tr class="row-odd"><td><p>Imogolita</p></td>
+<td><p>(OH)SiO₃ · Al₂(OH)₃</p></td>
+<td><p>Nanotubos de ~2 nm de diámetro externo, en haces</p></td>
+<td><p>700–1500 m²/g</p></td>
+<td><p>Oxalato</p></td>
+</tr>
+<tr class="row-even"><td><p>Ferrihidrita</p></td>
+<td><p>≈ Fe₅HO₈ · 4H₂O</p></td>
+<td><p>Partículas esféricas de 2–5 nm</p></td>
+<td><p>~200–500 m²/g</p></td>
+<td><p>Oxalato</p></td>
+</tr>
+<tr class="row-odd"><td><p>Complejos Al/Fe–humus</p></td>
+<td><p>variable</p></td>
+<td><p>Sin estructura mineral</p></td>
+<td><p>—</p></td>
+<td><p>Pirofosfato, oxalato</p></td>
+</tr>
+<tr class="row-even"><td><p>Halloysita</p></td>
+<td><p>Al₂Si₂O₅(OH)₄ · nH₂O</p></td>
+<td><p>Tubos, esferoides, placas</p></td>
+<td><p>Mucho menor que la de la alófana</p></td>
+<td><p>No se disuelve en oxalato</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Composiciones, tamaños y superficies según <span class="bibtex-citation" id="id4">McDaniel <em>et al.</em> [<a class="reference internal" href="referencias.html#id102" title="P. A. McDaniel, D. J. Lowe, O. Arnalds, and C.-L. Ping. Andisols. In P. M. Huang, Y. Li, and M. E. Sumner, editors, Handbook of Soil Sciences: Properties and Processes, pages 33.29–33.48. CRC Press, 2 edition, 2012.">2012</a>]</span>.</p>
+<section id="alofana-e-imogolita">
+<h3><span class="section-number">14.2.1. </span>Alófana e imogolita<a class="headerlink" href="#alofana-e-imogolita" title="Link to this heading">#</a></h3>
+<p>La <strong>alófana</strong> tiene dos variedades extremas: la rica en Al, con relación molar Al:Si cercana a 2 (la más común), y la rica en Si, con Al:Si cercana a 1. Sus paredes esféricas tienen perforaciones que exponen grupos (OH)Al(OH₂), a los que se debe la enorme afinidad por agua, fosfato, metales y materia orgánica. El contenido en horizontes B varía desde alrededor del 2 % en suelos poco alterados hasta más del 40 % en Andisoles bien desarrollados <span class="bibtex-citation" id="id5">[<a class="reference internal" href="referencias.html#id102" title="P. A. McDaniel, D. J. Lowe, O. Arnalds, and C.-L. Ping. Andisols. In P. M. Huang, Y. Li, and M. E. Sumner, editors, Handbook of Soil Sciences: Properties and Processes, pages 33.29–33.48. CRC Press, 2 edition, 2012.">McDaniel <em>et al.</em>, 2012</a>]</span>. La <strong>imogolita</strong> aparece sobre todo en horizontes B, donde domina el ataque por ácido carbónico, y es escasa en horizontes A, donde dominan los ácidos orgánicos.</p>
+<p>Ambas tienen carga variable: positiva en medio ácido y negativa al subir el pH, con punto de carga cero que depende de la relación Al:Si. Forman agregados estables muy porosos que retienen agua en poros nanométricos, de la que solo una parte está disponible para las plantas. Su persistencia requiere humedad continua y sílice baja o moderada; la desecación intensa favorece su conversión a fases cristalinas.</p>
+</section>
+<section id="dos-familias-de-andisoles">
+<h3><span class="section-number">14.2.2. </span>Dos familias de Andisoles<a class="headerlink" href="#dos-familias-de-andisoles" title="Link to this heading">#</a></h3>
+<p>La distinción más importante para predecir propiedades es esta <span class="bibtex-citation" id="id6">[<a class="reference internal" href="referencias.html#id102" title="P. A. McDaniel, D. J. Lowe, O. Arnalds, and C.-L. Ping. Andisols. In P. M. Huang, Y. Li, and M. E. Sumner, editors, Handbook of Soil Sciences: Properties and Processes, pages 33.29–33.48. CRC Press, 2 edition, 2012.">McDaniel <em>et al.</em>, 2012</a>]</span>:</p>
+<ul class="simple">
+<li><p><strong>Andisoles alofánicos:</strong> dominados por alófana, con imogolita y ferrihidrita subordinadas; acidez moderada.</p></li>
+<li><p><strong>Andisoles no alofánicos:</strong> dominados por complejos Al/Fe–humus; muy ácidos, con pH(H₂O) que puede ser menor de 4,5 en suelos no cultivados con mucha materia orgánica, y con toxicidad por aluminio. En Japón representan cerca del 30 % de los suelos sobre tefra.</p></li>
+</ul>
+<p>El mecanismo que separa ambas vías es la competencia por el aluminio. Si hay abundantes ligandos orgánicos y el pH es bajo, el Al queda complejado y no está disponible para combinarse con la sílice (efecto <strong>antialofánico</strong>). Si el pH es mayor y el Al no está secuestrado, coprecipita con la sílice como alófana o imogolita.</p>
+<figure class="align-default" id="fig-vias-ceniza">
+<a class="reference internal image-reference" href="_images/vias_ceniza.png"><img alt="_images/vias_ceniza.png" src="_images/vias_ceniza.png" style="width: 98%;" />
+</a>
+<figcaption>
+<p><span class="caption-number">Figura 14.2 </span><span class="caption-text">Vías de formación de la fracción coloidal según acidez, materia orgánica y actividad de la sílice. Esquema.</span><a class="headerlink" href="#fig-vias-ceniza" title="Link to this image">#</a></p>
+</figcaption>
+</figure>
+</section>
+<section id="halloysita-silice-y-arcillas-cristalinas">
+<h3><span class="section-number">14.2.3. </span>Halloysita, sílice y arcillas cristalinas<a class="headerlink" href="#halloysita-silice-y-arcillas-cristalinas" title="Link to this heading">#</a></h3>
+<p>La <strong>halloysita</strong> se forma con relativa rapidez y se favorece donde la sílice en solución se mantiene alta: menor precipitación, estación seca, drenaje restringido o material parental rico en Si <span class="bibtex-citation" id="id7">[<a class="reference internal" href="referencias.html#id17" title="E. Joussein, S. Petit, J. Churchman, B. Theng, D. Righi, and B. Delvaux. Halloysite clay minerals — a review. Clay Minerals, 40:383–426, 2005. doi:10.1180/0009855054040180.">Joussein <em>et al.</em>, 2005</a>, <a class="reference internal" href="referencias.html#id102" title="P. A. McDaniel, D. J. Lowe, O. Arnalds, and C.-L. Ping. Andisols. In P. M. Huang, Y. Li, and M. E. Sumner, editors, Handbook of Soil Sciences: Properties and Processes, pages 33.29–33.48. CRC Press, 2 edition, 2012.">McDaniel <em>et al.</em>, 2012</a>]</span>. En muchos perfiles de Nueva Zelanda la alófana disminuye y la halloysita aumenta con la profundidad, por migración de Si hacia abajo o por cambios climáticos durante la acumulación. Con sílice muy alta precipita además <strong>sílice opalina laminar</strong>, en discos de 0,2 a 0,5 µm.</p>
+<p>La halloysita no requiere pasar por alófana: ambas pueden formarse directamente del vidrio según la actividad de sílice <span class="bibtex-citation" id="id8">[<a class="reference internal" href="referencias.html#id65" title="G. J. Churchman and D. J. Lowe. Alteration, formation, and occurrence of minerals in soils. In P. M. Huang, Y. Li, and M. E. Sumner, editors, Handbook of Soil Sciences. Vol. 1: Properties and Processes, pages 20.1–20.72. CRC Press, 2 edition, 2012.">Churchman and Lowe, 2012</a>]</span>. Con el tiempo y el lavado, las fases de corto alcance y la halloysita dan paso a caolinita, gibbsita, goethita y hematita.</p>
+</section>
+<section id="como-se-reconocen">
+<h3><span class="section-number">14.2.4. </span>Cómo se reconocen<a class="headerlink" href="#como-se-reconocen" title="Link to this heading">#</a></h3>
+<p>La alófana casi no difracta rayos X, por lo que la difracción subestima o ignora la fracción más reactiva. Se usan la <strong>extracción con oxalato</strong> (Al₀, Fe₀, Si₀), la extracción con pirofosfato (Alₚ, complejos orgánicos), la microscopía electrónica y la espectroscopía infrarroja. La relación Alₚ/Al₀ discrimina entre suelos dominados por complejos orgánicos (relación alta) y alofánicos (relación baja). En campo, la <strong>prueba de NaF</strong> funciona porque el fluoruro desplaza grupos OH⁻ de las superficies de Al activo y eleva el pH por encima de aproximadamente 9,5; y un suelo con apenas 2 % de alófana ya presenta tacto untuoso al humedecerlo <span class="bibtex-citation" id="id9">[<a class="reference internal" href="referencias.html#id102" title="P. A. McDaniel, D. J. Lowe, O. Arnalds, and C.-L. Ping. Andisols. In P. M. Huang, Y. Li, and M. E. Sumner, editors, Handbook of Soil Sciences: Properties and Processes, pages 33.29–33.48. CRC Press, 2 edition, 2012.">McDaniel <em>et al.</em>, 2012</a>]</span>.</p>
+<p>Con las extracciones se puede estimar el contenido de alófana. Se calcula la relación molar (Al₀ − Alₚ)/Si₀ para obtener el Al:Si de los alumino-silicatos, y el porcentaje de alófana se aproxima multiplicando Si₀ por un factor que depende de esa relación, en torno a 5 a 7. El valor es una estimación: el oxalato disuelve también otras fases mal ordenadas y parte del vidrio. La difracción sigue siendo útil para detectar halloysita, gibbsita y minerales primarios, y debe hacerse sin secar la muestra en horno.</p>
+</section>
+</section>
+<section id="andosoles-criterios-propiedades-y-consecuencias">
+<h2><span class="section-number">14.3. </span>Andosoles: criterios, propiedades y consecuencias<a class="headerlink" href="#andosoles-criterios-propiedades-y-consecuencias" title="Link to this heading">#</a></h2>
+<section id="propiedades-andicas">
+<h3><span class="section-number">14.3.1. </span>Propiedades ándicas<a class="headerlink" href="#propiedades-andicas" title="Link to this heading">#</a></h3>
+<p>Las <strong>propiedades ándicas</strong> combinan baja densidad aparente (menor de 0,90 g/cm³), alta retención de fosfato, presencia de vidrio y abundancia de compuestos de Al y Fe de orden de corto alcance, que se cuantifican como</p>
+<div class="math notranslate nohighlight">
+\[\mathrm{Al_o + \tfrac12 Fe_o}\]</div>
+<p>donde el subíndice o indica extracción con oxalato; el factor ½ compensa que el Fe tiene aproximadamente el doble de masa atómica que el Al <span class="bibtex-citation" id="id10">[<a class="reference internal" href="referencias.html#id102" title="P. A. McDaniel, D. J. Lowe, O. Arnalds, and C.-L. Ping. Andisols. In P. M. Huang, Y. Li, and M. E. Sumner, editors, Handbook of Soil Sciences: Properties and Processes, pages 33.29–33.48. CRC Press, 2 edition, 2012.">McDaniel <em>et al.</em>, 2012</a>, <a class="reference internal" href="referencias.html#id74" title="Soil Survey Staff. Keys to Soil Taxonomy. USDA Natural Resources Conservation Service, 13 edition, 2022.">Soil Survey Staff, 2022</a>]</span>. La retención de fosfato exigida va de 25 a 85 % según el contenido de vidrio y de Al y Fe activos. La WRB 2022 usa límites algo distintos para sus propiedades ándicas: densidad aparente ≤ 0,9 kg/dm³, Al oxalato + ½ Fe oxalato ≥ 2 % y retención de fosfato ≥ 85 % <span class="bibtex-citation" id="id11">[<a class="reference internal" href="referencias.html#id75" title="IUSS Working Group WRB. World Reference Base for Soil Resources. International soil classification system for naming soils and creating legends for soil maps. International Union of Soil Sciences, Vienna, 4 edition, 2022.">IUSS Working Group WRB, 2022</a>]</span>.</p>
+<figure class="align-default" id="fig-andisol-foto">
+<a class="reference internal image-reference" href="_images/andisol_bo.jpg"><img alt="_images/andisol_bo.jpg" src="_images/andisol_bo.jpg" style="width: 55%;" />
+</a>
+<figcaption>
+<p><span class="caption-number">Figura 14.3 </span><span class="caption-text">Perfil clasificado tentativamente como Placudand en un corte de vía de Cochabamba, Bolivia: horizonte superficial oscuro, material subyacente claro y capa inferior rojiza (altura aproximada 60 cm). Fotografía de SoilScience.info, <a class="reference external" href="https://commons.wikimedia.org/wiki/File:Typic_Placudand_(Tentative)_-_Cochabamba,_Bolivia.jpg">Wikimedia Commons</a>, licencia CC BY 2.0.</span><a class="headerlink" href="#fig-andisol-foto" title="Link to this image">#</a></p>
+</figcaption>
+</figure>
+</section>
+<section id="morfologia">
+<h3><span class="section-number">14.3.2. </span>Morfología<a class="headerlink" href="#morfologia" title="Link to this heading">#</a></h3>
+<p>Son frecuentes las secuencias múltiples A–Bw, con horizontes enterrados y límites netos entre caídas de tefra. Los horizontes A tienen estructura granular; los Bw, bloques subangulares débiles que se desmenuzan con facilidad. El epipedón <strong>melánico</strong>, propio de muchos Andisoles bajo gramíneas, es negro, tiene más de 30 cm y más de 6 % de carbono orgánico <span class="bibtex-citation" id="id12">[<a class="reference internal" href="referencias.html#id102" title="P. A. McDaniel, D. J. Lowe, O. Arnalds, and C.-L. Ping. Andisols. In P. M. Huang, Y. Li, and M. E. Sumner, editors, Handbook of Soil Sciences: Properties and Processes, pages 33.29–33.48. CRC Press, 2 edition, 2012.">McDaniel <em>et al.</em>, 2012</a>]</span>.</p>
+<p>Para correlacionar capas se emplean el color, el tamaño y composición de la pómez, la mineralogía de los pesados, la geoquímica del vidrio y las dataciones de carbono en los horizontes enterrados. Una tefra identificada y fechada convierte los suelos que la cubren o la subyacen en una cronosecuencia, y permite datar indirectamente deslizamientos y terrazas.</p>
+</section>
+<section id="quimica-de-carga-variable">
+<h3><span class="section-number">14.3.3. </span>Química de carga variable<a class="headerlink" href="#quimica-de-carga-variable" title="Link to this heading">#</a></h3>
+<p>La CIC medida suele estar entre 20 y más de 50 cmol₍c₎/kg, pero gran parte depende del pH. En suelos ándicos del noroeste de Estados Unidos la CIC efectiva promedia 6,5 frente a 26,4 cmol₍c₎/kg a pH 8,2, es decir, cerca de la cuarta parte <span class="bibtex-citation" id="id13">[<a class="reference internal" href="referencias.html#id102" title="P. A. McDaniel, D. J. Lowe, O. Arnalds, and C.-L. Ping. Andisols. In P. M. Huang, Y. Li, and M. E. Sumner, editors, Handbook of Soil Sciences: Properties and Processes, pages 33.29–33.48. CRC Press, 2 edition, 2012.">McDaniel <em>et al.</em>, 2012</a>]</span>. Medir a pH 7 u 8,2 sobrestima la capacidad de retener bases y distorsiona la saturación. Los mismos sitios activos adsorben fosfato y fluoruro de manera en gran parte irreversible.</p>
+<p>Para el manejo agrícola esto se traduce en alta demanda de fósforo, respuesta lenta al encalado y riesgo de pérdida de nitrato y cationes. En suelos no alofánicos la toxicidad por Al se corrige con cal, mientras que en alofánicos el problema dominante es la fijación de P. Los métodos de análisis de fertilidad desarrollados para suelos de arcillas cristalinas deben interpretarse con cautela.</p>
+</section>
+<section id="carbono">
+<h3><span class="section-number">14.3.4. </span>Carbono<a class="headerlink" href="#carbono" title="Link to this heading">#</a></h3>
+<p>Los Andisoles alofánicos contienen típicamente hasta 8–12 % de C y los no alofánicos hasta 25–30 %, con tiempos de residencia mayores que en otros órdenes <span class="bibtex-citation" id="id14">[<a class="reference internal" href="referencias.html#id102" title="P. A. McDaniel, D. J. Lowe, O. Arnalds, and C.-L. Ping. Andisols. In P. M. Huang, Y. Li, and M. E. Sumner, editors, Handbook of Soil Sciences: Properties and Processes, pages 33.29–33.48. CRC Press, 2 edition, 2012.">McDaniel <em>et al.</em>, 2012</a>]</span>. La estabilización combina adsorción sobre superficies minerales, complejación con Al y Fe, encapsulamiento en microagregados y enterramiento. A escala continental, las fases de corto alcance son más abundantes donde coinciden clima húmedo y minerales primarios abundantes <span class="bibtex-citation" id="id15">[<a class="reference internal" href="referencias.html#id26" title="Eric W. Slessarev, Oliver A. Chadwick, Noah W. Sokol, Erin E. Nuccio, and Jennifer Pett-Ridge. Rock weathering controls the potential for soil carbon storage at a continental scale. Biogeochemistry, 157:1–13, 2022. doi:10.1007/s10533-021-00859-8.">Slessarev <em>et al.</em>, 2022</a>]</span>.</p>
+<p>Esa reserva es vulnerable al cambio de uso: el drenaje, la labranza y el secado rompen agregados y exponen materia orgánica antes protegida. Los horizontes enterrados almacenan además carbono antiguo a profundidades que los inventarios limitados a los primeros 30 cm no contabilizan.</p>
+</section>
+<section id="comportamiento-fisico-y-mecanico">
+<h3><span class="section-number">14.3.5. </span>Comportamiento físico y mecánico<a class="headerlink" href="#comportamiento-fisico-y-mecanico" title="Link to this heading">#</a></h3>
+<div class="pst-scrollable-table-container"><table class="table" id="tab-andosoles">
+<caption><span class="caption-number">Tabla 14.2 </span><span class="caption-text">Propiedades físicas y sus consecuencias</span><a class="headerlink" href="#tab-andosoles" title="Link to this table">#</a></caption>
+<thead>
+<tr class="row-odd"><th class="head"><p>Propiedad</p></th>
+<th class="head"><p>Valor o rasgo</p></th>
+<th class="head"><p>Consecuencia</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Densidad aparente</p></td>
+<td><p>Usualmente menor de 0,9 g/cm³</p></td>
+<td><p>Baja capacidad portante; suelos fáciles de excavar</p></td>
+</tr>
+<tr class="row-odd"><td><p>Retención de agua</p></td>
+<td><p>Puede superar 100 % en peso seco aun a 1500 kPa</p></td>
+<td><p>Gran almacenamiento; peso saturado elevado respecto al seco</p></td>
+</tr>
+<tr class="row-even"><td><p>Conductividad térmica</p></td>
+<td><p>Tres a cuatro veces menor que en suelos de filosilicatos</p></td>
+<td><p>Régimen térmico particular</p></td>
+</tr>
+<tr class="row-odd"><td><p>Secado</p></td>
+<td><p>Cambios irreversibles de agregación y plasticidad</p></td>
+<td><p>Ensayar sin secado previo</p></td>
+</tr>
+<tr class="row-even"><td><p>Sensibilidad y tixotropía</p></td>
+<td><p>Pérdida de resistencia al remoldear o cargar</p></td>
+<td><p>Flujos y deslizamientos cuando se alcanza el límite líquido</p></td>
+</tr>
+<tr class="row-odd"><td><p>Estratificación</p></td>
+<td><p>Tefras y paleosuelos superpuestos</p></td>
+<td><p>Contrastes hidráulicos y planos de falla</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Datos de <span class="bibtex-citation" id="id16">McDaniel <em>et al.</em> [<a class="reference internal" href="referencias.html#id102" title="P. A. McDaniel, D. J. Lowe, O. Arnalds, and C.-L. Ping. Andisols. In P. M. Huang, Y. Li, and M. E. Sumner, editors, Handbook of Soil Sciences: Properties and Processes, pages 33.29–33.48. CRC Press, 2 edition, 2012.">2012</a>]</span>.</p>
+</section>
+</section>
+<section id="halloysita-sensibilidad-e-inestabilidad">
+<h2><span class="section-number">14.4. </span>Halloysita, sensibilidad e inestabilidad<a class="headerlink" href="#halloysita-sensibilidad-e-inestabilidad" title="Link to this heading">#</a></h2>
+<p>La <strong>sensibilidad</strong> es el cociente entre la resistencia no drenada inalterada y la remoldeada. En tefras riolíticas alteradas de la Isla Norte de Nueva Zelanda se propuso que las morfologías esferoidales de halloysita, con forma de sombrero de hongo, se unen por atracción electrostática débil entre puntos de contacto que se rompe con facilidad al remoldear; la resistencia se pierde y el material fluye <span class="bibtex-citation" id="id17">[<a class="reference internal" href="referencias.html#id93" title="Max O. Kluger, Vicki G. Moon, Stefan Kreiter, David J. Lowe, G.J. Churchman, Daniel A. Hepp, David Seibel, M. Ehsan Jorat, and Tobias Mörz. A new attraction-detachment model for explaining flow sliding in clay-rich tephras. Geology, 45(2):131–134, 2017. URL: http://dx.doi.org/10.1130/G38560.1, doi:10.1130/g38560.1.">Kluger <em>et al.</em>, 2017</a>]</span>. El caso enseña que la <strong>morfología</strong> de la arcilla, y no solo su especie, controla el comportamiento.</p>
+<p>Para las laderas cubiertas de ceniza esto se traduce en tres mecanismos que conviene evaluar por separado: acumulación de presiones de poro sobre capas de menor permeabilidad (paleosuelos, placas de Fe), pérdida de resistencia del horizonte sensible al deformarse y aumento del peso por la gran retención de agua.</p>
+</section>
+<section id="la-dimension-temporal">
+<h2><span class="section-number">14.5. </span>La dimensión temporal<a class="headerlink" href="#la-dimension-temporal" title="Link to this heading">#</a></h2>
+<section id="profundizacion-agradacion-y-enterramiento">
+<h3><span class="section-number">14.5.1. </span>Profundización, agradación y enterramiento<a class="headerlink" href="#profundizacion-agradacion-y-enterramiento" title="Link to this heading">#</a></h3>
+<p>En un depósito único el suelo se desarrolla de arriba hacia abajo (<strong>profundización</strong>). Donde caen tefras delgadas y frecuentes, la superficie asciende mientras el suelo se forma: es la <strong>pedogénesis por agradación</strong> (<em>upbuilding</em>), en la que cada material pasa primero por el horizonte A y queda luego enterrado. Una erupción grande sella el perfil anterior y reinicia el reloj <span class="bibtex-citation" id="id18">[<a class="reference internal" href="referencias.html#id102" title="P. A. McDaniel, D. J. Lowe, O. Arnalds, and C.-L. Ping. Andisols. In P. M. Huang, Y. Li, and M. E. Sumner, editors, Handbook of Soil Sciences: Properties and Processes, pages 33.29–33.48. CRC Press, 2 edition, 2012.">McDaniel <em>et al.</em>, 2012</a>]</span>.</p>
+<figure class="align-default" id="fig-agradacion">
+<a class="reference internal image-reference" href="_images/agradacion_tefra.png"><img alt="_images/agradacion_tefra.png" src="_images/agradacion_tefra.png" style="width: 98%;" />
+</a>
+<figcaption>
+<p><span class="caption-number">Figura 14.4 </span><span class="caption-text">Tres modos de acumulación y su efecto sobre el perfil. Esquema.</span><a class="headerlink" href="#fig-agradacion" title="Link to this image">#</a></p>
+</figcaption>
+</figure>
+<p>La consecuencia para el muestreo es que un perfil de ceniza <strong>no es una columna de meteorización continua</strong>: la edad y el material parental cambian con la profundidad, y calcular τ respecto a la muestra inferior carece de sentido si las capas provienen de erupciones distintas.</p>
+</section>
+<section id="velocidades">
+<h3><span class="section-number">14.5.2. </span>Velocidades<a class="headerlink" href="#velocidades" title="Link to this heading">#</a></h3>
+<p>Un horizonte A puede formarse sobre tefra reciente en pocos cientos de años; los horizontes BC y Bw requieren de centenares a miles. Hay excepciones rápidas, como los suelos con horizontes E y Bw delgados sobre la tefra de 1912 del volcán Katmai, en Alaska. En Japón muchos Andisoles tienen 5000 a 10 000 años. En climas secos o fríos el proceso es mucho más lento y en paisajes antiguos y húmedos los Andisoles evolucionan a Ultisoles u Oxisoles <span class="bibtex-citation" id="id19">[<a class="reference internal" href="referencias.html#id102" title="P. A. McDaniel, D. J. Lowe, O. Arnalds, and C.-L. Ping. Andisols. In P. M. Huang, Y. Li, and M. E. Sumner, editors, Handbook of Soil Sciences: Properties and Processes, pages 33.29–33.48. CRC Press, 2 edition, 2012.">McDaniel <em>et al.</em>, 2012</a>]</span>.</p>
+<p>La velocidad medida depende de la propiedad que se observe: la acumulación de carbono es rápida y tiende a un valor estable; el Al y Fe extraíbles aumentan durante milenios y luego disminuyen al cristalizar; la halloysita y la caolinita crecen más tarde. No existe una única «tasa de formación del suelo» para un depósito.</p>
+</section>
+<section id="umbrales-pedogenicos-la-leccion-de-hawai">
+<h3><span class="section-number">14.5.3. </span>Umbrales pedogénicos: la lección de Hawái<a class="headerlink" href="#umbrales-pedogenicos-la-leccion-de-hawai" title="Link to this heading">#</a></h3>
+<p>Los gradientes volcánicos de Hawái, con material parental casi uniforme y edad y lluvia conocidas, mostraron que las propiedades del suelo no siempre cambian de forma gradual, sino que se agrupan en <strong>dominios</strong> separados por <strong>umbrales</strong>: se consume la capacidad de amortiguación de los minerales primarios, colapsa la saturación de bases, se moviliza el aluminio o el hierro comienza a reducirse, según la precipitación <span class="bibtex-citation" id="id20">[<a class="reference internal" href="referencias.html#id104" title="O. A. Chadwick, R. T. Gavenda, E. F. Kelly, K. Ziegler, C. G. Olson, W. C. Elliott, and D. M. Hendricks. The impact of climate on the biogeochemical functioning of volcanic soils. Chemical Geology, 202:195–223, 2003. doi:10.1016/j.chemgeo.2002.09.001.">Chadwick <em>et al.</em>, 2003</a>, <a class="reference internal" href="referencias.html#id59" title="Oliver A. Chadwick and Jon Chorover. The chemistry of pedogenic thresholds. Geoderma, 100:321–353, 2001. doi:10.1016/s0016-7061(01)00027-1.">Chadwick and Chorover, 2001</a>, <a class="reference internal" href="referencias.html#id103" title="P. M. Vitousek and O. A. Chadwick. Pedogenic thresholds and soil process domains in basalt-derived soils. Ecosystems, 16:1379–1395, 2013. doi:10.1007/s10021-013-9690-z.">Vitousek and Chadwick, 2013</a>]</span>. Antes de interpolar propiedades a lo largo de un gradiente climático hay que comprobar si no se atraviesa un umbral.</p>
+<p>El concepto es útil fuera de Hawái: permite pensar que un cambio moderado de precipitación cerca de un umbral modifica mucho el suelo, y otro grande dentro de un dominio apenas lo altera. En gradientes altitudinales andinos, donde cambian a la vez lluvia, temperatura y aporte de ceniza, identificar umbrales exige separar primero el efecto del material parental.</p>
+</section>
+</section>
+<section id="materiales-volcaniclasticos-antiguos">
+<h2><span class="section-number">14.6. </span>Materiales volcaniclásticos antiguos<a class="headerlink" href="#materiales-volcaniclasticos-antiguos" title="Link to this heading">#</a></h2>
+<p>No todo material volcánico es ceniza joven. Las rocas volcaniclásticas litificadas y con metamorfismo incipiente, como las del observatorio de Luquillo, desarrollan perfiles arcillosos casi isovolumétricos, muy lixiviados y con producción rápida de regolito: un perfil de 18 m se formó en 40 000 a 60 000 años <span class="bibtex-citation" id="id21">[<a class="reference internal" href="referencias.html#id15" title="Heather L. Buss, María Chapela Lara, Oliver W. Moore, Andrew C. Kurtz, Marjorie S. Schulz, and Art F. White. Lithological influences on contemporary and long-term regolith weathering at the Luquillo Critical Zone Observatory. Geochimica et Cosmochimica Acta, 196:224–251, 2017. doi:10.1016/j.gca.2016.09.038.">Buss <em>et al.</em>, 2017</a>, <a class="reference internal" href="referencias.html#id63" title="Anthony Dosseto, Heather L. Buss, and P.O Suresh. Rapid regolith formation over volcanic bedrock and implications for landscape evolution. Earth and Planetary Science Letters, 337-338:47–55, 2012. doi:10.1016/j.epsl.2012.05.008.">Dosseto <em>et al.</em>, 2012</a>]</span>. Allí el control ya no es el vidrio sino la mineralogía metamórfica (clorita, ilita) y la red de fracturas.</p>
+<p>La comparación con las tefras jóvenes muestra que «origen volcánico» no define un comportamiento. Lo define el estado actual del material: vidrio y fases de corto alcance en un caso, minerales metamórficos y arcillas cristalinas en el otro. En la descripción geológica conviene registrar ambos, el origen de la roca y su mineralogía presente.</p>
+</section>
+<section id="en-los-andes-del-norte">
+<h2><span class="section-number">14.7. </span>En los Andes del norte<a class="headerlink" href="#en-los-andes-del-norte" title="Link to this heading">#</a></h2>
+<p>Las cubiertas de ceniza mantelan buena parte de las cordilleras colombianas, sobre basamentos muy variados. Tres preguntas ordenan la descripción de un perfil andino:</p>
+<ol class="arabic simple">
+<li><p><strong>¿Hay discontinuidad del material parental?</strong> La delatan un salto de la relación Ti/Zr, minerales volcánicos frescos sobre saprolito muy alterado, cambios de densidad y líneas de piedra.</p></li>
+<li><p><strong>¿La cobertura es primaria o retrabajada?</strong> En laderas, las cenizas se redistribuyen; el espesor varía con la curvatura y la pendiente, y los depósitos de vertiente mezclan tefra y saprolito.</p></li>
+<li><p><strong>¿Qué coloide domina?</strong> De ello dependen la CIC, el pH, la fijación de fósforo, la sensibilidad y el protocolo de laboratorio.</p></li>
+</ol>
+<div class="admonition note">
+<p class="admonition-title">Nota</p>
+<p>Para la geotecnia, el ensayo de una muestra ándica secada al horno describe un material que no existe en campo. El secado colapsa los agregados, cambia la granulometría aparente, altera los límites de Atterberg y deshidrata de forma irreversible la halloysita.</p>
+</div>
+</section>
+</section>
+
+    <script type="text/x-thebe-config">
+    {
+        requestKernel: true,
+        binderOptions: {
+            repo: "binder-examples/jupyter-stacks-datascience",
+            ref: "master",
+        },
+        codeMirrorConfig: {
+            theme: "abcdef",
+            mode: "python"
+        },
+        kernelOptions: {
+            name: "python3",
+            path: "./."
+        },
+        predefinedOutput: true
+    }
+    </script>
+    <script>kernelName = 'python3'</script>
+
+                </article>
+              
+
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+    <a class="left-prev"
+       href="13_dunitas_serpentinitas.html"
+       title="página anterior">
+      <i class="fa-solid fa-angle-left"></i>
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">anterior</p>
+        <p class="prev-next-title"><span class="section-number">13. </span>Meteorización de dunitas y serpentinitas</p>
+      </div>
+    </a>
+    <a class="right-next"
+       href="15_lateriticos.html"
+       title="siguiente página">
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">siguiente</p>
+        <p class="prev-next-title"><span class="section-number">15. </span>Suelos lateríticos</p>
+      </div>
+      <i class="fa-solid fa-angle-right"></i>
+    </a>
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item"><div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> Contenido
+  </div>
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#el-material-de-partida">14.1. El material de partida</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#componentes-de-una-tefra">14.1.1. Componentes de una tefra</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#por-que-el-vidrio-es-inestable">14.1.2. Por qué el vidrio es inestable</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#hidratacion-y-disolucion">14.1.3. Hidratación y disolución</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#productos-de-la-alteracion">14.2. Productos de la alteración</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#alofana-e-imogolita">14.2.1. Alófana e imogolita</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#dos-familias-de-andisoles">14.2.2. Dos familias de Andisoles</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#halloysita-silice-y-arcillas-cristalinas">14.2.3. Halloysita, sílice y arcillas cristalinas</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#como-se-reconocen">14.2.4. Cómo se reconocen</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#andosoles-criterios-propiedades-y-consecuencias">14.3. Andosoles: criterios, propiedades y consecuencias</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#propiedades-andicas">14.3.1. Propiedades ándicas</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#morfologia">14.3.2. Morfología</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#quimica-de-carga-variable">14.3.3. Química de carga variable</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#carbono">14.3.4. Carbono</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#comportamiento-fisico-y-mecanico">14.3.5. Comportamiento físico y mecánico</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#halloysita-sensibilidad-e-inestabilidad">14.4. Halloysita, sensibilidad e inestabilidad</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#la-dimension-temporal">14.5. La dimensión temporal</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#profundizacion-agradacion-y-enterramiento">14.5.1. Profundización, agradación y enterramiento</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#velocidades">14.5.2. Velocidades</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#umbrales-pedogenicos-la-leccion-de-hawai">14.5.3. Umbrales pedogénicos: la lección de Hawái</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#materiales-volcaniclasticos-antiguos">14.6. Materiales volcaniclásticos antiguos</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#en-los-andes-del-norte">14.7. En los Andes del norte</a></li>
+</ul>
+  </nav></div>
+
+</div></div>
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+<div class="bd-footer-content__inner container">
+  
+  <div class="footer-item">
+    
+<p class="component-author">
+Por Edier V. Aristizábal G.
+</p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+
+  <p class="copyright">
+    
+      © Copyright 2023.
+      <br/>
+    
+  </p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+</div>
+          </footer>
+        
+
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script defer src="_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb"></script>
+<script defer src="_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb"></script>
+
+  <footer class="bd-footer">
+  </footer>
+  </body>
+</html>

@@ -1,0 +1,22 @@
+/* Nombre del libro encima de la figura en el menú lateral */
+.bd-sidebar-primary .navbar-brand.logo {
+  flex-direction: column;
+  align-items: center;
+}
+.bd-sidebar-primary .navbar-brand.logo .logo__title {
+  order: -1;
+  margin: 0 0 0.5rem 0;
+  font-size: 1.8rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+
+/* Sin barra superior: el buscador queda solo en el menú lateral, bajo la figura */
+.bd-header .search-button-field,
+.bd-header .search-button__button {
+  display: none !important;
+}
+@media (min-width: 992px) {
+  :root { --pst-header-height: 0px; }
+  .bd-header { display: none !important; }
+}

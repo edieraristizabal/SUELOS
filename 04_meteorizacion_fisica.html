@@ -1,0 +1,764 @@
+
+<!DOCTYPE html>
+
+
+<html lang="es" data-content_root="./" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>4. La roca y la meteorización física &#8212; Meteorización y formación de suelos en ambientes tropicales</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="_static/styles/theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+<link href="_static/styles/pydata-sphinx-theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=03e43079" />
+    <link rel="stylesheet" type="text/css" href="_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
+    <link rel="stylesheet" type="text/css" href="_static/togglebutton.css?v=9c3e77be" />
+    <link rel="stylesheet" type="text/css" href="_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-thebe.css?v=4fa983c6" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=6a604523" />
+    <link rel="stylesheet" type="text/css" href="_static/custom.css?v=b11b0763" />
+  
+  <!-- So that users can add custom icons -->
+  <script defer src="_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb" />
+<link rel="preload" as="script" href="_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb" />
+
+    <script src="_static/documentation_options.js?v=78d55cf8"></script>
+    <script src="_static/doctools.js?v=9a2dae69"></script>
+    <script src="_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="_static/copybutton.js?v=f281be69"></script>
+    <script src="_static/scripts/sphinx-book-theme.js?v=fab101a9"></script>
+    <script>let toggleHintShow = 'Haz clic para mostrar';</script>
+    <script>let toggleHintHide = 'Haz clic para ocultar';</script>
+    <script>let toggleOpenOnPrint = 'true';</script>
+    <script src="_static/togglebutton.js?v=b8b12719"></script>
+    <script src="_static/translations.js?v=d190bf04"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="_static/design-tabs.js?v=fcb327ea"></script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script async="async" src="_static/sphinx-thebe.js?v=c100c467"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script>window.MathJax = {"options": {"processHtmlClass": "tex2jax_process|mathjax_process|math|output_area"}}</script>
+    <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = '04_meteorizacion_fisica';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <link rel="canonical" href="https://edieraristizabal.github.io/SUELOS/04_meteorizacion_fisica.html" />
+    <link rel="index" title="Índice" href="genindex.html" />
+    <link rel="search" title="Búsqueda" href="search.html" />
+    <link rel="next" title="5. Meteorización química" href="05_meteorizacion_quimica.html" />
+    <link rel="prev" title="3. El perfil de suelo y de meteorización" href="03_perfiles.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="docsearch:language" content="es"/>
+  <meta name="docsearch:version" content="" />
+  
+    
+    <script src="_static/searchtools.js"></script>
+    <script src="_static/language_data.js"></script>
+    <script src="searchindex.js"></script>
+  
+  </head>
+  <body data-default-mode="">
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Saltar al contenido principal</a></div>
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Volver arriba</button>
+  
+  
+  
+  
+  <dialog id="pst-search-dialog">
+    
+<form class="bd-search d-flex align-items-center"
+      action="search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search..."
+         aria-label="Search..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Advertencia de versión"></aside>
+</div>
+
+  
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Navegación del sitio">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Búsqueda" aria-label="Búsqueda" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Búsqueda</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Búsqueda" aria-label="Búsqueda" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Búsqueda</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+    <button class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="En esta página">
+      <span class="fa-solid fa-outdent"></span>
+    </button>
+  
+</div>
+
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+    
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="intro.html">
+  
+  
+  
+  
+  
+    
+    
+      
+    
+    
+    <img src="_static/logo.png" class="logo__image only-light" alt=""/>
+    <img src="_static/logo.png" class="logo__image only-dark pst-js-only" alt=""/>
+  
+  
+    <p class="title logo__title">SUELOS</p>
+  
+</a></div>
+        <div class="sidebar-primary-item">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Búsqueda" aria-label="Búsqueda" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Búsqueda</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button></div>
+        <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
+    <div class="bd-toc-item navbar-nav active">
+        <p aria-level="2" class="caption" role="heading"><span class="caption-text">Parte I: El suelo y su perfil</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="01_suelo_regolito.html">1. Suelo y regolito</a></li>
+<li class="toctree-l1"><a class="reference internal" href="02_pedogenesis.html">2. Pedología y procesos formadores del suelo</a></li>
+<li class="toctree-l1"><a class="reference internal" href="03_perfiles.html">3. El perfil de suelo y de meteorización</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Parte II: Procesos de meteorización</span></p>
+<ul class="current nav bd-sidenav">
+<li class="toctree-l1 current active"><a class="current reference internal" href="#">4. La roca y la meteorización física</a></li>
+<li class="toctree-l1"><a class="reference internal" href="05_meteorizacion_quimica.html">5. Meteorización química</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Parte III: Meteorización de minerales</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="06_silicatos.html">6. Meteorización de los silicatos</a></li>
+<li class="toctree-l1"><a class="reference internal" href="07_sulfuros_carbonatos.html">7. Meteorización de sulfuros y carbonatos</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Parte IV: Productos secundarios e índices</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="08_arcillas.html">8. Arcillas secundarias: mineralogía y familias</a></li>
+<li class="toctree-l1"><a class="reference internal" href="09_cic_ph.html">9. Capacidad de intercambio catiónico y pH</a></li>
+<li class="toctree-l1"><a class="reference internal" href="10_indices.html">10. Índices de meteorización química</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Parte V: Litologías y ambientes</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="11_graniticas.html">11. Meteorización de rocas graníticas</a></li>
+<li class="toctree-l1"><a class="reference internal" href="12_basicas.html">12. Meteorización de rocas básicas</a></li>
+<li class="toctree-l1"><a class="reference internal" href="13_dunitas_serpentinitas.html">13. Meteorización de dunitas y serpentinitas</a></li>
+<li class="toctree-l1"><a class="reference internal" href="14_volcanicos.html">14. Meteorización de materiales volcánicos</a></li>
+<li class="toctree-l1"><a class="reference internal" href="15_lateriticos.html">15. Suelos lateríticos</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Parte VI: Paisaje y clima</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="16_catena.html">16. La catena de suelos</a></li>
+<li class="toctree-l1"><a class="reference internal" href="17_paisaje.html">17. Meteorización y evolución del paisaje</a></li>
+<li class="toctree-l1"><a class="reference internal" href="18_clima.html">18. Meteorización de silicatos y regulación del clima</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Referencias</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="referencias.html">Referencias</a></li>
+</ul>
+
+    </div>
+</nav></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+
+<div class="sbt-scroll-pixel-helper"></div>
+
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item"><button class="sidebar-toggle primary-toggle btn btn-sm" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <span class="fa-solid fa-bars"></span>
+</button></div>
+      
+    </div>
+  
+  
+    <div class="header-article-items__end">
+      
+        <div class="header-article-item">
+
+<div class="article-header-buttons">
+
+
+
+
+
+<div class="dropdown dropdown-source-buttons">
+  <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Source repositories">
+    <i class="fab fa-github"></i>
+  </button>
+  <ul class="dropdown-menu">
+      
+      
+      
+      <li><a href="https://github.com/edieraristizabal/SUELOS" target="_blank"
+   class="btn btn-sm btn-source-repository-button dropdown-item"
+   title="Repositorio de origen"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fab fa-github"></i>
+  </span>
+<span class="btn__text-container">Repository</span>
+</a>
+</li>
+      
+      
+      
+      
+      <li><a href="https://github.com/edieraristizabal/SUELOS/issues/new?title=Issue%20on%20page%20%2F04_meteorizacion_fisica.html&body=Your%20issue%20content%20here." target="_blank"
+   class="btn btn-sm btn-source-issues-button dropdown-item"
+   title="Abrir un problema"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-lightbulb"></i>
+  </span>
+<span class="btn__text-container">Open issue</span>
+</a>
+</li>
+      
+  </ul>
+</div>
+
+
+
+
+
+
+<div class="dropdown dropdown-download-buttons">
+  <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Descarga esta pagina">
+    <i class="fas fa-download"></i>
+  </button>
+  <ul class="dropdown-menu">
+      
+      
+      
+      <li><a href="_sources/04_meteorizacion_fisica.md" target="_blank"
+   class="btn btn-sm btn-download-source-button dropdown-item"
+   title="Descargar archivo fuente"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file"></i>
+  </span>
+<span class="btn__text-container">.md</span>
+</a>
+</li>
+      
+      
+      
+      
+      <li>
+<button onclick="window.print()"
+  class="btn btn-sm btn-download-pdf-button dropdown-item"
+  title="Imprimir en PDF"
+  data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file-pdf"></i>
+  </span>
+<span class="btn__text-container">.pdf</span>
+</button>
+</li>
+      
+  </ul>
+</div>
+
+
+
+
+<button onclick="toggleFullScreen()"
+  class="btn btn-sm btn-fullscreen-button pst-navbar-icon"
+  title="Modo de pantalla completa"
+  data-bs-placement="bottom" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-expand"></i>
+  </span>
+
+</button>
+
+
+
+<button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button pst-js-only" aria-label="Tema" data-bs-title="Tema"  data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <i class="theme-switch fa-solid fa-sun                fa-lg" data-mode="light" title="Claro"></i>
+  <i class="theme-switch fa-solid fa-moon               fa-lg" data-mode="dark"  title="Oscuro"></i>
+  <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"  title="Sistema"></i>
+</button>
+
+
+<button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Búsqueda" aria-label="Búsqueda" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+</button>
+<button class="sidebar-toggle secondary-toggle btn btn-sm pst-navbar-icon" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <span class="fa-solid fa-list"></span>
+</button>
+</div></div>
+      
+    </div>
+  
+</div>
+</div>
+              
+              
+
+<div id="jb-print-docs-body" class="onlyprint">
+    <h1>La roca y la meteorización física</h1>
+    <!-- Table of contents -->
+    <div id="print-main-content">
+        <div id="jb-print-toc">
+            
+            <div>
+                <h2> Contenido </h2>
+            </div>
+            <nav aria-label="Page">
+                <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#la-roca-como-material-de-partida">4.1. La roca como material de partida</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#como-se-rompe-una-roca">4.1.1. Cómo se rompe una roca</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#meteorizacion-fisica">4.2. Meteorización física</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#gelifraccion-y-clima-pasado">4.2.1. Gelifracción y clima pasado</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#expansion-quimica-y-fracturamiento">4.2.2. Expansión química y fracturamiento</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#descompresion-y-esfuerzos-topograficos">4.2.3. Descompresión y esfuerzos topográficos</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#cristalizacion-de-sales-y-humedecimiento">4.2.4. Cristalización de sales y humedecimiento</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#fuego-raices-y-fauna">4.2.5. Fuego, raíces y fauna</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#por-que-importa-fragmentar">4.3. Por qué importa fragmentar</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#interaccion-fisicaquimica">4.4. Interacción física–química</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#el-caso-de-la-meteorizacion-esferoidal">4.5. El caso de la meteorización esferoidal</a></li>
+</ul>
+            </nav>
+        </div>
+    </div>
+</div>
+
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <section class="tex2jax_ignore mathjax_ignore" id="la-roca-y-la-meteorizacion-fisica">
+<h1><span class="section-number">4. </span>La roca y la meteorización física<a class="headerlink" href="#la-roca-y-la-meteorizacion-fisica" title="Link to this heading">#</a></h1>
+<section id="la-roca-como-material-de-partida">
+<h2><span class="section-number">4.1. </span>La roca como material de partida<a class="headerlink" href="#la-roca-como-material-de-partida" title="Link to this heading">#</a></h2>
+<p>La <strong>meteorización</strong> es la alteración de rocas y minerales en o cerca de la superficie terrestre por contacto con la atmósfera, el agua y los organismos, sin transporte apreciable del material sólido. Cuando hay transporte se habla de erosión.</p>
+<p>La respuesta de una roca depende de dos conjuntos de propiedades. Las <strong>mineralógicas y químicas</strong> determinan qué reacciones son posibles. Las <strong>estructurales y texturales</strong> determinan por dónde entra el agua: porosidad conectada, tamaño de grano, foliación, diaclasas, fallas, contactos. Una roca de minerales muy reactivos pero impermeable se altera solo desde sus superficies expuestas; una de minerales menos reactivos pero con porosidad conectada puede alterarse a decenas de metros. En Virginia, con porosidades iniciales semejantes, el regolito sobre granito resultó unas veinte veces más profundo que sobre diabasa, pese a que los minerales de esta se disuelven más rápido, porque la oxidación de la biotita abre microfracturas y porosidad conectada en el granito <span class="bibtex-citation" id="id1">[<a class="reference internal" href="referencias.html#id46" title="Ekaterina Bazilevskaya, Marina Lebedeva, Milan Pavich, Gernot Rother, Dilworth Y. Parkinson, David Cole, and Susan L. Brantley. Where fast weathering creates thin regolith and slow weathering creates thick regolith. Earth Surface Processes and Landforms, 38:847–858, 2013. doi:10.1002/esp.3369.">Bazilevskaya <em>et al.</em>, 2013</a>]</span>.</p>
+<p>Con orientación ingenieril, el grupo de trabajo de la Sociedad Geológica define la meteorización como el proceso de alteración y desintegración de rocas y suelos en la superficie terrestre o cerca de ella, por descomposición química o desintegración física <span class="bibtex-citation" id="id2">[<a class="reference internal" href="referencias.html#id118" title="Geological Society Engineering Group Working Party. The description and classification of weathered rocks for engineering purposes. Quarterly Journal of Engineering Geology, 28:207–242, 1995. doi:10.1144/GSL.QJEGH.1995.028.P3.02.">Geological Society Engineering Group Working Party, 1995</a>]</span>. La susceptibilidad a la meteorización química depende de la mineralogía, la textura y las fracturas, y aumenta en las rocas de grano fino por su mayor área; el clima, en particular la lluvia y la temperatura y sus variaciones, gobierna el modo dominante <span class="bibtex-citation" id="id3">[<a class="reference internal" href="referencias.html#id111" title="Edier Aristizábal, Yamile Valencia, Alexander Guerra, Marcela Vélez, and Oscar Echeverri. Caracterización geotécnica de perfiles de meteorización desarrollados sobre rocas ígneas en ambientes tropicales. Boletín de Ciencias de la Tierra, pages 47–60, 2011.">Aristizábal <em>et al.</em>, 2011</a>, <a class="reference internal" href="referencias.html#id123" title="C. D. Ollier. Weathering. Longman, 1984.">Ollier, 1984</a>]</span>. El efecto del tamaño de grano no es único: en los granitoides, el grano grueso favorece además el fracturamiento (<a class="reference internal" href="11_graniticas.html"><span class="doc">capítulo 11</span></a>).</p>
+<section id="como-se-rompe-una-roca">
+<h3><span class="section-number">4.1.1. </span>Cómo se rompe una roca<a class="headerlink" href="#como-se-rompe-una-roca" title="Link to this heading">#</a></h3>
+<p>Una roca contiene microgrietas, bordes de grano y poros que concentran esfuerzos. Una grieta de longitud <span class="math notranslate nohighlight">\(2c\)</span> sometida a tensión <span class="math notranslate nohighlight">\(\sigma\)</span> tiene un factor de intensidad de esfuerzos</p>
+<div class="math notranslate nohighlight">
+\[K_I = Y\,\sigma\sqrt{\pi c}\]</div>
+<p>donde <span class="math notranslate nohighlight">\(Y\)</span> depende de la geometría. La fractura rápida ocurre cuando <span class="math notranslate nohighlight">\(K_I\)</span> alcanza la <strong>tenacidad</strong> <span class="math notranslate nohighlight">\(K_{Ic}\)</span> del material. Bajo esfuerzos menores las grietas crecen lentamente (<strong>crecimiento subcrítico</strong>), ayudado por el agua que ataca los enlaces en la punta. Como los esfuerzos ambientales (térmicos, de cristalización, de expansión) rara vez alcanzan la resistencia de la roca intacta, el crecimiento subcrítico y la fatiga por ciclos son los mecanismos relevantes, y la tasa depende tanto de la humedad como de la magnitud del esfuerzo.</p>
+<p>Las relaciones experimentales de crecimiento subcrítico suelen tener la forma <span class="math notranslate nohighlight">\(v = A\,K_I^{\,n}\)</span>, con <span class="math notranslate nohighlight">\(v\)</span> la velocidad de la punta de la grieta y un exponente <span class="math notranslate nohighlight">\(n\)</span> grande, de modo que un pequeño aumento del esfuerzo acelera mucho la propagación. La humedad desplaza toda la curva hacia velocidades mayores. De ello se sigue que la roca acumula daño de manera irreversible bajo ciclos modestos, y que la edad de exposición importa: el material que ha permanecido largo tiempo cerca de la superficie llega al frente químico ya fisurado.</p>
+<p>La anisotropía orienta el daño. En esquistos y gneises las grietas siguen la foliación y los planos de mica; en granitos aparecen en bordes de grano y en los clivajes de feldespatos y biotita; en rocas volcánicas vítreas siguen juntas de enfriamiento. Por eso la forma y el tamaño de los fragmentos que produce la meteorización física se heredan de la roca.</p>
+</section>
+</section>
+<section id="meteorizacion-fisica">
+<h2><span class="section-number">4.2. </span>Meteorización física<a class="headerlink" href="#meteorizacion-fisica" title="Link to this heading">#</a></h2>
+<p>La <strong>meteorización física o mecánica</strong> fragmenta la roca sin cambiar apreciablemente su composición. Actúa cuando los esfuerzos superan la resistencia a la tensión, por lo general mediante el crecimiento lento (subcrítico) de grietas preexistentes.</p>
+<div class="pst-scrollable-table-container"><table class="table" id="tab-fisica">
+<caption><span class="caption-number">Tabla 4.1 </span><span class="caption-text">Mecanismos de meteorización física</span><a class="headerlink" href="#tab-fisica" title="Link to this table">#</a></caption>
+<thead>
+<tr class="row-odd"><th class="head"><p>Mecanismo</p></th>
+<th class="head"><p>Origen del esfuerzo</p></th>
+<th class="head"><p>Ambiente</p></th>
+<th class="head"><p>Producto</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Descompresión o lajamiento</p></td>
+<td><p>Retiro de carga por erosión y relajación de esfuerzos</p></td>
+<td><p>Macizos masivos exhumados</p></td>
+<td><p>Diaclasas paralelas a la superficie, domos</p></td>
+</tr>
+<tr class="row-odd"><td><p>Termoclastia e insolación</p></td>
+<td><p>Expansión diferencial entre minerales; choque térmico, incendios</p></td>
+<td><p>Desiertos, afloramientos expuestos</p></td>
+<td><p>Descamación, desintegración granular</p></td>
+</tr>
+<tr class="row-even"><td><p>Gelifracción</p></td>
+<td><p>Crecimiento de lentes de hielo en grietas</p></td>
+<td><p>Alta montaña y latitudes altas</p></td>
+<td><p>Clastos angulares</p></td>
+</tr>
+<tr class="row-odd"><td><p>Haloclastia</p></td>
+<td><p>Presión de cristalización de sales</p></td>
+<td><p>Costas y zonas áridas</p></td>
+<td><p>Alveolos, disgregación</p></td>
+</tr>
+<tr class="row-even"><td><p>Humedecimiento y secado</p></td>
+<td><p>Hinchamiento de arcillas y lodolitas</p></td>
+<td><p>Clima estacional</p></td>
+<td><p>Desmoronamiento (<em>slaking</em>)</p></td>
+</tr>
+<tr class="row-odd"><td><p>Bioturbación</p></td>
+<td><p>Raíces, fauna, caída de árboles</p></td>
+<td><p>Todos</p></td>
+<td><p>Cuñas de raíces, mezcla</p></td>
+</tr>
+<tr class="row-even"><td><p>Expansión por reacciones</p></td>
+<td><p>Oxidación de biotita, hidratación, serpentinización</p></td>
+<td><p>Subsuperficie</p></td>
+<td><p>Microfracturas, <em>grus</em>, meteorización esferoidal</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<section id="gelifraccion-y-clima-pasado">
+<h3><span class="section-number">4.2.1. </span>Gelifracción y clima pasado<a class="headerlink" href="#gelifraccion-y-clima-pasado" title="Link to this heading">#</a></h3>
+<p>El agua aumenta cerca de 9 % de volumen al congelarse, pero el daño principal proviene de la migración de agua hacia el frente de congelación y del crecimiento de lentes de hielo, más eficaz entre aproximadamente −3 y −8 °C. Modelos de la zona crítica muestran que el daño por heladas puede imprimir asimetrías en el espesor de la roca debilitada según la orientación de la ladera <span class="bibtex-citation" id="id4">[<a class="reference internal" href="referencias.html#id2" title="Robert S. Anderson, Suzanne P. Anderson, and Gregory E. Tucker. Rock damage and regolith transport by frost: an example of climate modulation of the geomorphology of the critical zone. Earth Surface Processes and Landforms, 38:299–316, 2013. doi:10.1002/esp.3330.">Anderson <em>et al.</em>, 2013</a>]</span>, y que durante el último máximo glacial los procesos periglaciares pudieron producir sedimento en extensos paisajes no glaciados que hoy son templados <span class="bibtex-citation" id="id5">[<a class="reference internal" href="referencias.html#id19" title="Jill A. Marshall, Joshua J. Roering, Patrick J. Bartlein, Daniel G. Gavin, Darryl E. Granger, Alan W. Rempel, Sarah J. Praskievicz, and Tristram C. Hales. Frost for the trees: Did climate increase erosion in unglaciated landscapes during the late Pleistocene? Science Advances, 2015. doi:10.1126/sciadv.1500715.">Marshall <em>et al.</em>, 2015</a>]</span>. En el trópico, este mecanismo se restringe a la alta montaña, pero recuerda que un regolito puede ser herencia de un clima distinto del actual.</p>
+<figure class="align-default" id="fig-gelifraccion">
+<a class="reference internal image-reference" href="_images/fis_gelifraccion.jpg"><img alt="_images/fis_gelifraccion.jpg" src="_images/fis_gelifraccion.jpg" style="width: 60%;" />
+</a>
+<figcaption>
+<p><span class="caption-number">Figura 4.1 </span><span class="caption-text">Bloque de roca fragmentado por ciclos de congelación y deshielo, sur de Islandia: las fracturas se abren siguiendo la anisotropía de la roca. Fotografía de Till Niermann, <a class="reference external" href="https://commons.wikimedia.org/wiki/File:Weathering_freeze_thaw_action_iceland.jpg">Wikimedia Commons</a>, licencia CC BY-SA 3.0.</span><a class="headerlink" href="#fig-gelifraccion" title="Link to this image">#</a></p>
+</figcaption>
+</figure>
+<p>La herencia periglaciar es pertinente en los Andes por encima de unos 3000 a 3500 m, donde hubo hielo y heladas intensas en los periodos fríos del Pleistoceno. Depósitos de bloques angulares, laderas regularizadas y suelos delgados sobre roca muy fracturada pueden ser producto de ese clima y no del actual. Al estimar tasas con nucleidos cosmogénicos en esas zonas hay que considerar que el material pudo exponerse y enterrarse varias veces.</p>
+</section>
+<section id="expansion-quimica-y-fracturamiento">
+<h3><span class="section-number">4.2.2. </span>Expansión química y fracturamiento<a class="headerlink" href="#expansion-quimica-y-fracturamiento" title="Link to this heading">#</a></h3>
+<p>En el trópico húmedo, el fracturamiento más importante en profundidad es consecuencia de reacciones químicas. La oxidación del Fe²⁺ de la biotita y la incorporación de agua aumentan su volumen; el grano, confinado, carga elásticamente a sus vecinos hasta que la matriz se fisura. Las fisuras admiten más agua y oxígeno, lo que acelera la oxidación: es una <strong>retroalimentación positiva</strong> <span class="bibtex-citation" id="id6">[<a class="reference internal" href="referencias.html#id47" title="Raymond C. Fletcher, Heather L. Buss, and Susan L. Brantley. A spheroidal weathering model coupling porewater chemistry to soil thicknesses during steady-state denudation. Earth and Planetary Science Letters, 244:444–457, 2006. doi:10.1016/j.epsl.2006.01.055.">Fletcher <em>et al.</em>, 2006</a>, <a class="reference internal" href="referencias.html#id8" title="Bradley W. Goodfellow and George E. Hilley. Climatic and lithological controls on the structure and thickness of granitic weathering zones. Earth and Planetary Science Letters, 600:117890, 2022. doi:10.1016/j.epsl.2022.117890.">Goodfellow and Hilley, 2022</a>]</span>.</p>
+<p>Un modelo acoplado de transporte reactivo y mecánica de fractura predice que el espesor de la zona meteorizada en granitoides crece con la velocidad de infiltración y disminuye con la abundancia de biotita, porque mucha biotita consume el oxidante cerca de la superficie; los granitoides de grano fino requieren más biotita para fracturarse y desarrollan zonas más delgadas <span class="bibtex-citation" id="id7">[<a class="reference internal" href="referencias.html#id8" title="Bradley W. Goodfellow and George E. Hilley. Climatic and lithological controls on the structure and thickness of granitic weathering zones. Earth and Planetary Science Letters, 600:117890, 2022. doi:10.1016/j.epsl.2022.117890.">Goodfellow and Hilley, 2022</a>]</span>.</p>
+<p>Cuando este proceso actúa sobre bloques delimitados por diaclasas, el frente avanza desde las caras y los vértices, la roca se desprende en láminas concéntricas y quedan <strong>núcleos esferoidales</strong>.</p>
+</section>
+<section id="descompresion-y-esfuerzos-topograficos">
+<h3><span class="section-number">4.2.3. </span>Descompresión y esfuerzos topográficos<a class="headerlink" href="#descompresion-y-esfuerzos-topograficos" title="Link to this heading">#</a></h3>
+<p>Al erosionarse la carga, el esfuerzo vertical cae más rápido que el horizontal. Cerca de superficies convexas sometidas a compresión horizontal aparecen esfuerzos de tracción perpendiculares a la superficie que abren <strong>diaclasas de lajamiento</strong> subparalelas al terreno. El mismo campo de esfuerzos controla la densidad de fracturas abiertas en profundidad y, con ella, el acceso del agua <span class="bibtex-citation" id="id8">[<a class="reference internal" href="referencias.html#id110" title="J. St. Clair, S. Moon, W. S. Holbrook, J. T. Perron, C. S. Riebe, S. J. Martel, B. Carr, C. Harman, K. Singha, and D. deB. Richter. Geophysical imaging reveals topographic stress control of bedrock weathering. Science, 350(6260):534–538, 2015. URL: http://dx.doi.org/10.1126/science.aab2210, doi:10.1126/science.aab2210.">St. Clair <em>et al.</em>, 2015</a>]</span>.</p>
+<figure class="align-default" id="fig-exfoliacion">
+<a class="reference internal image-reference" href="_images/fis_exfoliacion.jpg"><img alt="_images/fis_exfoliacion.jpg" src="_images/fis_exfoliacion.jpg" style="width: 85%;" />
+</a>
+<figcaption>
+<p><span class="caption-number">Figura 4.2 </span><span class="caption-text">Lajas de exfoliación (diaclasas de lajamiento) en una ladera de granito, subparalelas a la superficie topográfica. Fotografía de Dexter Perkins (GeoDIL), <a class="reference external" href="https://commons.wikimedia.org/wiki/File:Exfoliation_(GeoDIL_number_-_553).jpg">Wikimedia Commons</a>, dominio público (CC0).</span><a class="headerlink" href="#fig-exfoliacion" title="Link to this image">#</a></p>
+</figcaption>
+</figure>
+<p>El lajamiento produce láminas cuyo espesor aumenta con la profundidad y cuya orientación copia la topografía que existía cuando se formaron. Si el relieve cambia después, las diaclasas pueden quedar oblicuas a la ladera actual. Cuando buzan paralelas a la pendiente son superficies de falla preferentes y vías de agua laterales, que concentran la alteración y dejan planos arcillosos dentro del saprolito. En excavaciones profundas, la descarga artificial puede provocar el mismo fenómeno en escalas de tiempo de ingeniería.</p>
+</section>
+<section id="cristalizacion-de-sales-y-humedecimiento">
+<h3><span class="section-number">4.2.4. </span>Cristalización de sales y humedecimiento<a class="headerlink" href="#cristalizacion-de-sales-y-humedecimiento" title="Link to this heading">#</a></h3>
+<p>La presión de cristalización aumenta con el grado de sobresaturación de la solución respecto a la sal; por eso los ciclos de humectación y secado son más destructivos que la mera presencia de sales. En lodolitas y lutitas, el desmoronamiento (<em>slaking</em>) combina hinchamiento de arcillas, succión y compresión del aire atrapado, y se evalúa con el ensayo de durabilidad.</p>
+<figure class="align-default" id="fig-tafoni">
+<a class="reference internal image-reference" href="_images/fis_tafoni.jpg"><img alt="_images/fis_tafoni.jpg" src="_images/fis_tafoni.jpg" style="width: 80%;" />
+</a>
+<figcaption>
+<p><span class="caption-number">Figura 4.3 </span><span class="caption-text">Cavidades alveolares (<em>tafoni</em>) en bloques de granito cerca de Corte, Córcega, un rasgo asociado a la cristalización de sales y a la desagregación granular desde el interior de la roca. Fotografía de Cardioceras, <a class="reference external" href="https://commons.wikimedia.org/wiki/File:Tafoni_in_granite_near_Corte_in_Corsica.jpg">Wikimedia Commons</a>, licencia CC BY-SA 4.0.</span><a class="headerlink" href="#fig-tafoni" title="Link to this image">#</a></p>
+</figcaption>
+</figure>
+<p>El daño salino requiere que la cristalización ocurra dentro de los poros (subflorescencia); las costras superficiales son vistosas pero poco destructivas. Los poros pequeños conectados con poros grandes favorecen presiones altas. En el trópico húmedo el mecanismo es marginal en la naturaleza, pero relevante en obras: concretos y rocas ornamentales cerca de la costa, y rellenos con sulfuros donde precipitan yeso y sulfatos de hierro que levantan pisos.</p>
+<p>El ensayo de durabilidad somete fragmentos a ciclos normalizados de secado, rotación en agua y pesaje; el porcentaje retenido tras dos ciclos clasifica la susceptibilidad. Es barato y distingue bien lodolitas que en estado fresco parecen roca competente y que se deshacen en semanas tras excavar.</p>
+</section>
+<section id="fuego-raices-y-fauna">
+<h3><span class="section-number">4.2.5. </span>Fuego, raíces y fauna<a class="headerlink" href="#fuego-raices-y-fauna" title="Link to this heading">#</a></h3>
+<p>Los incendios producen gradientes térmicos intensos que desprenden lajas; en el trópico las rozas y quemas son su principal forma. Las raíces ejercen presiones de crecimiento y, al morir, dejan conductos; el volcamiento de árboles arranca roca y mezcla el perfil. Los hongos penetran minerales y abren poros tubulares de pocos micrómetros, observados en feldespatos y hornblendas de horizontes eluviales <span class="bibtex-citation" id="id9">[<a class="reference internal" href="referencias.html#id107" title="A. G. Jongmans, N. van Breemen, U. Lundström, P. A. W. van Hees, R. D. Finlay, M. Srinivasan, and others. Rock-eating fungi. Nature, 389:682–683, 1997. doi:10.1038/39493.">Jongmans <em>et al.</em>, 1997</a>]</span>.</p>
+<figure class="align-default" id="fig-raices">
+<a class="reference internal image-reference" href="_images/fis_raices.jpg"><img alt="_images/fis_raices.jpg" src="_images/fis_raices.jpg" style="width: 45%;" />
+</a>
+<figcaption>
+<p><span class="caption-number">Figura 4.4 </span><span class="caption-text">Bloque de roca sedimentaria fracturado y colonizado por raíces y vegetación: las raíces penetran las grietas y las ensanchan por crecimiento. Fotografía de Tubogmichael, <a class="reference external" href="https://commons.wikimedia.org/wiki/File:Physical_weathering_(mechanical_breakdown)_of_sedimentary_rock_boulder_by_tree_roots.jpg">Wikimedia Commons</a>, licencia CC BY-SA 4.0.</span><a class="headerlink" href="#fig-raices" title="Link to this image">#</a></p>
+</figcaption>
+</figure>
+<p>Las termitas y hormigas transportan material fino desde decenas de centímetros o metros de profundidad hasta la superficie y construyen montículos cuya textura y química difieren del suelo circundante. Las lombrices ingieren suelo y lo devuelven en agregados estables. A largo plazo esta mezcla crea una capa homogénea separada del saprolito por una línea de piedras, porque los clastos grandes no pueden ser transportados y se hunden relativamente. El mismo rasgo puede producirse por transporte en la ladera, de modo que su interpretación exige observar la litología y orientación de los clastos.</p>
+</section>
+</section>
+<section id="por-que-importa-fragmentar">
+<h2><span class="section-number">4.3. </span>Por qué importa fragmentar<a class="headerlink" href="#por-que-importa-fragmentar" title="Link to this heading">#</a></h2>
+<p>La fragmentación multiplica la superficie reactiva. Al dividir un cubo de arista <span class="math notranslate nohighlight">\(L\)</span> en cubos de arista <span class="math notranslate nohighlight">\(L/n\)</span>, el área total se multiplica por <span class="math notranslate nohighlight">\(n\)</span> con el mismo volumen: el área por unidad de volumen es <span class="math notranslate nohighlight">\(6/d\)</span> para partículas cúbicas de arista <span class="math notranslate nohighlight">\(d\)</span>.</p>
+<figure class="align-default" id="fig-superficie">
+<a class="reference internal image-reference" href="_images/superficie_especifica.png"><img alt="_images/superficie_especifica.png" src="_images/superficie_especifica.png" style="width: 95%;" />
+</a>
+<figcaption>
+<p><span class="caption-number">Figura 4.5 </span><span class="caption-text">Aumento de la superficie con la subdivisión. Entre una arena de 2 mm y una arcilla de 2 µm el área por volumen crece mil veces.</span><a class="headerlink" href="#fig-superficie" title="Link to this image">#</a></p>
+</figcaption>
+</figure>
+<p>La tasa de disolución de un mineral puede escribirse de forma simplificada como</p>
+<div class="math notranslate nohighlight">
+\[R = k\,A\,f(\Delta G)\]</div>
+<p>donde <span class="math notranslate nohighlight">\(k\)</span> es la constante cinética (dependiente de temperatura y pH), <span class="math notranslate nohighlight">\(A\)</span> el área reactiva y <span class="math notranslate nohighlight">\(f(\Delta G)\)</span> un factor que se anula en el equilibrio. La meteorización física actúa sobre <span class="math notranslate nohighlight">\(A\)</span> y, al abrir vías de flujo, también sobre <span class="math notranslate nohighlight">\(f(\Delta G)\)</span>, porque renueva el agua y la mantiene lejos de la saturación <span class="bibtex-citation" id="id10">[<a class="reference internal" href="referencias.html#id78" title="Art F. White and Susan L. Brantley. The effect of time on the weathering of silicate minerals: why do weathering rates differ in the laboratory and field? Chemical Geology, 202:479–506, 2003.">White and Brantley, 2003</a>]</span>.</p>
+</section>
+<section id="interaccion-fisicaquimica">
+<h2><span class="section-number">4.4. </span>Interacción física–química<a class="headerlink" href="#interaccion-fisicaquimica" title="Link to this heading">#</a></h2>
+<p>La separación entre ambos tipos es didáctica. La fractura abre camino al agua; las reacciones debilitan los enlaces entre granos y facilitan la fractura; la biota hace las dos cosas a la vez. La relevancia mecánica alcanza al modelado del relieve: la resistencia de la roca y el tamaño del sedimento que produce la meteorización controlan la velocidad con la que los ríos inciden el lecho, ya que el sedimento sirve de herramienta abrasiva y, en exceso, de cobertura protectora <span class="bibtex-citation" id="id11">[<a class="reference internal" href="referencias.html#id25" title="Leonard S. Sklar and William E. Dietrich. Sediment and rock strength controls on river incision into bedrock. Geology, 29:1087, 2001. doi:10.1130/0091-7613(2001)029&lt;1087:sarsco&gt;2.0.co;2.">Sklar and Dietrich, 2001</a>]</span>.</p>
+<p>Conviene pensar en el sistema como un frente donde se acoplan tres velocidades: la de suministro de reactivos, la de reacción y la de apertura de porosidad. Si el agua y el oxígeno solo entran por las diaclasas, los bloques se alteran desde fuera y el tamaño del bloque determina cuánto tiempo sobreviven los núcleos. Si la roca es porosa o la reacción la microfractura, el frente penetra el bloque de forma difusa. El espaciamiento de fracturas heredado de la tectónica condiciona así la distribución de núcleos, el tamaño de los bloques que llegan a las quebradas y, con ello, la carga de fondo de los ríos.</p>
+</section>
+<section id="el-caso-de-la-meteorizacion-esferoidal">
+<h2><span class="section-number">4.5. </span>El caso de la meteorización esferoidal<a class="headerlink" href="#el-caso-de-la-meteorizacion-esferoidal" title="Link to this heading">#</a></h2>
+<p>En la cuarzodiorita de Río Blanco, Puerto Rico, la roca se descompone en láminas concéntricas de unos 2,5 cm (<em>rindlets</em>) que forman una envoltura de 0,2 a 2 m alrededor de cada núcleo. <span class="bibtex-citation" id="id12">Buss <em>et al.</em> [<a class="reference internal" href="referencias.html#id106" title="H. L. Buss, P. B. Sak, S. M. Webb, and S. L. Brantley. Weathering of the Rio Blanco quartz diorite, Luquillo Mountains, Puerto Rico: coupling oxidation, dissolution, and fracturing. Geochimica et Cosmochimica Acta, 72:4488–4507, 2008. doi:10.1016/j.gca.2008.06.020.">2008</a>]</span> combinaron química, petrografía y espectroscopía y concluyeron que la <strong>oxidación de la biotita</strong> es la reacción que más probablemente induce la fractura: el espaciado basal aumenta de 10,0 a 10,5 Å. La hornblenda desaparece en pocos centímetros en el contacto entre las láminas y el saprolito, con una de las tasas de campo más altas medidas para ese mineral.</p>
+<p>La secuencia es: difusión de oxígeno hacia la roca, oxidación y expansión de la biotita, acumulación de energía elástica, fractura, entrada de agua y disolución de plagioclasa y anfíbol en la nueva porosidad. La fractura no es previa a la química ni al revés: cada una habilita a la otra, y el avance del frente queda controlado por la velocidad de la reacción que fractura.</p>
+</section>
+</section>
+
+    <script type="text/x-thebe-config">
+    {
+        requestKernel: true,
+        binderOptions: {
+            repo: "binder-examples/jupyter-stacks-datascience",
+            ref: "master",
+        },
+        codeMirrorConfig: {
+            theme: "abcdef",
+            mode: "python"
+        },
+        kernelOptions: {
+            name: "python3",
+            path: "./."
+        },
+        predefinedOutput: true
+    }
+    </script>
+    <script>kernelName = 'python3'</script>
+
+                </article>
+              
+
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+    <a class="left-prev"
+       href="03_perfiles.html"
+       title="página anterior">
+      <i class="fa-solid fa-angle-left"></i>
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">anterior</p>
+        <p class="prev-next-title"><span class="section-number">3. </span>El perfil de suelo y de meteorización</p>
+      </div>
+    </a>
+    <a class="right-next"
+       href="05_meteorizacion_quimica.html"
+       title="siguiente página">
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">siguiente</p>
+        <p class="prev-next-title"><span class="section-number">5. </span>Meteorización química</p>
+      </div>
+      <i class="fa-solid fa-angle-right"></i>
+    </a>
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item"><div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> Contenido
+  </div>
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#la-roca-como-material-de-partida">4.1. La roca como material de partida</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#como-se-rompe-una-roca">4.1.1. Cómo se rompe una roca</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#meteorizacion-fisica">4.2. Meteorización física</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#gelifraccion-y-clima-pasado">4.2.1. Gelifracción y clima pasado</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#expansion-quimica-y-fracturamiento">4.2.2. Expansión química y fracturamiento</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#descompresion-y-esfuerzos-topograficos">4.2.3. Descompresión y esfuerzos topográficos</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#cristalizacion-de-sales-y-humedecimiento">4.2.4. Cristalización de sales y humedecimiento</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#fuego-raices-y-fauna">4.2.5. Fuego, raíces y fauna</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#por-que-importa-fragmentar">4.3. Por qué importa fragmentar</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#interaccion-fisicaquimica">4.4. Interacción física–química</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#el-caso-de-la-meteorizacion-esferoidal">4.5. El caso de la meteorización esferoidal</a></li>
+</ul>
+  </nav></div>
+
+</div></div>
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+<div class="bd-footer-content__inner container">
+  
+  <div class="footer-item">
+    
+<p class="component-author">
+Por Edier V. Aristizábal G.
+</p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+
+  <p class="copyright">
+    
+      © Copyright 2023.
+      <br/>
+    
+  </p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+</div>
+          </footer>
+        
+
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script defer src="_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb"></script>
+<script defer src="_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb"></script>
+
+  <footer class="bd-footer">
+  </footer>
+  </body>
+</html>

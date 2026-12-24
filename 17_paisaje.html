@@ -1,0 +1,794 @@
+
+<!DOCTYPE html>
+
+
+<html lang="es" data-content_root="./" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>17. Meteorización y evolución del paisaje &#8212; Meteorización y formación de suelos en ambientes tropicales</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="_static/styles/theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+<link href="_static/styles/pydata-sphinx-theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=03e43079" />
+    <link rel="stylesheet" type="text/css" href="_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
+    <link rel="stylesheet" type="text/css" href="_static/togglebutton.css?v=9c3e77be" />
+    <link rel="stylesheet" type="text/css" href="_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-thebe.css?v=4fa983c6" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=6a604523" />
+    <link rel="stylesheet" type="text/css" href="_static/custom.css?v=b11b0763" />
+  
+  <!-- So that users can add custom icons -->
+  <script defer src="_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb" />
+<link rel="preload" as="script" href="_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb" />
+
+    <script src="_static/documentation_options.js?v=78d55cf8"></script>
+    <script src="_static/doctools.js?v=9a2dae69"></script>
+    <script src="_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="_static/copybutton.js?v=f281be69"></script>
+    <script src="_static/scripts/sphinx-book-theme.js?v=fab101a9"></script>
+    <script>let toggleHintShow = 'Haz clic para mostrar';</script>
+    <script>let toggleHintHide = 'Haz clic para ocultar';</script>
+    <script>let toggleOpenOnPrint = 'true';</script>
+    <script src="_static/togglebutton.js?v=b8b12719"></script>
+    <script src="_static/translations.js?v=d190bf04"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="_static/design-tabs.js?v=fcb327ea"></script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script async="async" src="_static/sphinx-thebe.js?v=c100c467"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script>window.MathJax = {"options": {"processHtmlClass": "tex2jax_process|mathjax_process|math|output_area"}}</script>
+    <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = '17_paisaje';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <link rel="canonical" href="https://edieraristizabal.github.io/SUELOS/17_paisaje.html" />
+    <link rel="index" title="Índice" href="genindex.html" />
+    <link rel="search" title="Búsqueda" href="search.html" />
+    <link rel="next" title="18. Meteorización de silicatos y regulación del clima" href="18_clima.html" />
+    <link rel="prev" title="16. La catena de suelos" href="16_catena.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="docsearch:language" content="es"/>
+  <meta name="docsearch:version" content="" />
+  
+    
+    <script src="_static/searchtools.js"></script>
+    <script src="_static/language_data.js"></script>
+    <script src="searchindex.js"></script>
+  
+  </head>
+  <body data-default-mode="">
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Saltar al contenido principal</a></div>
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Volver arriba</button>
+  
+  
+  
+  
+  <dialog id="pst-search-dialog">
+    
+<form class="bd-search d-flex align-items-center"
+      action="search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search..."
+         aria-label="Search..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Advertencia de versión"></aside>
+</div>
+
+  
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Navegación del sitio">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Búsqueda" aria-label="Búsqueda" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Búsqueda</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Búsqueda" aria-label="Búsqueda" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Búsqueda</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+    <button class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="En esta página">
+      <span class="fa-solid fa-outdent"></span>
+    </button>
+  
+</div>
+
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+    
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="intro.html">
+  
+  
+  
+  
+  
+    
+    
+      
+    
+    
+    <img src="_static/logo.png" class="logo__image only-light" alt=""/>
+    <img src="_static/logo.png" class="logo__image only-dark pst-js-only" alt=""/>
+  
+  
+    <p class="title logo__title">SUELOS</p>
+  
+</a></div>
+        <div class="sidebar-primary-item">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Búsqueda" aria-label="Búsqueda" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Búsqueda</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button></div>
+        <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
+    <div class="bd-toc-item navbar-nav active">
+        <p aria-level="2" class="caption" role="heading"><span class="caption-text">Parte I: El suelo y su perfil</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="01_suelo_regolito.html">1. Suelo y regolito</a></li>
+<li class="toctree-l1"><a class="reference internal" href="02_pedogenesis.html">2. Pedología y procesos formadores del suelo</a></li>
+<li class="toctree-l1"><a class="reference internal" href="03_perfiles.html">3. El perfil de suelo y de meteorización</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Parte II: Procesos de meteorización</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="04_meteorizacion_fisica.html">4. La roca y la meteorización física</a></li>
+<li class="toctree-l1"><a class="reference internal" href="05_meteorizacion_quimica.html">5. Meteorización química</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Parte III: Meteorización de minerales</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="06_silicatos.html">6. Meteorización de los silicatos</a></li>
+<li class="toctree-l1"><a class="reference internal" href="07_sulfuros_carbonatos.html">7. Meteorización de sulfuros y carbonatos</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Parte IV: Productos secundarios e índices</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="08_arcillas.html">8. Arcillas secundarias: mineralogía y familias</a></li>
+<li class="toctree-l1"><a class="reference internal" href="09_cic_ph.html">9. Capacidad de intercambio catiónico y pH</a></li>
+<li class="toctree-l1"><a class="reference internal" href="10_indices.html">10. Índices de meteorización química</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Parte V: Litologías y ambientes</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="11_graniticas.html">11. Meteorización de rocas graníticas</a></li>
+<li class="toctree-l1"><a class="reference internal" href="12_basicas.html">12. Meteorización de rocas básicas</a></li>
+<li class="toctree-l1"><a class="reference internal" href="13_dunitas_serpentinitas.html">13. Meteorización de dunitas y serpentinitas</a></li>
+<li class="toctree-l1"><a class="reference internal" href="14_volcanicos.html">14. Meteorización de materiales volcánicos</a></li>
+<li class="toctree-l1"><a class="reference internal" href="15_lateriticos.html">15. Suelos lateríticos</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Parte VI: Paisaje y clima</span></p>
+<ul class="current nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="16_catena.html">16. La catena de suelos</a></li>
+<li class="toctree-l1 current active"><a class="current reference internal" href="#">17. Meteorización y evolución del paisaje</a></li>
+<li class="toctree-l1"><a class="reference internal" href="18_clima.html">18. Meteorización de silicatos y regulación del clima</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Referencias</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="referencias.html">Referencias</a></li>
+</ul>
+
+    </div>
+</nav></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+
+<div class="sbt-scroll-pixel-helper"></div>
+
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item"><button class="sidebar-toggle primary-toggle btn btn-sm" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <span class="fa-solid fa-bars"></span>
+</button></div>
+      
+    </div>
+  
+  
+    <div class="header-article-items__end">
+      
+        <div class="header-article-item">
+
+<div class="article-header-buttons">
+
+
+
+
+
+<div class="dropdown dropdown-source-buttons">
+  <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Source repositories">
+    <i class="fab fa-github"></i>
+  </button>
+  <ul class="dropdown-menu">
+      
+      
+      
+      <li><a href="https://github.com/edieraristizabal/SUELOS" target="_blank"
+   class="btn btn-sm btn-source-repository-button dropdown-item"
+   title="Repositorio de origen"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fab fa-github"></i>
+  </span>
+<span class="btn__text-container">Repository</span>
+</a>
+</li>
+      
+      
+      
+      
+      <li><a href="https://github.com/edieraristizabal/SUELOS/issues/new?title=Issue%20on%20page%20%2F17_paisaje.html&body=Your%20issue%20content%20here." target="_blank"
+   class="btn btn-sm btn-source-issues-button dropdown-item"
+   title="Abrir un problema"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-lightbulb"></i>
+  </span>
+<span class="btn__text-container">Open issue</span>
+</a>
+</li>
+      
+  </ul>
+</div>
+
+
+
+
+
+
+<div class="dropdown dropdown-download-buttons">
+  <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Descarga esta pagina">
+    <i class="fas fa-download"></i>
+  </button>
+  <ul class="dropdown-menu">
+      
+      
+      
+      <li><a href="_sources/17_paisaje.md" target="_blank"
+   class="btn btn-sm btn-download-source-button dropdown-item"
+   title="Descargar archivo fuente"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file"></i>
+  </span>
+<span class="btn__text-container">.md</span>
+</a>
+</li>
+      
+      
+      
+      
+      <li>
+<button onclick="window.print()"
+  class="btn btn-sm btn-download-pdf-button dropdown-item"
+  title="Imprimir en PDF"
+  data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file-pdf"></i>
+  </span>
+<span class="btn__text-container">.pdf</span>
+</button>
+</li>
+      
+  </ul>
+</div>
+
+
+
+
+<button onclick="toggleFullScreen()"
+  class="btn btn-sm btn-fullscreen-button pst-navbar-icon"
+  title="Modo de pantalla completa"
+  data-bs-placement="bottom" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-expand"></i>
+  </span>
+
+</button>
+
+
+
+<button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button pst-js-only" aria-label="Tema" data-bs-title="Tema"  data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <i class="theme-switch fa-solid fa-sun                fa-lg" data-mode="light" title="Claro"></i>
+  <i class="theme-switch fa-solid fa-moon               fa-lg" data-mode="dark"  title="Oscuro"></i>
+  <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"  title="Sistema"></i>
+</button>
+
+
+<button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Búsqueda" aria-label="Búsqueda" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+</button>
+<button class="sidebar-toggle secondary-toggle btn btn-sm pst-navbar-icon" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <span class="fa-solid fa-list"></span>
+</button>
+</div></div>
+      
+    </div>
+  
+</div>
+</div>
+              
+              
+
+<div id="jb-print-docs-body" class="onlyprint">
+    <h1>Meteorización y evolución del paisaje</h1>
+    <!-- Table of contents -->
+    <div id="print-main-content">
+        <div id="jb-print-toc">
+            
+            <div>
+                <h2> Contenido </h2>
+            </div>
+            <nav aria-label="Page">
+                <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#produccion-de-suelo-y-balance-de-espesor">17.1. Producción de suelo y balance de espesor</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#la-geometria-del-frente">17.2. La geometría del frente</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#evolucion-transitoria">17.2.1. Evolución transitoria</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#como-se-miden-las-tasas">17.2.2. Cómo se miden las tasas</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#regimenes-limitados-por-suministro-y-por-cinetica">17.3. Regímenes limitados por suministro y por cinética</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#donde-ocurre-la-meteorizacion">17.3.1. ¿Dónde ocurre la meteorización?</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#transitorios">17.3.2. Transitorios</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#el-clima-en-la-evolucion-del-relieve">17.4. El clima en la evolución del relieve</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#levantamiento-rapido-y-denudacion-lenta">17.5. Levantamiento rápido y denudación lenta</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#deslizamientos-terremotos-y-medicion-de-tasas">17.6. Deslizamientos, terremotos y medición de tasas</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#regolito-meteorizacion-y-movimientos-en-masa">17.7. Regolito, meteorización y movimientos en masa</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#superficies-antiguas-y-etapas-de-paisaje">17.8. Superficies antiguas y etapas de paisaje</a></li>
+</ul>
+            </nav>
+        </div>
+    </div>
+</div>
+
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <section class="tex2jax_ignore mathjax_ignore" id="meteorizacion-y-evolucion-del-paisaje">
+<h1><span class="section-number">17. </span>Meteorización y evolución del paisaje<a class="headerlink" href="#meteorizacion-y-evolucion-del-paisaje" title="Link to this heading">#</a></h1>
+<p>La meteorización debilita la roca y produce material transportable; la erosión lo retira y expone roca más fresca. El relieve es el resultado de esa interacción, modulada por el levantamiento tectónico y el clima.</p>
+<p>El capítulo une las tasas del perfil con la forma del relieve: primero el balance de espesor de suelo, después la geometría real del frente, los regímenes que limitan la meteorización, el papel del clima y de la tectónica, y por último las consecuencias para las laderas.</p>
+<section id="produccion-de-suelo-y-balance-de-espesor">
+<h2><span class="section-number">17.1. </span>Producción de suelo y balance de espesor<a class="headerlink" href="#produccion-de-suelo-y-balance-de-espesor" title="Link to this heading">#</a></h2>
+<p>En un punto de una ladera, el espesor de suelo móvil <span class="math notranslate nohighlight">\(h\)</span> cambia según</p>
+<div class="math notranslate nohighlight">
+\[\rho_s\,\frac{\partial h}{\partial t} = \rho_r\,P(h) - \nabla\cdot\mathbf{q}_s - W_s\]</div>
+<p>donde <span class="math notranslate nohighlight">\(P\)</span> es la tasa de conversión de roca o saprolito en suelo, <span class="math notranslate nohighlight">\(\mathbf{q}_s\)</span> el flujo de masa de suelo ladera abajo y <span class="math notranslate nohighlight">\(W_s\)</span> la pérdida química en el suelo. Con isótopos cosmogénicos, <span class="bibtex-citation" id="id1">Heimsath <em>et al.</em> [<a class="reference internal" href="referencias.html#id49" title="Arjun M. Heimsath, William E. Dietrich, Kunihiko Nishiizumi, and Robert C. Finkel. The soil production function and landscape equilibrium. Nature, 388:358–361, 1997. doi:10.1038/41056.">1997</a>]</span> mostraron que la producción disminuye exponencialmente con el espesor:</p>
+<div class="math notranslate nohighlight">
+\[P(h) = P_0\,e^{-h/h^*}\]</div>
+<p>Un suelo delgado está expuesto a las variaciones de humedad y a la biota; uno grueso las amortigua. También se ha propuesto una función «jorobada» con máximo bajo cierto espesor.</p>
+<figure class="align-default" id="fig-produccion">
+<a class="reference internal image-reference" href="_images/produccion_suelo.png"><img alt="_images/produccion_suelo.png" src="_images/produccion_suelo.png" style="width: 80%;" />
+</a>
+<figcaption>
+<p><span class="caption-number">Figura 17.1 </span><span class="caption-text">Funciones de producción de suelo y espesor estacionario donde la producción iguala a la erosión.</span><a class="headerlink" href="#fig-produccion" title="Link to this image">#</a></p>
+</figcaption>
+</figure>
+<p>Si la erosión excede la producción máxima <span class="math notranslate nohighlight">\(P_0\)</span>, la ladera pierde su manto y aflora la roca. La cuestión es la <strong>relación entre tasas</strong>, no la tasa de meteorización por sí sola.</p>
+</section>
+<section id="la-geometria-del-frente">
+<h2><span class="section-number">17.2. </span>La geometría del frente<a class="headerlink" href="#la-geometria-del-frente" title="Link to this heading">#</a></h2>
+<p>El balance anterior representa un frente único que desciende. <span class="bibtex-citation" id="id2">Phillips <em>et al.</em> [<a class="reference internal" href="referencias.html#id85" title="Jonathan D. Phillips, Łukasz Pawlik, and Pavel Šamonil. Weathering fronts. Earth-Science Reviews, 198:102925, 2019. URL: http://dx.doi.org/10.1016/j.earscirev.2019.102925, doi:10.1016/j.earscirev.2019.102925.">2019</a>]</span> muestran que en muchos perfiles la transición es gradual, el frente es irregular y discontinuo, y los flujos de masa no son solo descendentes: también ascienden, por capilaridad y biota, o siguen lateralmente contactos, estructuras y límites texturales. Cuando hay un espesor importante de roca meteorizada, proponen un proceso en tres etapas (roca a roca alterada, roca alterada a regolito y regolito a suelo) que ocurren simultáneamente en distintos puntos del perfil.</p>
+<p>Los modelos de evolución del paisaje han empezado a acoplar esta evolución vertical con el transporte lateral, para que las propiedades del suelo y la topografía cambien juntas <span class="bibtex-citation" id="id3">[<a class="reference internal" href="referencias.html#id84" title="Budiman Minasny, Peter Finke, Uta Stockmann, Tom Vanwalleghem, and Alex B. McBratney. Resolving the integral connection between pedogenesis and landscape evolution. Earth-Science Reviews, 150:102–120, 2015. URL: http://dx.doi.org/10.1016/j.earscirev.2015.07.004, doi:10.1016/j.earscirev.2015.07.004.">Minasny <em>et al.</em>, 2015</a>]</span>.</p>
+<p>Las consecuencias son prácticas. Un muestreo vertical en una sola perforación puede cruzar varias veces el frente o no alcanzarlo, y las tasas calculadas con un modelo unidimensional omiten los flujos laterales. Las tres etapas tienen velocidades distintas y pueden estar desacopladas: un saprolito grueso heredado puede convertirse rápidamente en suelo tras un cambio de vegetación, sin que el frente profundo haya respondido.</p>
+<section id="evolucion-transitoria">
+<h3><span class="section-number">17.2.1. </span>Evolución transitoria<a class="headerlink" href="#evolucion-transitoria" title="Link to this heading">#</a></h3>
+<p>La ecuación de producción permite ver cómo responde el espesor a un cambio de erosión. Para un punto sin divergencia lateral de flujo,</p>
+<div class="math notranslate nohighlight">
+\[\frac{dh}{dt} = P_0\,e^{-h/h^*} - E\]</div>
+<p>con solución estacionaria <span class="math notranslate nohighlight">\(h_{ss} = h^*\ln(P_0/E)\)</span> si <span class="math notranslate nohighlight">\(E&lt;P_0\)</span>. Si <span class="math notranslate nohighlight">\(E \geq P_0\)</span> no hay estado estacionario con suelo.</p>
+<figure class="align-default" id="fig-evolucion">
+<a class="reference internal image-reference" href="_images/evolucion_espesor.png"><img alt="_images/evolucion_espesor.png" src="_images/evolucion_espesor.png" style="width: 85%;" />
+</a>
+<figcaption>
+<p><span class="caption-number">Figura 17.2 </span><span class="caption-text">Solución numérica de la ecuación de espesor para cuatro tasas de erosión. Parámetros ilustrativos.</span><a class="headerlink" href="#fig-evolucion" title="Link to this image">#</a></p>
+</figcaption>
+</figure>
+<p>El tiempo de respuesta es del orden de <span class="math notranslate nohighlight">\(h^*/E\)</span>: en superficies de erosión lenta, decenas a cientos de miles de años. Por eso muchos regolitos gruesos registran condiciones que ya no existen.</p>
+</section>
+<section id="como-se-miden-las-tasas">
+<h3><span class="section-number">17.2.2. </span>Cómo se miden las tasas<a class="headerlink" href="#como-se-miden-las-tasas" title="Link to this heading">#</a></h3>
+<div class="pst-scrollable-table-container"><table class="table" id="tab-metodos-tasas">
+<caption><span class="caption-number">Tabla 17.1 </span><span class="caption-text">Métodos para medir erosión y meteorización</span><a class="headerlink" href="#tab-metodos-tasas" title="Link to this table">#</a></caption>
+<thead>
+<tr class="row-odd"><th class="head"><p>Método</p></th>
+<th class="head"><p>Qué integra</p></th>
+<th class="head"><p>Escala de tiempo</p></th>
+<th class="head"><p>Limitación</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>¹⁰Be en cuarzo de sedimento</p></td>
+<td><p>Denudación total de la cuenca</p></td>
+<td><p>10³–10⁵ años</p></td>
+<td><p>Supone mezcla representativa; los grandes deslizamientos lo sesgan <span class="bibtex-citation" id="id4">[<a class="reference internal" href="referencias.html#id32" title="A. Joshua West, Ralf Hetzel, Gen Li, Zhangdong Jin, Fei Zhang, Robert G. Hilton, and Alexander L. Densmore. Dilution of 10Be in detrital quartz by earthquake-induced landslides: Implications for determining denudation rates and potential to provide insights into landslide sediment dynamics. Earth and Planetary Science Letters, 396:143–153, 2014. doi:10.1016/j.epsl.2014.03.058.">West <em>et al.</em>, 2014</a>]</span></p></td>
+</tr>
+<tr class="row-odd"><td><p>¹⁰Be en saprolito bajo el suelo</p></td>
+<td><p>Producción de suelo</p></td>
+<td><p>10³–10⁵ años</p></td>
+<td><p>Puntual</p></td>
+</tr>
+<tr class="row-even"><td><p>Solutos de ríos</p></td>
+<td><p>Meteorización química actual</p></td>
+<td><p>Años</p></td>
+<td><p>No distingue fuentes sin modelo; corregir lluvia y antrópicos</p></td>
+</tr>
+<tr class="row-odd"><td><p>Balance de masa con Zr</p></td>
+<td><p>Fracción química de la denudación</p></td>
+<td><p>Tiempo de residencia</p></td>
+<td><p>Requiere protolito homogéneo</p></td>
+</tr>
+<tr class="row-even"><td><p>Isótopos de la serie del U</p></td>
+<td><p>Velocidad de avance del frente</p></td>
+<td><p>10⁴–10⁵ años</p></td>
+<td><p>Supuestos sobre sistema cerrado <span class="bibtex-citation" id="id5">[<a class="reference internal" href="referencias.html#id63" title="Anthony Dosseto, Heather L. Buss, and P.O Suresh. Rapid regolith formation over volcanic bedrock and implications for landscape evolution. Earth and Planetary Science Letters, 337-338:47–55, 2012. doi:10.1016/j.epsl.2012.05.008.">Dosseto <em>et al.</em>, 2012</a>]</span></p></td>
+</tr>
+<tr class="row-odd"><td><p>Termocronología y (U–Th)/He en óxidos</p></td>
+<td><p>Edad de superficies y meteorización</p></td>
+<td><p>10⁶ años</p></td>
+<td><p>Varias generaciones de minerales</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+</section>
+<section id="regimenes-limitados-por-suministro-y-por-cinetica">
+<h2><span class="section-number">17.3. </span>Regímenes limitados por suministro y por cinética<a class="headerlink" href="#regimenes-limitados-por-suministro-y-por-cinetica" title="Link to this heading">#</a></h2>
+<figure class="align-default" id="fig-erosion">
+<a class="reference internal image-reference" href="_images/erosion_meteorizacion.png"><img alt="_images/erosion_meteorizacion.png" src="_images/erosion_meteorizacion.png" style="width: 85%;" />
+</a>
+<figcaption>
+<p><span class="caption-number">Figura 17.3 </span><span class="caption-text">Relación conceptual entre erosión física y meteorización química.</span><a class="headerlink" href="#fig-erosion" title="Link to this image">#</a></p>
+</figcaption>
+</figure>
+<ul class="simple">
+<li><p><strong>Limitado por suministro</strong> (o por transporte): la erosión es lenta, el regolito es grueso y los minerales solubles se agotan antes de salir del perfil. La meteorización es proporcional al suministro de roca fresca.</p></li>
+<li><p><strong>Limitado por cinética</strong> (o por meteorización): la erosión es rápida, el mineral permanece poco tiempo y sale sin reaccionar por completo. Importan la temperatura y el agua.</p></li>
+</ul>
+<p>Con datos de 22 cuencas graníticas montañosas, <span class="bibtex-citation" id="id6">Riebe <em>et al.</em> [<a class="reference internal" href="referencias.html#id24" title="Clifford S. Riebe, James W. Kirchner, Darryl E. Granger, and Robert C. Finkel. Strong tectonic and weak climatic control of long-term chemical weathering rates. Geology, 29:511, 2001. doi:10.1130/0091-7613(2001)029&lt;0511:stawcc&gt;2.0.co;2.">2001</a>]</span> encontraron que la meteorización química se correlaciona fuertemente con la erosión física y débilmente con el clima. <span class="bibtex-citation" id="id7">West <em>et al.</em> [<a class="reference internal" href="referencias.html#id31" title="A. Joshua West, Albert Galy, and Mike Bickle. Tectonic and climatic controls on silicate weathering. Earth and Planetary Science Letters, 235:211–228, 2005. doi:10.1016/j.epsl.2005.03.020.">2005</a>]</span>, con una compilación de cuencas pequeñas, mostraron que ningún parámetro controla por sí solo: a baja erosión domina el suministro; a alta erosión, la cinética, con dependencia de la escorrentía, de aproximadamente la raíz cuadrada de la erosión y una energía de activación de 74 ± 29 kJ/mol. <span class="bibtex-citation" id="id8">Hilley <em>et al.</em> [<a class="reference internal" href="referencias.html#id10" title="G.E. Hilley, C.P. Chamberlain, S. Moon, S. Porder, and S.D. Willett. Competition between erosion and reaction kinetics in controlling silicate-weathering rates. Earth and Planetary Science Letters, 293:191–199, 2010. doi:10.1016/j.epsl.2010.01.008.">2010</a>]</span> formalizan la idea comparando para cada mineral su tiempo de tránsito por la zona de meteorización con su tiempo de reacción.</p>
+<p>En terrenos dominados por deslizamientos, un modelo que acopla ambos procesos predice que la meteorización crece solo como la erosión elevada a cerca de 0,6, y que si los deslizamientos grandes se vuelven más importantes puede incluso disminuir <span class="bibtex-citation" id="id9">[<a class="reference internal" href="referencias.html#id16" title="Emmanuel J. Gabet. A theoretical model coupling chemical weathering and physical erosion in landslide-dominated landscapes. Earth and Planetary Science Letters, 264:259–265, 2007. doi:10.1016/j.epsl.2007.09.028.">Gabet, 2007</a>]</span>.</p>
+<section id="donde-ocurre-la-meteorizacion">
+<h3><span class="section-number">17.3.1. </span>¿Dónde ocurre la meteorización?<a class="headerlink" href="#donde-ocurre-la-meteorizacion" title="Link to this heading">#</a></h3>
+<p>Un análisis inverso sugiere que el espesor efectivo de la zona activa varía relativamente poco a través de varios órdenes de magnitud de denudación, y que a medida que esta aumenta, una fracción creciente del flujo proviene de la meteorización en la roca y no en el suelo <span class="bibtex-citation" id="id10">[<a class="reference internal" href="referencias.html#id33" title="A. Joshua West. Thickness of the chemical weathering zone and implications for erosional and climatic drivers of weathering and for carbon-cycle feedbacks. Geology, 40:811–814, 2012. doi:10.1130/g33041.1.">West, 2012</a>]</span>. Esto exige mirar bajo el suelo: la roca fracturada profunda es parte de la zona crítica.</p>
+<p>Para probarlo se necesitan perforaciones profundas y geofísica, además del muestreo del suelo móvil. También modifica la interpretación de los ríos: el agua de estiaje, que recorre la roca fracturada, puede transportar una parte grande de la carga disuelta anual, y sus cambios de composición con el caudal informan sobre la profundidad de las trayectorias.</p>
+</section>
+<section id="transitorios">
+<h3><span class="section-number">17.3.2. </span>Transitorios<a class="headerlink" href="#transitorios" title="Link to this heading">#</a></h3>
+<p>La relación entre erosión química <span class="math notranslate nohighlight">\(W\)</span> y física <span class="math notranslate nohighlight">\(E\)</span> puede ser positiva, negativa o nula según la región. Perturbaciones transitorias de <span class="math notranslate nohighlight">\(E\)</span> producen respuestas retrasadas de <span class="math notranslate nohighlight">\(W\)</span> y ciclos de histéresis, sin cambiar clima ni litología <span class="bibtex-citation" id="id11">[<a class="reference internal" href="referencias.html#id7" title="Ken L. Ferrier and Nicole West. Responses of chemical erosion rates to transient perturbations in physical erosion rates, and implications for relationships between chemical and physical erosion rates in regolith-mantled hillslopes. Earth and Planetary Science Letters, 474:447–456, 2017. doi:10.1016/j.epsl.2017.07.002.">Ferrier and West, 2017</a>]</span>. Un perfil observado no está necesariamente en estado estacionario.</p>
+<p>La histéresis se debe a que el regolito es un almacén. Cuando la erosión se acelera, al principio se exporta material ya meteorizado y la química cambia poco; después llega mineral fresco y la meteorización aumenta; al volver a frenarse la erosión, el exceso de mineral fresco sigue reaccionando durante un tiempo. Dos sitios con la misma tasa de erosión actual pueden así tener tasas químicas muy distintas.</p>
+</section>
+</section>
+<section id="el-clima-en-la-evolucion-del-relieve">
+<h2><span class="section-number">17.4. </span>El clima en la evolución del relieve<a class="headerlink" href="#el-clima-en-la-evolucion-del-relieve" title="Link to this heading">#</a></h2>
+<p>En un transecto altitudinal de la Sierra Nevada de California, la meteorización química alcanza su máximo en elevaciones medias; la temperatura la limita arriba y el agua abajo. La erosión física es más rápida donde el saprolito se meteoriza más, y los saprolitos muy alterados están cubiertos por suelos poco alterados <span class="bibtex-citation" id="id12">[<a class="reference internal" href="referencias.html#id5" title="Jean L. Dixon, Arjun M. Heimsath, and Ronald Amundson. The critical role of climate and saprolite weathering in landscape evolution. Earth Surface Processes and Landforms, 34:1507–1521, 2009. doi:10.1002/esp.1836.">Dixon <em>et al.</em>, 2009</a>]</span>.</p>
+<p>La precipitación influye de formas distintas según el proceso dominante. En el desierto de Atacama, la erosión de laderas en roca cambia de ser controlada por sales y polvo en el extremo hiperárido a serlo por procesos ligados a la biota con más lluvia <span class="bibtex-citation" id="id13">[<a class="reference internal" href="referencias.html#id21" title="Justine J. Owen, Ronald Amundson, William E. Dietrich, Kunihiko Nishiizumi, Brad Sutter, and Guillermo Chong. The sensitivity of hillslope bedrock erosion to precipitation. Earth Surface Processes and Landforms, 36:117–135, 2011. doi:10.1002/esp.2083.">Owen <em>et al.</em>, 2011</a>]</span>. En las Cascadas de Washington, la denudación milenaria crece linealmente con la precipitación, porque las lluvias intensas disparan deslizamientos en pendientes heredadas de la glaciación <span class="bibtex-citation" id="id14">[<a class="reference internal" href="referencias.html#id20" title="Seulgi Moon, C. Page Chamberlain, Kimberly Blisniuk, Nathaniel Levine, Dylan H. Rood, and George E. Hilley. Climatic control of denudation in the deglaciated landscape of the Washington Cascades. Nature Geoscience, 4:469–473, 2011. doi:10.1038/ngeo1159.">Moon <em>et al.</em>, 2011</a>]</span>. En los ríos, la incisión en roca de cuencas de Hawái aumenta con la precipitación <span class="bibtex-citation" id="id15">[<a class="reference internal" href="referencias.html#id6" title="Ken L. Ferrier, Kimberly L. Huppert, and J. Taylor Perron. Climatic control of bedrock river incision. Nature, 496:206–209, 2013. doi:10.1038/nature11982.">Ferrier <em>et al.</em>, 2013</a>]</span>, pero está modulada por la resistencia de la roca y el sedimento disponible <span class="bibtex-citation" id="id16">[<a class="reference internal" href="referencias.html#id25" title="Leonard S. Sklar and William E. Dietrich. Sediment and rock strength controls on river incision into bedrock. Geology, 29:1087, 2001. doi:10.1130/0091-7613(2001)029&lt;1087:sarsco&gt;2.0.co;2.">Sklar and Dietrich, 2001</a>]</span>.</p>
+</section>
+<section id="levantamiento-rapido-y-denudacion-lenta">
+<h2><span class="section-number">17.5. </span>Levantamiento rápido y denudación lenta<a class="headerlink" href="#levantamiento-rapido-y-denudacion-lenta" title="Link to this heading">#</a></h2>
+<p>El levantamiento no garantiza erosión rápida. En el complejo metamórfico de Suckling-Dayman, en Papúa Nueva Guinea, un macizo tropical de levantamiento rápido presenta denudación lenta, y permite examinar si la relación lineal entre erosión y meteorización observada en paisajes lentos se mantiene en los rápidos <span class="bibtex-citation" id="id17">[<a class="reference internal" href="referencias.html#id60" title="J. E. Österle, K. P. Norton, C. E. Lukens, T. A. Little, M. Mizera, S. M. Webber, and K. Wilcken. Rapid Uplift, yet Slow Denudation of the Suckling-Dayman Metamorphic Core Complex in Tropical Papua New Guinea. Geophysical Research Letters, 2024. doi:10.1029/2023gl106487.">Österle <em>et al.</em>, 2024</a>]</span>.</p>
+<p>La denudación responde a la incisión de los ríos y a la pendiente, que tardan en ajustarse al levantamiento. Mientras el frente de incisión no alcanza las partes altas, estas conservan el regolito. La tectónica controla el relieve con un retardo que puede ser de cientos de miles a millones de años.</p>
+</section>
+<section id="deslizamientos-terremotos-y-medicion-de-tasas">
+<h2><span class="section-number">17.6. </span>Deslizamientos, terremotos y medición de tasas<a class="headerlink" href="#deslizamientos-terremotos-y-medicion-de-tasas" title="Link to this heading">#</a></h2>
+<p>Las tasas con ¹⁰Be en cuarzo detrítico suponen mezcla representativa. Tras un gran terremoto, los deslizamientos aportan material profundo pobre en ¹⁰Be y diluyen la señal, sesgando hacia arriba las tasas aparentes, a la vez que informan sobre la dinámica del sedimento <span class="bibtex-citation" id="id18">[<a class="reference internal" href="referencias.html#id32" title="A. Joshua West, Ralf Hetzel, Gen Li, Zhangdong Jin, Fei Zhang, Robert G. Hilton, and Alexander L. Densmore. Dilution of 10Be in detrital quartz by earthquake-induced landslides: Implications for determining denudation rates and potential to provide insights into landslide sediment dynamics. Earth and Planetary Science Letters, 396:143–153, 2014. doi:10.1016/j.epsl.2014.03.058.">West <em>et al.</em>, 2014</a>]</span>.</p>
+<p>Por ello conviene muestrear varias fracciones granulométricas y cuencas anidadas, comparar arenas y gravas, y evitar calcular tasas poco después de grandes eventos. La discrepancia entre fracciones es un indicio del aporte de movimientos en masa, que extraen material desde profundidades donde la concentración de ¹⁰Be es baja.</p>
+</section>
+<section id="regolito-meteorizacion-y-movimientos-en-masa">
+<h2><span class="section-number">17.7. </span>Regolito, meteorización y movimientos en masa<a class="headerlink" href="#regolito-meteorizacion-y-movimientos-en-masa" title="Link to this heading">#</a></h2>
+<p>La meteorización modifica las propiedades mecánicas e hidráulicas y prepara la ladera: reduce la cohesión de la roca, crea contrastes de permeabilidad, conserva discontinuidades en el saprolito y genera minerales de baja resistencia. En las montañas tropicales, los depósitos de ladera resultantes se meteorizan de nuevo y vuelven a fallar, en un ciclo que <span class="bibtex-citation" id="id19">Aristizábal <em>et al.</em> [<a class="reference internal" href="referencias.html#id14" title="Edier Aristizábal, Barry Roser, and Shuichiro Yokota. Tropical chemical weathering of hillslope deposits and bedrock source in the Aburrá Valley, northern Colombian Andes. Engineering Geology, 81:389–406, 2005. doi:10.1016/j.enggeo.2005.08.001.">2005</a>]</span> describen para el Valle de Aburrá.</p>
+<div class="pst-scrollable-table-container"><table class="table" id="tab-paisaje">
+<caption><span class="caption-number">Tabla 17.2 </span><span class="caption-text">Estado del paisaje según el balance de tasas</span><a class="headerlink" href="#tab-paisaje" title="Link to this table">#</a></caption>
+<thead>
+<tr class="row-odd"><th class="head"><p>Condición</p></th>
+<th class="head"><p>Regolito</p></th>
+<th class="head"><p>Química</p></th>
+<th class="head"><p>Proceso dominante</p></th>
+<th class="head"><p>Ejemplo</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Producción mayor que erosión por largo tiempo</p></td>
+<td><p>Muy grueso</p></td>
+<td><p>Agotada, CIA cercano a 100</p></td>
+<td><p>Disolución</p></td>
+<td><p>Cratones y altiplanos tropicales</p></td>
+</tr>
+<tr class="row-odd"><td><p>Equilibrio aproximado</p></td>
+<td><p>Moderado y estable</p></td>
+<td><p>Intermedia</p></td>
+<td><p>Reptación, lavado</p></td>
+<td><p>Cordilleras de erosión moderada</p></td>
+</tr>
+<tr class="row-even"><td><p>Erosión cercana a la producción máxima</p></td>
+<td><p>Delgado, discontinuo</p></td>
+<td><p>Poco agotada</p></td>
+<td><p>Deslizamientos</p></td>
+<td><p>Frentes orogénicos</p></td>
+</tr>
+<tr class="row-odd"><td><p>Erosión mayor que producción</p></td>
+<td><p>Roca expuesta</p></td>
+<td><p>Fresca</p></td>
+<td><p>Caídas, incisión</p></td>
+<td><p>Cañones</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<section id="superficies-antiguas-y-etapas-de-paisaje">
+<h2><span class="section-number">17.8. </span>Superficies antiguas y etapas de paisaje<a class="headerlink" href="#superficies-antiguas-y-etapas-de-paisaje" title="Link to this heading">#</a></h2>
+<p>En los trópicos, las superficies de aplanamiento con corazas ferruginosas o bauxíticas registran largos periodos de erosión muy lenta. Un descenso del nivel de base dispara una ola de incisión que remonta la red: aguas abajo del punto de quiebre los suelos se rejuvenecen y aguas arriba se conservan los mantos viejos. Así, un mismo macizo puede mostrar juntos <strong>paisajes relictos</strong> con regolito grueso y agotado y <strong>paisajes en ajuste</strong> con suelo delgado y minerales frescos. En laderas transitorias, los gradientes geoquímicos dependen de la distancia al punto de quiebre <span class="bibtex-citation" id="id20">[<a class="reference internal" href="referencias.html#id7" title="Ken L. Ferrier and Nicole West. Responses of chemical erosion rates to transient perturbations in physical erosion rates, and implications for relationships between chemical and physical erosion rates in regolith-mantled hillslopes. Earth and Planetary Science Letters, 474:447–456, 2017. doi:10.1016/j.epsl.2017.07.002.">Ferrier and West, 2017</a>, <a class="reference internal" href="referencias.html#id92" title="Kyungsoo Yoo, Ronald Amundson, Arjun M. Heimsath, William E. Dietrich, and George H. Brimhall. Integration of geochemical mass balance with sediment transport to calculate rates of soil chemical weathering and transport on hillslopes. Journal of Geophysical Research: Earth Surface, 2007. URL: http://dx.doi.org/10.1029/2005JF000402, doi:10.1029/2005jf000402.">Yoo <em>et al.</em>, 2007</a>]</span>.</p>
+<p>En las montañas andinas, el levantamiento, la incisión y la actividad volcánica hacen que la mayor parte del paisaje esté fuera del estado estacionario, y que la variabilidad del regolito a escala de ladera sea mayor que la que predice la litología.</p>
+</section>
+</section>
+
+    <script type="text/x-thebe-config">
+    {
+        requestKernel: true,
+        binderOptions: {
+            repo: "binder-examples/jupyter-stacks-datascience",
+            ref: "master",
+        },
+        codeMirrorConfig: {
+            theme: "abcdef",
+            mode: "python"
+        },
+        kernelOptions: {
+            name: "python3",
+            path: "./."
+        },
+        predefinedOutput: true
+    }
+    </script>
+    <script>kernelName = 'python3'</script>
+
+                </article>
+              
+
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+    <a class="left-prev"
+       href="16_catena.html"
+       title="página anterior">
+      <i class="fa-solid fa-angle-left"></i>
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">anterior</p>
+        <p class="prev-next-title"><span class="section-number">16. </span>La catena de suelos</p>
+      </div>
+    </a>
+    <a class="right-next"
+       href="18_clima.html"
+       title="siguiente página">
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">siguiente</p>
+        <p class="prev-next-title"><span class="section-number">18. </span>Meteorización de silicatos y regulación del clima</p>
+      </div>
+      <i class="fa-solid fa-angle-right"></i>
+    </a>
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item"><div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> Contenido
+  </div>
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#produccion-de-suelo-y-balance-de-espesor">17.1. Producción de suelo y balance de espesor</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#la-geometria-del-frente">17.2. La geometría del frente</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#evolucion-transitoria">17.2.1. Evolución transitoria</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#como-se-miden-las-tasas">17.2.2. Cómo se miden las tasas</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#regimenes-limitados-por-suministro-y-por-cinetica">17.3. Regímenes limitados por suministro y por cinética</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#donde-ocurre-la-meteorizacion">17.3.1. ¿Dónde ocurre la meteorización?</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#transitorios">17.3.2. Transitorios</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#el-clima-en-la-evolucion-del-relieve">17.4. El clima en la evolución del relieve</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#levantamiento-rapido-y-denudacion-lenta">17.5. Levantamiento rápido y denudación lenta</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#deslizamientos-terremotos-y-medicion-de-tasas">17.6. Deslizamientos, terremotos y medición de tasas</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#regolito-meteorizacion-y-movimientos-en-masa">17.7. Regolito, meteorización y movimientos en masa</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#superficies-antiguas-y-etapas-de-paisaje">17.8. Superficies antiguas y etapas de paisaje</a></li>
+</ul>
+  </nav></div>
+
+</div></div>
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+<div class="bd-footer-content__inner container">
+  
+  <div class="footer-item">
+    
+<p class="component-author">
+Por Edier V. Aristizábal G.
+</p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+
+  <p class="copyright">
+    
+      © Copyright 2023.
+      <br/>
+    
+  </p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+</div>
+          </footer>
+        
+
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script defer src="_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb"></script>
+<script defer src="_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb"></script>
+
+  <footer class="bd-footer">
+  </footer>
+  </body>
+</html>

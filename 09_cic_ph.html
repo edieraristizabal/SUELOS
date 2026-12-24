@@ -1,0 +1,804 @@
+
+<!DOCTYPE html>
+
+
+<html lang="es" data-content_root="./" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>9. Capacidad de intercambio catiónico y pH &#8212; Meteorización y formación de suelos en ambientes tropicales</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="_static/styles/theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+<link href="_static/styles/pydata-sphinx-theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=03e43079" />
+    <link rel="stylesheet" type="text/css" href="_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
+    <link rel="stylesheet" type="text/css" href="_static/togglebutton.css?v=9c3e77be" />
+    <link rel="stylesheet" type="text/css" href="_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-thebe.css?v=4fa983c6" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=6a604523" />
+    <link rel="stylesheet" type="text/css" href="_static/custom.css?v=b11b0763" />
+  
+  <!-- So that users can add custom icons -->
+  <script defer src="_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb" />
+<link rel="preload" as="script" href="_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb" />
+
+    <script src="_static/documentation_options.js?v=78d55cf8"></script>
+    <script src="_static/doctools.js?v=9a2dae69"></script>
+    <script src="_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="_static/copybutton.js?v=f281be69"></script>
+    <script src="_static/scripts/sphinx-book-theme.js?v=fab101a9"></script>
+    <script>let toggleHintShow = 'Haz clic para mostrar';</script>
+    <script>let toggleHintHide = 'Haz clic para ocultar';</script>
+    <script>let toggleOpenOnPrint = 'true';</script>
+    <script src="_static/togglebutton.js?v=b8b12719"></script>
+    <script src="_static/translations.js?v=d190bf04"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="_static/design-tabs.js?v=fcb327ea"></script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script async="async" src="_static/sphinx-thebe.js?v=c100c467"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script>window.MathJax = {"options": {"processHtmlClass": "tex2jax_process|mathjax_process|math|output_area"}}</script>
+    <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = '09_cic_ph';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <link rel="canonical" href="https://edieraristizabal.github.io/SUELOS/09_cic_ph.html" />
+    <link rel="index" title="Índice" href="genindex.html" />
+    <link rel="search" title="Búsqueda" href="search.html" />
+    <link rel="next" title="10. Índices de meteorización química" href="10_indices.html" />
+    <link rel="prev" title="8. Arcillas secundarias: mineralogía y familias" href="08_arcillas.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="docsearch:language" content="es"/>
+  <meta name="docsearch:version" content="" />
+  
+    
+    <script src="_static/searchtools.js"></script>
+    <script src="_static/language_data.js"></script>
+    <script src="searchindex.js"></script>
+  
+  </head>
+  <body data-default-mode="">
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Saltar al contenido principal</a></div>
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Volver arriba</button>
+  
+  
+  
+  
+  <dialog id="pst-search-dialog">
+    
+<form class="bd-search d-flex align-items-center"
+      action="search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search..."
+         aria-label="Search..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Advertencia de versión"></aside>
+</div>
+
+  
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Navegación del sitio">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Búsqueda" aria-label="Búsqueda" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Búsqueda</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Búsqueda" aria-label="Búsqueda" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Búsqueda</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+    <button class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="En esta página">
+      <span class="fa-solid fa-outdent"></span>
+    </button>
+  
+</div>
+
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+    
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="intro.html">
+  
+  
+  
+  
+  
+    
+    
+      
+    
+    
+    <img src="_static/logo.png" class="logo__image only-light" alt=""/>
+    <img src="_static/logo.png" class="logo__image only-dark pst-js-only" alt=""/>
+  
+  
+    <p class="title logo__title">SUELOS</p>
+  
+</a></div>
+        <div class="sidebar-primary-item">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Búsqueda" aria-label="Búsqueda" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Búsqueda</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button></div>
+        <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
+    <div class="bd-toc-item navbar-nav active">
+        <p aria-level="2" class="caption" role="heading"><span class="caption-text">Parte I: El suelo y su perfil</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="01_suelo_regolito.html">1. Suelo y regolito</a></li>
+<li class="toctree-l1"><a class="reference internal" href="02_pedogenesis.html">2. Pedología y procesos formadores del suelo</a></li>
+<li class="toctree-l1"><a class="reference internal" href="03_perfiles.html">3. El perfil de suelo y de meteorización</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Parte II: Procesos de meteorización</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="04_meteorizacion_fisica.html">4. La roca y la meteorización física</a></li>
+<li class="toctree-l1"><a class="reference internal" href="05_meteorizacion_quimica.html">5. Meteorización química</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Parte III: Meteorización de minerales</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="06_silicatos.html">6. Meteorización de los silicatos</a></li>
+<li class="toctree-l1"><a class="reference internal" href="07_sulfuros_carbonatos.html">7. Meteorización de sulfuros y carbonatos</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Parte IV: Productos secundarios e índices</span></p>
+<ul class="current nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="08_arcillas.html">8. Arcillas secundarias: mineralogía y familias</a></li>
+<li class="toctree-l1 current active"><a class="current reference internal" href="#">9. Capacidad de intercambio catiónico y pH</a></li>
+<li class="toctree-l1"><a class="reference internal" href="10_indices.html">10. Índices de meteorización química</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Parte V: Litologías y ambientes</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="11_graniticas.html">11. Meteorización de rocas graníticas</a></li>
+<li class="toctree-l1"><a class="reference internal" href="12_basicas.html">12. Meteorización de rocas básicas</a></li>
+<li class="toctree-l1"><a class="reference internal" href="13_dunitas_serpentinitas.html">13. Meteorización de dunitas y serpentinitas</a></li>
+<li class="toctree-l1"><a class="reference internal" href="14_volcanicos.html">14. Meteorización de materiales volcánicos</a></li>
+<li class="toctree-l1"><a class="reference internal" href="15_lateriticos.html">15. Suelos lateríticos</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Parte VI: Paisaje y clima</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="16_catena.html">16. La catena de suelos</a></li>
+<li class="toctree-l1"><a class="reference internal" href="17_paisaje.html">17. Meteorización y evolución del paisaje</a></li>
+<li class="toctree-l1"><a class="reference internal" href="18_clima.html">18. Meteorización de silicatos y regulación del clima</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Referencias</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="referencias.html">Referencias</a></li>
+</ul>
+
+    </div>
+</nav></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+
+<div class="sbt-scroll-pixel-helper"></div>
+
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item"><button class="sidebar-toggle primary-toggle btn btn-sm" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <span class="fa-solid fa-bars"></span>
+</button></div>
+      
+    </div>
+  
+  
+    <div class="header-article-items__end">
+      
+        <div class="header-article-item">
+
+<div class="article-header-buttons">
+
+
+
+
+
+<div class="dropdown dropdown-source-buttons">
+  <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Source repositories">
+    <i class="fab fa-github"></i>
+  </button>
+  <ul class="dropdown-menu">
+      
+      
+      
+      <li><a href="https://github.com/edieraristizabal/SUELOS" target="_blank"
+   class="btn btn-sm btn-source-repository-button dropdown-item"
+   title="Repositorio de origen"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fab fa-github"></i>
+  </span>
+<span class="btn__text-container">Repository</span>
+</a>
+</li>
+      
+      
+      
+      
+      <li><a href="https://github.com/edieraristizabal/SUELOS/issues/new?title=Issue%20on%20page%20%2F09_cic_ph.html&body=Your%20issue%20content%20here." target="_blank"
+   class="btn btn-sm btn-source-issues-button dropdown-item"
+   title="Abrir un problema"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-lightbulb"></i>
+  </span>
+<span class="btn__text-container">Open issue</span>
+</a>
+</li>
+      
+  </ul>
+</div>
+
+
+
+
+
+
+<div class="dropdown dropdown-download-buttons">
+  <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Descarga esta pagina">
+    <i class="fas fa-download"></i>
+  </button>
+  <ul class="dropdown-menu">
+      
+      
+      
+      <li><a href="_sources/09_cic_ph.md" target="_blank"
+   class="btn btn-sm btn-download-source-button dropdown-item"
+   title="Descargar archivo fuente"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file"></i>
+  </span>
+<span class="btn__text-container">.md</span>
+</a>
+</li>
+      
+      
+      
+      
+      <li>
+<button onclick="window.print()"
+  class="btn btn-sm btn-download-pdf-button dropdown-item"
+  title="Imprimir en PDF"
+  data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file-pdf"></i>
+  </span>
+<span class="btn__text-container">.pdf</span>
+</button>
+</li>
+      
+  </ul>
+</div>
+
+
+
+
+<button onclick="toggleFullScreen()"
+  class="btn btn-sm btn-fullscreen-button pst-navbar-icon"
+  title="Modo de pantalla completa"
+  data-bs-placement="bottom" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-expand"></i>
+  </span>
+
+</button>
+
+
+
+<button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button pst-js-only" aria-label="Tema" data-bs-title="Tema"  data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <i class="theme-switch fa-solid fa-sun                fa-lg" data-mode="light" title="Claro"></i>
+  <i class="theme-switch fa-solid fa-moon               fa-lg" data-mode="dark"  title="Oscuro"></i>
+  <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"  title="Sistema"></i>
+</button>
+
+
+<button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Búsqueda" aria-label="Búsqueda" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+</button>
+<button class="sidebar-toggle secondary-toggle btn btn-sm pst-navbar-icon" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <span class="fa-solid fa-list"></span>
+</button>
+</div></div>
+      
+    </div>
+  
+</div>
+</div>
+              
+              
+
+<div id="jb-print-docs-body" class="onlyprint">
+    <h1>Capacidad de intercambio catiónico y pH</h1>
+    <!-- Table of contents -->
+    <div id="print-main-content">
+        <div id="jb-print-toc">
+            
+            <div>
+                <h2> Contenido </h2>
+            </div>
+            <nav aria-label="Page">
+                <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#el-complejo-de-cambio">9.1. El complejo de cambio</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#origen-de-la-carga">9.2. Origen de la carga</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#la-doble-capa-electrica">9.2.1. La doble capa eléctrica</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#valores-por-constituyente">9.3. Valores por constituyente</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#como-se-mide-la-cic-y-por-que-importa-el-metodo">9.3.1. Cómo se mide la CIC y por qué importa el método</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#ejemplo">9.3.2. Ejemplo</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#selectividad">9.4. Selectividad</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#saturacion-de-bases">9.5. Saturación de bases</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#el-ph-del-suelo">9.6. El pH del suelo</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#por-que-el-aluminio-acidifica">9.6.1. Por qué el aluminio acidifica</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#sistemas-amortiguadores">9.6.2. Sistemas amortiguadores</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#complejos-de-cambio-en-la-practica">9.6.3. Complejos de cambio en la práctica</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#ph-y-signo-de-la-carga">9.6.4. ΔpH y signo de la carga</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#acidez-y-material-parental">9.7. Acidez y material parental</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#carbono-organico-y-superficies-minerales">9.8. Carbono orgánico y superficies minerales</a></li>
+</ul>
+            </nav>
+        </div>
+    </div>
+</div>
+
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <section class="tex2jax_ignore mathjax_ignore" id="capacidad-de-intercambio-cationico-y-ph">
+<h1><span class="section-number">9. </span>Capacidad de intercambio catiónico y pH<a class="headerlink" href="#capacidad-de-intercambio-cationico-y-ph" title="Link to this heading">#</a></h1>
+<section id="el-complejo-de-cambio">
+<h2><span class="section-number">9.1. </span>El complejo de cambio<a class="headerlink" href="#el-complejo-de-cambio" title="Link to this heading">#</a></h2>
+<p>Las partículas coloidales del suelo (arcillas, óxidos, humus) tienen carga superficial que se compensa con iones de la solución retenidos electrostáticamente. Esos iones pueden ser reemplazados por otros de forma rápida, reversible y en cantidades equivalentes. La <strong>capacidad de intercambio catiónico (CIC)</strong> es la cantidad de carga positiva que el suelo puede retener así, expresada en cmol₍c₎/kg (numéricamente igual a meq/100 g).</p>
+<p>El intercambio es la cara rápida de la meteorización: mientras la disolución de minerales tarda años o milenios, los cationes adsorbidos se equilibran con la solución en minutos. Actúa como un depósito intermedio que amortigua la composición del agua, sostiene la nutrición vegetal entre pulsos de lluvia y retiene contaminantes. Las reacciones se describen con coeficientes de selectividad, por ejemplo el de Gapon o el de Vanselow, que relacionan las fracciones en el complejo con las actividades en solución.</p>
+</section>
+<section id="origen-de-la-carga">
+<h2><span class="section-number">9.2. </span>Origen de la carga<a class="headerlink" href="#origen-de-la-carga" title="Link to this heading">#</a></h2>
+<p>La <strong>carga permanente</strong> proviene de la sustitución isomórfica. La <strong>carga variable</strong> se origina en grupos hidroxilo de bordes, superficies de óxidos y grupos carboxílicos y fenólicos del humus, que ganan o pierden protones según el pH:</p>
+<div class="math notranslate nohighlight">
+\[\mathrm{\equiv S{-}OH_2^+ \;\rightleftharpoons\; \equiv S{-}OH + H^+ \;\rightleftharpoons\; \equiv S{-}O^- + 2H^+}\]</div>
+<p>El pH al que la carga neta de la superficie es cero se llama <strong>punto de carga cero (PCC)</strong>. Por debajo la superficie es positiva y retiene aniones; por encima es negativa y retiene cationes.</p>
+<figure class="align-default" id="fig-carga">
+<a class="reference internal image-reference" href="_images/carga_ph.png"><img alt="_images/carga_ph.png" src="_images/carga_ph.png" style="width: 90%;" />
+</a>
+<figcaption>
+<p><span class="caption-number">Figura 9.1 </span><span class="caption-text">Comportamiento esquemático de la carga superficial frente al pH.</span><a class="headerlink" href="#fig-carga" title="Link to this image">#</a></p>
+</figcaption>
+</figure>
+<p>Los óxidos de Fe y Al tienen PCC entre 7 y 9. Por eso un horizonte ferrálico muy meteorizado y pobre en materia orgánica puede tener más capacidad de intercambio <strong>aniónico</strong> que catiónico, y su pH en KCl puede superar el pH en agua.</p>
+<section id="la-doble-capa-electrica">
+<h3><span class="section-number">9.2.1. </span>La doble capa eléctrica<a class="headerlink" href="#la-doble-capa-electrica" title="Link to this heading">#</a></h3>
+<p>Los cationes que compensan la carga no forman una capa rígida. Una parte queda adherida a la superficie como complejos de <strong>esfera interna</strong> (sin agua entre ion y superficie, retención fuerte y específica) o de <strong>esfera externa</strong> (con su agua de hidratación); el resto se distribuye en una <strong>capa difusa</strong> cuyo espesor disminuye al aumentar la concentración de electrolito y la valencia de los iones. En agua pura y con Na⁺ las capas difusas son gruesas, las partículas se repelen y la arcilla <strong>se dispersa</strong>; con Ca²⁺ o Al³⁺, o con salinidad, se comprimen y la arcilla <strong>flocula</strong>. Este mecanismo controla la erosión interna y la dispersibilidad de suelos sódicos, y explica que el agua de lluvia, muy diluida, movilice arcilla en la argiluviación.</p>
+<p>El espesor característico de la capa difusa (longitud de Debye) es del orden de 10 nm en una solución 0,001 M de un electrolito monovalente y de 1 nm en una 0,1 M. En el potencial que rige la interacción entre partículas, la repulsión de las dobles capas compite con la atracción de van der Waals: cuando las capas son delgadas domina la atracción y hay floculación.</p>
+</section>
+</section>
+<section id="valores-por-constituyente">
+<h2><span class="section-number">9.3. </span>Valores por constituyente<a class="headerlink" href="#valores-por-constituyente" title="Link to this heading">#</a></h2>
+<figure class="align-default" id="fig-cic">
+<a class="reference internal image-reference" href="_images/cic_minerales.png"><img alt="_images/cic_minerales.png" src="_images/cic_minerales.png" style="width: 90%;" />
+</a>
+<figcaption>
+<p><span class="caption-number">Figura 9.2 </span><span class="caption-text">Intervalos orientativos de CIC de los principales constituyentes.</span><a class="headerlink" href="#fig-cic" title="Link to this image">#</a></p>
+</figcaption>
+</figure>
+<p>La CIC total depende de la mineralogía, la cantidad de arcilla, la materia orgánica y el pH de medida. La <strong>CIC efectiva</strong> (suma de bases y acidez intercambiable al pH del suelo) es la representativa en suelos ácidos de carga variable; la medida con acetato de amonio a pH 7 la sobrestima.</p>
+<p>La evolución mineralógica se refleja directamente en la CIC. En las cronosecuencias de Costa Rica la CIC pasa de 67 ± 12 cmol₍c₎/kg en suelos holocenos dominados por esmectita, a 31 ± 9 en suelos con interestratificados caolinita–esmectita y a 7 ± 6 en suelos del Pleistoceno tardío con halloysita y caolinita <span class="bibtex-citation" id="id1">[<a class="reference internal" href="referencias.html#id22" title="L.N. Pincus, P.C. Ryan, F.J. Huertas, and G.E. Alvarado. The influence of soil age and regional climate on clay mineralogy and cation exchange capacity of moist tropical soils: A case study from Late Quaternary chronosequences in Costa Rica. Geoderma, 308:130–148, 2017. doi:10.1016/j.geoderma.2017.08.033.">Pincus <em>et al.</em>, 2017</a>]</span>.</p>
+<section id="como-se-mide-la-cic-y-por-que-importa-el-metodo">
+<h3><span class="section-number">9.3.1. </span>Cómo se mide la CIC y por qué importa el método<a class="headerlink" href="#como-se-mide-la-cic-y-por-que-importa-el-metodo" title="Link to this heading">#</a></h3>
+<div class="pst-scrollable-table-container"><table class="table" id="tab-metodos-cic">
+<caption><span class="caption-number">Tabla 9.1 </span><span class="caption-text">Métodos frecuentes</span><a class="headerlink" href="#tab-metodos-cic" title="Link to this table">#</a></caption>
+<thead>
+<tr class="row-odd"><th class="head"><p>Método</p></th>
+<th class="head"><p>pH de medida</p></th>
+<th class="head"><p>Qué representa</p></th>
+<th class="head"><p>Uso recomendado</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Acetato de amonio 1 M</p></td>
+<td><p>7</p></td>
+<td><p>CIC potencial; incluye carga generada al subir el pH</p></td>
+<td><p>Comparación y clasificación (WRB, Soil Taxonomy)</p></td>
+</tr>
+<tr class="row-odd"><td><p>Acetato de sodio</p></td>
+<td><p>8,2</p></td>
+<td><p>Potencial en suelos calcáreos</p></td>
+<td><p>Zonas áridas</p></td>
+</tr>
+<tr class="row-even"><td><p>Suma de cationes (bases + acidez extraíble con KCl)</p></td>
+<td><p>El del suelo</p></td>
+<td><p>CIC efectiva</p></td>
+<td><p>Suelos ácidos de carga variable</p></td>
+</tr>
+<tr class="row-odd"><td><p>Cloruro de bario, cobre-trietilendiamina u otros sin tampón</p></td>
+<td><p>El del suelo</p></td>
+<td><p>Efectiva</p></td>
+<td><p>Estudios mineralógicos</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>En suelos de carga variable las diferencias son grandes: en suelos ándicos la CIC efectiva puede ser la cuarta parte de la medida a pH 8,2 <span class="bibtex-citation" id="id2">[<a class="reference internal" href="referencias.html#id102" title="P. A. McDaniel, D. J. Lowe, O. Arnalds, and C.-L. Ping. Andisols. In P. M. Huang, Y. Li, and M. E. Sumner, editors, Handbook of Soil Sciences: Properties and Processes, pages 33.29–33.48. CRC Press, 2 edition, 2012.">McDaniel <em>et al.</em>, 2012</a>]</span>. Para expresar la CIC <strong>por kilogramo de arcilla</strong> se divide por la fracción de arcilla, tras descontar el aporte de la materia orgánica; por eso los umbrales diagnósticos, como el de menos de 16 cmol₍c₎/kg de arcilla del horizonte ferrálico <span class="bibtex-citation" id="id3">[<a class="reference internal" href="referencias.html#id75" title="IUSS Working Group WRB. World Reference Base for Soil Resources. International soil classification system for naming soils and creating legends for soil maps. International Union of Soil Sciences, Vienna, 4 edition, 2022.">IUSS Working Group WRB, 2022</a>]</span>, se aplican en horizontes con poco humus.</p>
+</section>
+<section id="ejemplo">
+<h3><span class="section-number">9.3.2. </span>Ejemplo<a class="headerlink" href="#ejemplo" title="Link to this heading">#</a></h3>
+<p>Un horizonte con 45 % de arcilla, 0,6 % de carbono orgánico y CIC (pH 7) de 5,8 cmol₍c₎/kg de suelo tiene, sin corregir, 5,8/0,45 = 12,9 cmol₍c₎/kg de arcilla: cumple el umbral ferrálico y es coherente con una mineralogía de caolinita y óxidos.</p>
+<p>Si no se descuenta la materia orgánica, el resultado puede cambiar de categoría. Con 0,6 % de carbono (cerca de 1 % de materia orgánica) y una contribución supuesta del orden de 200 cmol₍c₎/kg de materia orgánica a pH 7, esta aportaría unos 2 cmol₍c₎/kg de suelo; la fracción mineral quedaría en 3,8 y la CIC de la arcilla en unos 8 cmol₍c₎/kg. El cálculo muestra por qué en horizontes superficiales ricos en humus la CIC por kilogramo de arcilla no informa sobre la mineralogía.</p>
+</section>
+</section>
+<section id="selectividad">
+<h2><span class="section-number">9.4. </span>Selectividad<a class="headerlink" href="#selectividad" title="Link to this heading">#</a></h2>
+<p>La retención crece con la carga del ion y, a igual carga, con la disminución de su radio hidratado. Una serie típica es</p>
+<div class="math notranslate nohighlight">
+\[\mathrm{Al^{3+} &gt; Ca^{2+} &gt; Mg^{2+} &gt; K^+ \approx NH_4^+ &gt; Na^+}\]</div>
+<p>Hay excepciones por encaje geométrico: las vermiculitas y los bordes expandidos de las micas retienen K⁺ y NH₄⁺ con gran selectividad, y la halloysita muestra selectividad por K que se ha atribuido a contaminantes 2:1 y a su estado de hidratación <span class="bibtex-citation" id="id4">[<a class="reference internal" href="referencias.html#id17" title="E. Joussein, S. Petit, J. Churchman, B. Theng, D. Righi, and B. Delvaux. Halloysite clay minerals — a review. Clay Minerals, 40:383–426, 2005. doi:10.1180/0009855054040180.">Joussein <em>et al.</em>, 2005</a>]</span>.</p>
+<p>Una consecuencia de la dependencia con la concentración es el <strong>efecto de la dilución</strong>: al diluirse el agua, el complejo de cambio prefiere aún más los iones de mayor carga, y al concentrarse aumenta la proporción de Na. La relación de adsorción de sodio, <span class="math notranslate nohighlight">\(SAR = \mathrm{Na^+}/\sqrt{(\mathrm{Ca^{2+}+Mg^{2+}})/2}\)</span> en meq/L, predice por ello el riesgo de sodificación y dispersión a partir del agua.</p>
+<p>Algunos iones no se comportan como intercambiables. El fosfato, el fluoruro y muchos metales pesados forman complejos de esfera interna en óxidos y alófana y quedan retenidos de forma poco reversible. La retención de fosfato es por eso un criterio diagnóstico de las propiedades ándicas.</p>
+</section>
+<section id="saturacion-de-bases">
+<h2><span class="section-number">9.5. </span>Saturación de bases<a class="headerlink" href="#saturacion-de-bases" title="Link to this heading">#</a></h2>
+<div class="math notranslate nohighlight">
+\[V(\%) = 100\,\frac{\mathrm{Ca^{2+} + Mg^{2+} + K^+ + Na^+}}{\mathrm{CIC}}\]</div>
+<p>El complemento es la acidez intercambiable (Al³⁺ y H⁺). La saturación de bases distingue suelos como Ultisols (baja) y Alfisols (alta).</p>
+<p>El valor depende del método elegido para la CIC: con la CIC a pH 7 la saturación es menor que con la CIC efectiva, porque el denominador incluye carga que no existe al pH del suelo. Los sistemas de clasificación especifican cuál usar, y mezclar ambos conduce a errores de clasificación. En suelos con carbonatos o sales, las bases solubles deben descontarse para no obtener saturaciones superiores al 100 %.</p>
+</section>
+<section id="el-ph-del-suelo">
+<h2><span class="section-number">9.6. </span>El pH del suelo<a class="headerlink" href="#el-ph-del-suelo" title="Link to this heading">#</a></h2>
+<p>El pH se mide en una suspensión de suelo en agua, KCl o CaCl₂. Distingue la <strong>acidez activa</strong> (H⁺ en solución), la <strong>intercambiable</strong> (Al³⁺ y H⁺ en el complejo de cambio) y la <strong>potencial</strong> o titulable. La acidez de reserva es miles de veces mayor que la activa, por lo que el pH está fuertemente amortiguado.</p>
+<p>La medida en agua refleja las condiciones más próximas a las de campo, pero varía con la concentración de sales; en CaCl₂ 0,01 M la variación es menor y en KCl 1 M se desplaza el Al intercambiable y se obtiene un valor más bajo. La relación suelo:solución debe indicarse. En campo, el pH cambia con la estación, con la posición respecto a las raíces y con la saturación, y la reducción de Fe tiende a elevarlo.</p>
+<section id="por-que-el-aluminio-acidifica">
+<h3><span class="section-number">9.6.1. </span>Por qué el aluminio acidifica<a class="headerlink" href="#por-que-el-aluminio-acidifica" title="Link to this heading">#</a></h3>
+<p>El Al³⁺ polariza las moléculas de agua que lo rodean hasta que ceden protones:</p>
+<div class="math notranslate nohighlight">
+\[\mathrm{Al(H_2O)_6^{3+} \rightleftharpoons Al(OH)(H_2O)_5^{2+} + H^+}\]</div>
+<div class="math notranslate nohighlight">
+\[\mathrm{Al(OH)(H_2O)_5^{2+} \rightleftharpoons Al(OH)_2(H_2O)_4^{+} + H^+}\]</div>
+<div class="math notranslate nohighlight">
+\[\mathrm{Al(OH)_2(H_2O)_4^{+} \rightleftharpoons Al(OH)_3 + H^+ + 4H_2O}\]</div>
+<p>Cada Al³⁺ que precipita como hidróxido libera tres protones. El Fe³⁺ reacciona igual, pero hidroliza y precipita ya a pH bajo, de modo que genera acidez en el momento de la oxidación y no queda como reserva intercambiable; el Al³⁺ permanece en el complejo de cambio y es el responsable de la toxicidad por debajo de pH 5,5.</p>
+</section>
+<section id="sistemas-amortiguadores">
+<h3><span class="section-number">9.6.2. </span>Sistemas amortiguadores<a class="headerlink" href="#sistemas-amortiguadores" title="Link to this heading">#</a></h3>
+<figure class="align-default" id="fig-buffer">
+<a class="reference internal image-reference" href="_images/amortiguadores_ph.png"><img alt="_images/amortiguadores_ph.png" src="_images/amortiguadores_ph.png" style="width: 95%;" />
+</a>
+<figcaption>
+<p><span class="caption-number">Figura 9.3 </span><span class="caption-text">Intervalos aproximados en los que domina cada sistema amortiguador.</span><a class="headerlink" href="#fig-buffer" title="Link to this image">#</a></p>
+</figcaption>
+</figure>
+<p>Cada sistema consume protones hasta agotar su reserva y el pH desciende entonces al nivel del siguiente: carbonatos (cerca de 8 a 6,5), meteorización de silicatos (amortiguación lenta en un amplio intervalo), intercambio catiónico (hasta alrededor de 5), aluminio (por debajo de 5) y hierro (por debajo de 3,5 a 4). La capacidad de cada sistema es la cantidad de ácido que puede neutralizar; su intensidad, la velocidad con la que lo hace. Los silicatos tienen capacidad enorme e intensidad baja, de modo que no evitan una acidificación rápida.</p>
+<p>Para el geólogo, el interés está en que el pH del agua de poro permite inferir qué reserva se está consumiendo en cada profundidad. Un perfil donde el pH baja hacia arriba de 6,5 a 4,5 ha agotado los minerales que amortiguaban en la parte superior y conserva reservas en la base.</p>
+</section>
+<section id="complejos-de-cambio-en-la-practica">
+<h3><span class="section-number">9.6.3. </span>Complejos de cambio en la práctica<a class="headerlink" href="#complejos-de-cambio-en-la-practica" title="Link to this heading">#</a></h3>
+<p>La <strong>saturación de aluminio</strong>, <span class="math notranslate nohighlight">\(100\,\mathrm{Al^{3+}/(bases + Al^{3+} + H^+)}\)</span>, es en suelos tropicales un mejor indicador de limitación que el pH solo: con pH menor de 5,2 a 5,5 el Al intercambiable ocupa una fracción rápidamente creciente y resulta tóxico para las raíces. El encalado funciona porque el HCO₃⁻ y el OH⁻ precipitan el Al como hidróxido, y el Ca²⁺ ocupa los sitios liberados.</p>
+<p>La dosis de cal se calcula a menudo a partir del Al intercambiable, en equivalentes, multiplicado por un factor de eficiencia, y no para alcanzar pH neutro. En suelos de carga variable el encalado aumenta además la CIC efectiva, porque genera carga negativa al subir el pH.</p>
+</section>
+<section id="ph-y-signo-de-la-carga">
+<h3><span class="section-number">9.6.4. </span>ΔpH y signo de la carga<a class="headerlink" href="#ph-y-signo-de-la-carga" title="Link to this heading">#</a></h3>
+<p>La diferencia <span class="math notranslate nohighlight">\(\Delta pH = pH_{KCl} - pH_{H_2O}\)</span> es normalmente negativa (carga neta negativa). Valores cercanos a cero o positivos indican carga neta nula o positiva, propia de horizontes ricos en óxidos y muy pobres en materia orgánica. Permite estimar en campo si el suelo retendrá nitrato y sulfato.</p>
+<p>A partir de ambas medidas se estima el punto de carga neta nula como <span class="math notranslate nohighlight">\(2\,pH_{KCl} - pH_{H_2O}\)</span>. Es una aproximación útil para suelos ricos en óxidos; no sustituye las curvas de titulación a varias concentraciones de electrolito.</p>
+</section>
+</section>
+<section id="acidez-y-material-parental">
+<h2><span class="section-number">9.7. </span>Acidez y material parental<a class="headerlink" href="#acidez-y-material-parental" title="Link to this heading">#</a></h2>
+<p>Una paradoja aparente es que los suelos sobre granitos ricos en feldespato potásico sean ácidos. El K⁺ es monovalente, se retiene débilmente, se lixivia o queda fijado en filosilicatos y en la biomasa, y representa una fracción pequeña de las bases de cambio. El pH refleja el balance entre el suministro de ácidos y el de cationes básicos: con lavado intenso, incluso las rocas básicas originan suelos ácidos, aunque su mayor reserva de Ca y Mg y sus arcillas retardan el proceso. Los suelos sobre ultramáficas suelen tener pH cercano a la neutralidad mientras conservan minerales de Mg y se acidifican al agotarlos; su baja fertilidad se debe además al exceso de Mg frente a Ca y a la presencia de Ni y Cr (<a class="reference internal" href="13_dunitas_serpentinitas.html"><span class="doc">capítulo 13</span></a>).</p>
+<div class="pst-scrollable-table-container"><table class="table" id="tab-estados">
+<caption><span class="caption-number">Tabla 9.2 </span><span class="caption-text">Tendencias de pH, CIC y bases según el estado de meteorización</span><a class="headerlink" href="#tab-estados" title="Link to this table">#</a></caption>
+<thead>
+<tr class="row-odd"><th class="head"><p>Estado</p></th>
+<th class="head"><p>Arcillas dominantes</p></th>
+<th class="head"><p>CIC de la arcilla</p></th>
+<th class="head"><p>pH típico</p></th>
+<th class="head"><p>Saturación de bases</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Incipiente</p></td>
+<td><p>Heredadas, esmectita, vermiculita</p></td>
+<td><p>Alta</p></td>
+<td><p>5,5–7,5</p></td>
+<td><p>Alta</p></td>
+</tr>
+<tr class="row-odd"><td><p>Intermedio</p></td>
+<td><p>Interestratificados, halloysita, caolinita</p></td>
+<td><p>Media</p></td>
+<td><p>4,5–6</p></td>
+<td><p>Media a baja</p></td>
+</tr>
+<tr class="row-even"><td><p>Avanzado</p></td>
+<td><p>Caolinita, goethita, hematita, gibbsita</p></td>
+<td><p>Muy baja</p></td>
+<td><p>4,5–6 (ΔpH puede invertirse)</p></td>
+<td><p>Baja</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<section id="carbono-organico-y-superficies-minerales">
+<h2><span class="section-number">9.8. </span>Carbono orgánico y superficies minerales<a class="headerlink" href="#carbono-organico-y-superficies-minerales" title="Link to this heading">#</a></h2>
+<p>Las fases de orden de corto alcance (alófana, ferrihidrita, complejos organometálicos) tienen gran superficie reactiva y protegen la materia orgánica de la descomposición. A escala de Estados Unidos, son más abundantes y se correlacionan más con el carbono orgánico donde coinciden clima húmedo y minerales primarios abundantes <span class="bibtex-citation" id="id5">[<a class="reference internal" href="referencias.html#id26" title="Eric W. Slessarev, Oliver A. Chadwick, Noah W. Sokol, Erin E. Nuccio, and Jennifer Pett-Ridge. Rock weathering controls the potential for soil carbon storage at a continental scale. Biogeochemistry, 157:1–13, 2022. doi:10.1007/s10533-021-00859-8.">Slessarev <em>et al.</em>, 2022</a>]</span>. En laderas, un modelo de balance de masa predice que existe una tasa de erosión óptima para su abundancia: con erosión rápida no hay tiempo de formarlas y con erosión lenta maduran a arcillas cristalinas <span class="bibtex-citation" id="id6">[<a class="reference internal" href="referencias.html#id27" title="Joshua J. Roering, Brooke D. Hunter, Ken L. Ferrier, Oliver A. Chadwick, Kyungsoo Yoo, Adrian A. Wackett, Peter C. Almond, Lucas Silva, and A. Mark Jellinek. Quantifying erosion rates and weathering pathways that maximize soil organic carbon storage. Biogeochemistry, 164:319–333, 2023. doi:10.1007/s10533-023-01054-7.">Roering <em>et al.</em>, 2023</a>]</span>.</p>
+<p>La estabilización ocurre por adsorción directa sobre superficies, por formación de complejos con Al y Fe y por inclusión dentro de microagregados. Los tres mecanismos dependen de la mineralogía, de modo que dos suelos con la misma entrada de carbono pueden almacenar cantidades muy distintas. La disolución reductora de óxidos o el aumento del pH por encalado pueden liberar carbono antes protegido.</p>
+<p>La relación es de doble vía: el carbono aporta carga variable y por tanto CIC, sobre todo en horizontes superficiales de suelos muy meteorizados, donde la materia orgánica puede proporcionar la mayor parte de la capacidad de intercambio. La pérdida del horizonte A por erosión elimina así la principal reserva de nutrientes.</p>
+</section>
+</section>
+
+    <script type="text/x-thebe-config">
+    {
+        requestKernel: true,
+        binderOptions: {
+            repo: "binder-examples/jupyter-stacks-datascience",
+            ref: "master",
+        },
+        codeMirrorConfig: {
+            theme: "abcdef",
+            mode: "python"
+        },
+        kernelOptions: {
+            name: "python3",
+            path: "./."
+        },
+        predefinedOutput: true
+    }
+    </script>
+    <script>kernelName = 'python3'</script>
+
+                </article>
+              
+
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+    <a class="left-prev"
+       href="08_arcillas.html"
+       title="página anterior">
+      <i class="fa-solid fa-angle-left"></i>
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">anterior</p>
+        <p class="prev-next-title"><span class="section-number">8. </span>Arcillas secundarias: mineralogía y familias</p>
+      </div>
+    </a>
+    <a class="right-next"
+       href="10_indices.html"
+       title="siguiente página">
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">siguiente</p>
+        <p class="prev-next-title"><span class="section-number">10. </span>Índices de meteorización química</p>
+      </div>
+      <i class="fa-solid fa-angle-right"></i>
+    </a>
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item"><div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> Contenido
+  </div>
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#el-complejo-de-cambio">9.1. El complejo de cambio</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#origen-de-la-carga">9.2. Origen de la carga</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#la-doble-capa-electrica">9.2.1. La doble capa eléctrica</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#valores-por-constituyente">9.3. Valores por constituyente</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#como-se-mide-la-cic-y-por-que-importa-el-metodo">9.3.1. Cómo se mide la CIC y por qué importa el método</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#ejemplo">9.3.2. Ejemplo</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#selectividad">9.4. Selectividad</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#saturacion-de-bases">9.5. Saturación de bases</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#el-ph-del-suelo">9.6. El pH del suelo</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#por-que-el-aluminio-acidifica">9.6.1. Por qué el aluminio acidifica</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#sistemas-amortiguadores">9.6.2. Sistemas amortiguadores</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#complejos-de-cambio-en-la-practica">9.6.3. Complejos de cambio en la práctica</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#ph-y-signo-de-la-carga">9.6.4. ΔpH y signo de la carga</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#acidez-y-material-parental">9.7. Acidez y material parental</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#carbono-organico-y-superficies-minerales">9.8. Carbono orgánico y superficies minerales</a></li>
+</ul>
+  </nav></div>
+
+</div></div>
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+<div class="bd-footer-content__inner container">
+  
+  <div class="footer-item">
+    
+<p class="component-author">
+Por Edier V. Aristizábal G.
+</p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+
+  <p class="copyright">
+    
+      © Copyright 2023.
+      <br/>
+    
+  </p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+</div>
+          </footer>
+        
+
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script defer src="_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb"></script>
+<script defer src="_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb"></script>
+
+  <footer class="bd-footer">
+  </footer>
+  </body>
+</html>

@@ -1,0 +1,987 @@
+
+<!DOCTYPE html>
+
+
+<html lang="es" data-content_root="./" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>10. Índices de meteorización química &#8212; Meteorización y formación de suelos en ambientes tropicales</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="_static/styles/theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+<link href="_static/styles/pydata-sphinx-theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=03e43079" />
+    <link rel="stylesheet" type="text/css" href="_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
+    <link rel="stylesheet" type="text/css" href="_static/togglebutton.css?v=9c3e77be" />
+    <link rel="stylesheet" type="text/css" href="_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-thebe.css?v=4fa983c6" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=6a604523" />
+    <link rel="stylesheet" type="text/css" href="_static/custom.css?v=b11b0763" />
+  
+  <!-- So that users can add custom icons -->
+  <script defer src="_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb" />
+<link rel="preload" as="script" href="_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb" />
+
+    <script src="_static/documentation_options.js?v=78d55cf8"></script>
+    <script src="_static/doctools.js?v=9a2dae69"></script>
+    <script src="_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="_static/copybutton.js?v=f281be69"></script>
+    <script src="_static/scripts/sphinx-book-theme.js?v=fab101a9"></script>
+    <script>let toggleHintShow = 'Haz clic para mostrar';</script>
+    <script>let toggleHintHide = 'Haz clic para ocultar';</script>
+    <script>let toggleOpenOnPrint = 'true';</script>
+    <script src="_static/togglebutton.js?v=b8b12719"></script>
+    <script src="_static/translations.js?v=d190bf04"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="_static/design-tabs.js?v=fcb327ea"></script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script async="async" src="_static/sphinx-thebe.js?v=c100c467"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script>window.MathJax = {"options": {"processHtmlClass": "tex2jax_process|mathjax_process|math|output_area"}}</script>
+    <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = '10_indices';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <link rel="canonical" href="https://edieraristizabal.github.io/SUELOS/10_indices.html" />
+    <link rel="index" title="Índice" href="genindex.html" />
+    <link rel="search" title="Búsqueda" href="search.html" />
+    <link rel="next" title="11. Meteorización de rocas graníticas" href="11_graniticas.html" />
+    <link rel="prev" title="9. Capacidad de intercambio catiónico y pH" href="09_cic_ph.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="docsearch:language" content="es"/>
+  <meta name="docsearch:version" content="" />
+  
+    
+    <script src="_static/searchtools.js"></script>
+    <script src="_static/language_data.js"></script>
+    <script src="searchindex.js"></script>
+  
+  </head>
+  <body data-default-mode="">
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Saltar al contenido principal</a></div>
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Volver arriba</button>
+  
+  
+  
+  
+  <dialog id="pst-search-dialog">
+    
+<form class="bd-search d-flex align-items-center"
+      action="search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search..."
+         aria-label="Search..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Advertencia de versión"></aside>
+</div>
+
+  
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Navegación del sitio">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Búsqueda" aria-label="Búsqueda" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Búsqueda</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Búsqueda" aria-label="Búsqueda" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Búsqueda</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+    <button class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="En esta página">
+      <span class="fa-solid fa-outdent"></span>
+    </button>
+  
+</div>
+
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+    
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="intro.html">
+  
+  
+  
+  
+  
+    
+    
+      
+    
+    
+    <img src="_static/logo.png" class="logo__image only-light" alt=""/>
+    <img src="_static/logo.png" class="logo__image only-dark pst-js-only" alt=""/>
+  
+  
+    <p class="title logo__title">SUELOS</p>
+  
+</a></div>
+        <div class="sidebar-primary-item">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Búsqueda" aria-label="Búsqueda" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Búsqueda</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button></div>
+        <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
+    <div class="bd-toc-item navbar-nav active">
+        <p aria-level="2" class="caption" role="heading"><span class="caption-text">Parte I: El suelo y su perfil</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="01_suelo_regolito.html">1. Suelo y regolito</a></li>
+<li class="toctree-l1"><a class="reference internal" href="02_pedogenesis.html">2. Pedología y procesos formadores del suelo</a></li>
+<li class="toctree-l1"><a class="reference internal" href="03_perfiles.html">3. El perfil de suelo y de meteorización</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Parte II: Procesos de meteorización</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="04_meteorizacion_fisica.html">4. La roca y la meteorización física</a></li>
+<li class="toctree-l1"><a class="reference internal" href="05_meteorizacion_quimica.html">5. Meteorización química</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Parte III: Meteorización de minerales</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="06_silicatos.html">6. Meteorización de los silicatos</a></li>
+<li class="toctree-l1"><a class="reference internal" href="07_sulfuros_carbonatos.html">7. Meteorización de sulfuros y carbonatos</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Parte IV: Productos secundarios e índices</span></p>
+<ul class="current nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="08_arcillas.html">8. Arcillas secundarias: mineralogía y familias</a></li>
+<li class="toctree-l1"><a class="reference internal" href="09_cic_ph.html">9. Capacidad de intercambio catiónico y pH</a></li>
+<li class="toctree-l1 current active"><a class="current reference internal" href="#">10. Índices de meteorización química</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Parte V: Litologías y ambientes</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="11_graniticas.html">11. Meteorización de rocas graníticas</a></li>
+<li class="toctree-l1"><a class="reference internal" href="12_basicas.html">12. Meteorización de rocas básicas</a></li>
+<li class="toctree-l1"><a class="reference internal" href="13_dunitas_serpentinitas.html">13. Meteorización de dunitas y serpentinitas</a></li>
+<li class="toctree-l1"><a class="reference internal" href="14_volcanicos.html">14. Meteorización de materiales volcánicos</a></li>
+<li class="toctree-l1"><a class="reference internal" href="15_lateriticos.html">15. Suelos lateríticos</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Parte VI: Paisaje y clima</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="16_catena.html">16. La catena de suelos</a></li>
+<li class="toctree-l1"><a class="reference internal" href="17_paisaje.html">17. Meteorización y evolución del paisaje</a></li>
+<li class="toctree-l1"><a class="reference internal" href="18_clima.html">18. Meteorización de silicatos y regulación del clima</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Referencias</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="referencias.html">Referencias</a></li>
+</ul>
+
+    </div>
+</nav></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+
+<div class="sbt-scroll-pixel-helper"></div>
+
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item"><button class="sidebar-toggle primary-toggle btn btn-sm" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <span class="fa-solid fa-bars"></span>
+</button></div>
+      
+    </div>
+  
+  
+    <div class="header-article-items__end">
+      
+        <div class="header-article-item">
+
+<div class="article-header-buttons">
+
+
+
+
+
+<div class="dropdown dropdown-source-buttons">
+  <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Source repositories">
+    <i class="fab fa-github"></i>
+  </button>
+  <ul class="dropdown-menu">
+      
+      
+      
+      <li><a href="https://github.com/edieraristizabal/SUELOS" target="_blank"
+   class="btn btn-sm btn-source-repository-button dropdown-item"
+   title="Repositorio de origen"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fab fa-github"></i>
+  </span>
+<span class="btn__text-container">Repository</span>
+</a>
+</li>
+      
+      
+      
+      
+      <li><a href="https://github.com/edieraristizabal/SUELOS/issues/new?title=Issue%20on%20page%20%2F10_indices.html&body=Your%20issue%20content%20here." target="_blank"
+   class="btn btn-sm btn-source-issues-button dropdown-item"
+   title="Abrir un problema"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-lightbulb"></i>
+  </span>
+<span class="btn__text-container">Open issue</span>
+</a>
+</li>
+      
+  </ul>
+</div>
+
+
+
+
+
+
+<div class="dropdown dropdown-download-buttons">
+  <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Descarga esta pagina">
+    <i class="fas fa-download"></i>
+  </button>
+  <ul class="dropdown-menu">
+      
+      
+      
+      <li><a href="_sources/10_indices.md" target="_blank"
+   class="btn btn-sm btn-download-source-button dropdown-item"
+   title="Descargar archivo fuente"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file"></i>
+  </span>
+<span class="btn__text-container">.md</span>
+</a>
+</li>
+      
+      
+      
+      
+      <li>
+<button onclick="window.print()"
+  class="btn btn-sm btn-download-pdf-button dropdown-item"
+  title="Imprimir en PDF"
+  data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file-pdf"></i>
+  </span>
+<span class="btn__text-container">.pdf</span>
+</button>
+</li>
+      
+  </ul>
+</div>
+
+
+
+
+<button onclick="toggleFullScreen()"
+  class="btn btn-sm btn-fullscreen-button pst-navbar-icon"
+  title="Modo de pantalla completa"
+  data-bs-placement="bottom" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-expand"></i>
+  </span>
+
+</button>
+
+
+
+<button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button pst-js-only" aria-label="Tema" data-bs-title="Tema"  data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <i class="theme-switch fa-solid fa-sun                fa-lg" data-mode="light" title="Claro"></i>
+  <i class="theme-switch fa-solid fa-moon               fa-lg" data-mode="dark"  title="Oscuro"></i>
+  <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"  title="Sistema"></i>
+</button>
+
+
+<button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Búsqueda" aria-label="Búsqueda" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+</button>
+<button class="sidebar-toggle secondary-toggle btn btn-sm pst-navbar-icon" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <span class="fa-solid fa-list"></span>
+</button>
+</div></div>
+      
+    </div>
+  
+</div>
+</div>
+              
+              
+
+<div id="jb-print-docs-body" class="onlyprint">
+    <h1>Índices de meteorización química</h1>
+    <!-- Table of contents -->
+    <div id="print-main-content">
+        <div id="jb-print-toc">
+            
+            <div>
+                <h2> Contenido </h2>
+            </div>
+            <nav aria-label="Page">
+                <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#preparacion-de-los-datos">10.1. Preparación de los datos</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#chemical-index-of-alteration-cia">10.2. Chemical Index of Alteration (CIA)</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#ejemplo-de-calculo">10.2.1. Ejemplo de cálculo</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#otros-indices">10.3. Otros índices</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#rocas-parentales-heterogeneas">10.3.1. Rocas parentales heterogéneas</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#que-mide-cada-indice-y-cuando-falla">10.3.2. Qué mide cada índice y cuándo falla</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#sensibilidad-al-cao">10.3.3. Sensibilidad al CaO*</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#diagramas-ternarios">10.4. Diagramas ternarios</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#acnk">10.4.1. A–CN–K</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#acnkfm">10.4.2. A–CNK–FM</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#lectura-conjunta">10.5. Lectura conjunta</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#enriquecimiento-y-empobrecimiento-respecto-a-un-elemento-inmovil">10.6. Enriquecimiento y empobrecimiento respecto a un elemento inmóvil</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#factor-de-transferencia-de-masa">10.6.1. Factor de transferencia de masa τ</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#cambio-de-volumen-deformacion">10.6.2. Cambio de volumen (deformación)</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#fraccion-de-agotamiento-quimico">10.6.3. Fracción de agotamiento químico</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#ejemplo-ilustrativo">10.6.4. Ejemplo ilustrativo</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#supuestos-que-deben-comprobarse">10.6.5. Supuestos que deben comprobarse</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#seleccion-de-particulas-y-fauna">10.6.6. Selección de partículas y fauna</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#procedimiento-completo-de-un-balance-de-masa">10.6.7. Procedimiento completo de un balance de masa</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#tipos-de-perfil-de">10.6.8. Tipos de perfil de τ</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#que-indice-usar">10.7. Qué índice usar</a></li>
+</ul>
+            </nav>
+        </div>
+    </div>
+</div>
+
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <section class="tex2jax_ignore mathjax_ignore" id="indices-de-meteorizacion-quimica">
+<h1><span class="section-number">10. </span>Índices de meteorización química<a class="headerlink" href="#indices-de-meteorizacion-quimica" title="Link to this heading">#</a></h1>
+<p>Un índice de meteorización resume en un número los cambios químicos entre la roca y su producto. Ninguno es universal: cada uno supone qué elementos se mueven y cuáles permanecen <span class="bibtex-citation" id="id1">[<a class="reference internal" href="referencias.html#id77" title="N. S. Duzgoren-Aydin, A. Aydin, and J. Malpas. Re-assessment of chemical weathering indices: case study on pyroclastic rocks of Hong Kong. Engineering Geology, 63:99–119, 2002.">Duzgoren-Aydin <em>et al.</em>, 2002</a>, <a class="reference internal" href="referencias.html#id45" title="Jason R Price and Michael A Velbel. Chemical weathering indices applied to weathering profiles developed on heterogeneous felsic metamorphic parent rocks. Chemical Geology, 202:397–416, 2003. doi:10.1016/j.chemgeo.2002.11.001.">Price and Velbel, 2003</a>]</span>.</p>
+<p>El capítulo avanza de los índices que solo necesitan el análisis de la muestra (CIA, WIP, Ki) a los métodos que exigen un protolito y, además, densidades (τ, ε). Cada paso añade información y supuestos. Los índices del primer grupo sirven para ordenar muestras; solo el balance de masa permite decir cuánta materia se ha perdido y cuál.</p>
+<section id="preparacion-de-los-datos">
+<h2><span class="section-number">10.1. </span>Preparación de los datos<a class="headerlink" href="#preparacion-de-los-datos" title="Link to this heading">#</a></h2>
+<ol class="arabic simple">
+<li><p>Trabajar con análisis de elementos mayores (fluorescencia de rayos X o ICP) y las pérdidas por ignición (LOI).</p></li>
+<li><p>Recalcular en base anhidra cuando se comparen composiciones en % en peso.</p></li>
+<li><p>Convertir a <strong>moles</strong>: dividir cada óxido por su masa molar.</p></li>
+</ol>
+<div class="pst-scrollable-table-container"><table class="table" id="tab-masas">
+<caption><span class="caption-number">Tabla 10.1 </span><span class="caption-text">Masas molares (g/mol)</span><a class="headerlink" href="#tab-masas" title="Link to this table">#</a></caption>
+<thead>
+<tr class="row-odd"><th class="head"><p>SiO₂</p></th>
+<th class="head"><p>TiO₂</p></th>
+<th class="head"><p>Al₂O₃</p></th>
+<th class="head"><p>Fe₂O₃</p></th>
+<th class="head"><p>MgO</p></th>
+<th class="head"><p>CaO</p></th>
+<th class="head"><p>Na₂O</p></th>
+<th class="head"><p>K₂O</p></th>
+<th class="head"><p>P₂O₅</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>60,08</p></td>
+<td><p>79,87</p></td>
+<td><p>101,96</p></td>
+<td><p>159,69</p></td>
+<td><p>40,30</p></td>
+<td><p>56,08</p></td>
+<td><p>61,98</p></td>
+<td><p>94,20</p></td>
+<td><p>141,94</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<ol class="arabic simple" start="4">
+<li><p>Obtener <strong>CaO*</strong>, el calcio contenido en silicatos. Se descuenta el de la apatita (<span class="math notranslate nohighlight">\(\mathrm{CaO^* = CaO - \tfrac{10}{3}P_2O_5}\)</span>, en moles) y el de los carbonatos, a partir del CO₂. Si no hay dato de CO₂, una convención usada en sedimentos silicoclásticos es limitar CaO* al valor de Na₂O. Esa convención no es apropiada para rocas máficas frescas, donde el Ca en silicatos excede ampliamente al Na: el criterio adoptado debe declararse.</p></li>
+</ol>
+</section>
+<section id="chemical-index-of-alteration-cia">
+<h2><span class="section-number">10.2. </span>Chemical Index of Alteration (CIA)<a class="headerlink" href="#chemical-index-of-alteration-cia" title="Link to this heading">#</a></h2>
+<div class="math notranslate nohighlight">
+\[\mathrm{CIA} = 100\,\frac{\mathrm{Al_2O_3}}{\mathrm{Al_2O_3 + CaO^* + Na_2O + K_2O}}\]</div>
+<p>en proporciones molares <span class="bibtex-citation" id="id2">[<a class="reference internal" href="referencias.html#id36" title="H. W. Nesbitt and G. M. Young. Early Proterozoic climates and plate motions inferred from major element chemistry of lutites. Nature, 299:715–717, 1982. doi:10.1038/299715a0.">Nesbitt and Young, 1982</a>]</span>. Mide esencialmente la conversión de feldespatos en arcillas. Los feldespatos frescos tienen CIA = 50; las rocas ígneas frescas, aproximadamente 35 a 55; la ilita y la moscovita, 70 a 85; la caolinita y la gibbsita, 100.</p>
+<p>El fundamento es que los feldespatos son el grupo mineral más abundante de la corteza expuesta y que su alteración expulsa Ca, Na y K y conserva Al. El índice fue propuesto para lutitas proterozoicas como registro del clima de la fuente, por lo que su uso en perfiles in situ es una extensión. Valores entre 50 y 60 indican alteración incipiente; entre 60 y 80, moderada; por encima de 80, intensa. Estos intervalos son convencionales y deben leerse en relación con el valor de la roca fresca local y no como umbrales universales.</p>
+<section id="ejemplo-de-calculo">
+<h3><span class="section-number">10.2.1. </span>Ejemplo de cálculo<a class="headerlink" href="#ejemplo-de-calculo" title="Link to this heading">#</a></h3>
+<p>Para la tonalita fresca M55B del Valle de Aburrá (Al₂O₃ 16,76; CaO 5,21; Na₂O 3,61; K₂O 1,67; P₂O₅ 0,15 % en peso) <span class="bibtex-citation" id="id3">[<a class="reference internal" href="referencias.html#id14" title="Edier Aristizábal, Barry Roser, and Shuichiro Yokota. Tropical chemical weathering of hillslope deposits and bedrock source in the Aburrá Valley, northern Colombian Andes. Engineering Geology, 81:389–406, 2005. doi:10.1016/j.enggeo.2005.08.001.">Aristizábal <em>et al.</em>, 2005</a>]</span>:</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p></p></th>
+<th class="head"><p>Al₂O₃</p></th>
+<th class="head"><p>CaO</p></th>
+<th class="head"><p>CaO*</p></th>
+<th class="head"><p>Na₂O</p></th>
+<th class="head"><p>K₂O</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Moles</p></td>
+<td><p>0,1644</p></td>
+<td><p>0,0929</p></td>
+<td><p>0,0894</p></td>
+<td><p>0,0582</p></td>
+<td><p>0,0177</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="math notranslate nohighlight">
+\[\mathrm{CIA} = 100 \times \frac{0{,}1644}{0{,}1644 + 0{,}0894 + 0{,}0582 + 0{,}0177} = 50\]</div>
+<p>El saprolito M09A de la misma suite (24,53; 0,04; 0,08; 0,07) da CIA = 99: las plagioclasas y el feldespato potásico han desaparecido.</p>
+<p>El procedimiento, paso a paso, es: Al₂O₃ = 16,76/101,96 = 0,1644 mol; CaO = 5,21/56,08 = 0,0929 mol; P₂O₅ = 0,15/141,94 = 0,0011 mol; corrección por apatita 0,0929 − (10/3)(0,0011) = 0,0894; Na₂O = 3,61/61,98 = 0,0582; K₂O = 1,67/94,20 = 0,0177. Como las proporciones son relativas, no importa que el análisis incluya o no la pérdida por ignición: se cancela en el cociente.</p>
+</section>
+</section>
+<section id="otros-indices">
+<h2><span class="section-number">10.3. </span>Otros índices<a class="headerlink" href="#otros-indices" title="Link to this heading">#</a></h2>
+<div class="pst-scrollable-table-container"><table class="table" id="tab-indices">
+<caption><span class="caption-number">Tabla 10.2 </span><span class="caption-text">Índices de uso común (proporciones molares)</span><a class="headerlink" href="#tab-indices" title="Link to this table">#</a></caption>
+<thead>
+<tr class="row-odd"><th class="head"><p>Índice</p></th>
+<th class="head"><p>Expresión</p></th>
+<th class="head"><p>Roca fresca → producto extremo</p></th>
+<th class="head"><p>Observaciones</p></th>
+<th class="head"><p>Fuente</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>CIA</p></td>
+<td><p>100 A/(A + C* + N + K)</p></td>
+<td><p>~50 → 100</p></td>
+<td><p>Sensible a metasomatismo de K</p></td>
+<td><p><span class="bibtex-citation" id="id4">Nesbitt and Young [<a class="reference internal" href="referencias.html#id36" title="H. W. Nesbitt and G. M. Young. Early Proterozoic climates and plate motions inferred from major element chemistry of lutites. Nature, 299:715–717, 1982. doi:10.1038/299715a0.">1982</a>]</span></p></td>
+</tr>
+<tr class="row-odd"><td><p>CIW</p></td>
+<td><p>100 A/(A + C* + N)</p></td>
+<td><p>mayor de 50 → 100</p></td>
+<td><p>Excluye K; alto en rocas con feldespato K</p></td>
+<td><p><span class="bibtex-citation" id="id5">Harnois [<a class="reference internal" href="referencias.html#id13" title="Luc Harnois. The CIW index: A new chemical index of weathering. Sedimentary Geology, 55:319–322, 1988. doi:10.1016/0037-0738(88)90137-6.">1988</a>]</span></p></td>
+</tr>
+<tr class="row-even"><td><p>PIA</p></td>
+<td><p>100 (A − K)/(A − K + C* + N)</p></td>
+<td><p>50 → 100</p></td>
+<td><p>Meteorización de plagioclasa</p></td>
+<td><p><span class="bibtex-citation" id="id6">Fedo <em>et al.</em> [<a class="reference internal" href="referencias.html#id39" title="Christopher M. Fedo, H. Wayne Nesbitt, and Grant M. Young. Unraveling the effects of potassium metasomatism in sedimentary rocks and paleosols, with implications for paleoweathering conditions and provenance. Geology, 23:921, 1995. doi:10.1130/0091-7613(1995)023&lt;0921:uteopm&gt;2.3.co;2.">1995</a>]</span></p></td>
+</tr>
+<tr class="row-odd"><td><p>WIP</p></td>
+<td><p>100 (2N/0,35 + Mg/0,9 + 2K/0,25 + C*/0,7)</p></td>
+<td><p>mayor de 100 → ~0</p></td>
+<td><p>No supone Al inmóvil; útil con lavado extremo</p></td>
+<td><p><span class="bibtex-citation" id="id7">Parker [<a class="reference internal" href="referencias.html#id40" title="Andrew Parker. An Index of Weathering for Silicate Rocks. Geological Magazine, 107:501–504, 1970. doi:10.1017/s0016756800058581.">1970</a>]</span></p></td>
+</tr>
+<tr class="row-even"><td><p>Ki (sílice–alúmina)</p></td>
+<td><p>SiO₂/Al₂O₃</p></td>
+<td><p>6–10 → menor de 2</p></td>
+<td><p>Ki ≈ 2 corresponde a caolinita</p></td>
+<td><p>Uso clásico en suelos tropicales</p></td>
+</tr>
+<tr class="row-odd"><td><p>LOI</p></td>
+<td><p>% de masa perdido a ~1000 °C</p></td>
+<td><p>~1 → 10–30</p></td>
+<td><p>Agua estructural y materia orgánica</p></td>
+<td><p></p></td>
+</tr>
+<tr class="row-even"><td><p>Imob</p></td>
+<td><p>(Mob fresca − Mob meteorizada)/Mob fresca</p></td>
+<td><p>0 → 1</p></td>
+<td><p>Mob = K₂O + Na₂O + CaO; requiere protolito</p></td>
+<td><p><span class="bibtex-citation" id="id8">Duzgoren-Aydin <em>et al.</em> [<a class="reference internal" href="referencias.html#id77" title="N. S. Duzgoren-Aydin, A. Aydin, and J. Malpas. Re-assessment of chemical weathering indices: case study on pyroclastic rocks of Hong Kong. Engineering Geology, 63:99–119, 2002.">2002</a>]</span></p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>El índice de móviles (Imob), propuesto por Irfan y aplicado en el Valle de Aburrá, compara los álcalis y el calcio del material con los de la roca de referencia <span class="bibtex-citation" id="id9">[<a class="reference internal" href="referencias.html#id14" title="Edier Aristizábal, Barry Roser, and Shuichiro Yokota. Tropical chemical weathering of hillslope deposits and bedrock source in the Aburrá Valley, northern Colombian Andes. Engineering Geology, 81:389–406, 2005. doi:10.1016/j.enggeo.2005.08.001.">Aristizábal <em>et al.</em>, 2005</a>, <a class="reference internal" href="referencias.html#id77" title="N. S. Duzgoren-Aydin, A. Aydin, and J. Malpas. Re-assessment of chemical weathering indices: case study on pyroclastic rocks of Hong Kong. Engineering Geology, 63:99–119, 2002.">Duzgoren-Aydin <em>et al.</em>, 2002</a>]</span>.</p>
+<section id="rocas-parentales-heterogeneas">
+<h3><span class="section-number">10.3.1. </span>Rocas parentales heterogéneas<a class="headerlink" href="#rocas-parentales-heterogeneas" title="Link to this heading">#</a></h3>
+<p>Cuando el protolito varía de una capa a otra, como en secuencias metasedimentarias o gneises bandeados, las diferencias entre rocas pueden confundirse con meteorización. <span class="bibtex-citation" id="id10">Price and Velbel [<a class="reference internal" href="referencias.html#id45" title="Jason R Price and Michael A Velbel. Chemical weathering indices applied to weathering profiles developed on heterogeneous felsic metamorphic parent rocks. Chemical Geology, 202:397–416, 2003. doi:10.1016/j.chemgeo.2002.11.001.">2003</a>]</span> compararon varios índices en perfiles sobre rocas metamórficas félsicas heterogéneas y concluyeron que el WIP es el más apropiado, porque usa solo álcalis y alcalinotérreos, muy móviles, y no supone que el aluminio sea inmóvil.</p>
+<p>En la práctica, la heterogeneidad se detecta antes de calcular: se grafican relaciones de elementos inmóviles (Al/Ti, Ti/Zr) contra la profundidad y en muestras frescas. Si hay dos o más poblaciones, cada tramo del perfil debe compararse con su propio protolito. Cuando no es posible, conviene informar el intervalo de resultados obtenido con los distintos protolitos en lugar de un único valor.</p>
+</section>
+<section id="que-mide-cada-indice-y-cuando-falla">
+<h3><span class="section-number">10.3.2. </span>Qué mide cada índice y cuándo falla<a class="headerlink" href="#que-mide-cada-indice-y-cuando-falla" title="Link to this heading">#</a></h3>
+<figure class="align-default" id="fig-cia-tau">
+<a class="reference internal image-reference" href="_images/cia_vs_tau.png"><img alt="_images/cia_vs_tau.png" src="_images/cia_vs_tau.png" style="width: 75%;" />
+</a>
+<figcaption>
+<p><span class="caption-number">Figura 10.1 </span><span class="caption-text">Respuesta del CIA frente a la pérdida de Ca y Na en una composición granítica ilustrativa. El índice no es proporcional a la masa perdida: parte de 50 en la roca fresca y comprime su escala al acercarse a 100. Cálculo con valores supuestos.</span><a class="headerlink" href="#fig-cia-tau" title="Link to this image">#</a></p>
+</figcaption>
+</figure>
+<p>Tres efectos deben controlarse antes de interpretar:</p>
+<ul class="simple">
+<li><p><strong>Saturación.</strong> Cerca de 100 el CIA no distingue un saprolito completamente alterado de una laterita con gibbsita; se necesitan WIP, Ki o τ.</p></li>
+<li><p><strong>Herencia.</strong> Sedimentos y rocas sedimentarias reciclan material ya meteorizado; su CIA no mide la meteorización actual.</p></li>
+<li><p><strong>Transporte y selección.</strong> El agua separa minerales por tamaño y densidad: las fracciones finas tienen CIA mayor que las arenas de la misma fuente.</p></li>
+</ul>
+</section>
+<section id="sensibilidad-al-cao">
+<h3><span class="section-number">10.3.3. </span>Sensibilidad al CaO*<a class="headerlink" href="#sensibilidad-al-cao" title="Link to this heading">#</a></h3>
+<p>En una roca máfica, asignar CaO* = Na₂O en lugar del CaO total corregido por apatita reduce mucho el denominador y eleva artificialmente el CIA de la roca fresca. Siempre debe informarse el criterio y, si hay dudas, presentar los dos cálculos.</p>
+<p>La carbonatación secundaria, frecuente en la base de perfiles en climas estacionales y en rocas máficas, introduce Ca que no está en silicatos y reduce el CIA. El metasomatismo potásico hace lo mismo con el K. Ambos se reconocen en lámina y en los diagramas ternarios. La materia orgánica y los sulfatos aportan otras complicaciones menores que deben considerarse en horizontes superficiales y en materiales con sulfuros.</p>
+</section>
+</section>
+<section id="diagramas-ternarios">
+<h2><span class="section-number">10.4. </span>Diagramas ternarios<a class="headerlink" href="#diagramas-ternarios" title="Link to this heading">#</a></h2>
+<section id="acnk">
+<h3><span class="section-number">10.4.1. </span>A–CN–K<a class="headerlink" href="#acnk" title="Link to this heading">#</a></h3>
+<p>Los vértices son A = Al₂O₃, CN = CaO* + Na₂O y K = K₂O, en proporciones molares normalizadas a 100 <span class="bibtex-citation" id="id11">[<a class="reference internal" href="referencias.html#id38" title="H. W. Nesbitt and G. M. Young. Formation and Diagenesis of Weathering Profiles. The Journal of Geology, 97:129–147, 1989. doi:10.1086/629290.">Nesbitt and Young, 1989</a>, <a class="reference internal" href="referencias.html#id37" title="H.W Nesbitt and G.M Young. Prediction of some weathering trends of plutonic and volcanic rocks based on thermodynamic and kinetic considerations. Geochimica et Cosmochimica Acta, 48:1523–1534, 1984. doi:10.1016/0016-7037(84)90408-3.">Nesbitt and Young, 1984</a>]</span>. La altura sobre la base CN–K es el CIA. Permite ver no solo cuánto se ha meteorizado un material, sino <strong>por qué camino</strong>:</p>
+<ul class="simple">
+<li><p>Al comienzo, la trayectoria es aproximadamente paralela al lado A–CN, porque la plagioclasa pierde Ca y Na antes de que el feldespato K pierda K.</p></li>
+<li><p>Alcanzado el lado A–K, la trayectoria gira hacia A al destruirse el feldespato potásico y la ilita.</p></li>
+<li><p>Desplazamientos hacia K que no siguen la tendencia de meteorización sugieren <strong>metasomatismo potásico</strong> u otros procesos, y la tendencia esperada permite corregirlos <span class="bibtex-citation" id="id12">[<a class="reference internal" href="referencias.html#id39" title="Christopher M. Fedo, H. Wayne Nesbitt, and Grant M. Young. Unraveling the effects of potassium metasomatism in sedimentary rocks and paleosols, with implications for paleoweathering conditions and provenance. Geology, 23:921, 1995. doi:10.1130/0091-7613(1995)023&lt;0921:uteopm&gt;2.3.co;2.">Fedo <em>et al.</em>, 1995</a>]</span>.</p></li>
+</ul>
+<figure class="align-default" id="fig-acnk">
+<a class="reference internal image-reference" href="_images/acnk_aburra.png"><img alt="_images/acnk_aburra.png" src="_images/acnk_aburra.png" style="width: 98%;" />
+</a>
+<figcaption>
+<p><span class="caption-number">Figura 10.2 </span><span class="caption-text">Diagrama A–CN–K de las 98 muestras del Valle de Aburrá, calculado a partir de la Tabla 1 de <span class="bibtex-citation" id="id13">Aristizábal <em>et al.</em> [<a class="reference internal" href="referencias.html#id14" title="Edier Aristizábal, Barry Roser, and Shuichiro Yokota. Tropical chemical weathering of hillslope deposits and bedrock source in the Aburrá Valley, northern Colombian Andes. Engineering Geology, 81:389–406, 2005. doi:10.1016/j.enggeo.2005.08.001.">2005</a>]</span>.</span><a class="headerlink" href="#fig-acnk" title="Link to this image">#</a></p>
+</figcaption>
+</figure>
+<p>En la <a class="reference internal" href="#fig-acnk"><span class="std std-numref">Figura 10.2</span></a> las rocas frescas se agrupan con CIA de 37 a 50, los saprolitos y bloques moderadamente alterados entre 60 y 85, y las matrices y saprolitos completamente meteorizados entre 85 y 100. Las muestras de fuentes máficas y ultramáficas parten más cerca del vértice CN y casi no tienen K.</p>
+</section>
+<section id="acnkfm">
+<h3><span class="section-number">10.4.2. </span>A–CNK–FM<a class="headerlink" href="#acnkfm" title="Link to this heading">#</a></h3>
+<p>Agrupa A = Al₂O₃, CNK = CaO* + Na₂O + K₂O y FM = FeO(t) + MgO. Muestra el comportamiento del Fe y el Mg, invisible en A–CN–K.</p>
+<figure class="align-default" id="fig-acnkfm">
+<a class="reference internal image-reference" href="_images/acnkfm_aburra.png"><img alt="_images/acnkfm_aburra.png" src="_images/acnkfm_aburra.png" style="width: 98%;" />
+</a>
+<figcaption>
+<p><span class="caption-number">Figura 10.3 </span><span class="caption-text">Diagrama A–CNK–FM de las mismas muestras (Fe total como FeO = 2 moles por mol de Fe₂O₃).</span><a class="headerlink" href="#fig-acnkfm" title="Link to this image">#</a></p>
+</figcaption>
+</figure>
+<p>La tendencia es subparalela al lado A–CNK hasta interceptar el lado A–FM y continuar por él hacia A. La dispersión de las muestras ofiolíticas y metamórficas indica que Fe y Mg pueden ser muy móviles en esas suites, y que la heterogeneidad del protolito pesa tanto como el grado de meteorización <span class="bibtex-citation" id="id14">[<a class="reference internal" href="referencias.html#id14" title="Edier Aristizábal, Barry Roser, and Shuichiro Yokota. Tropical chemical weathering of hillslope deposits and bedrock source in the Aburrá Valley, northern Colombian Andes. Engineering Geology, 81:389–406, 2005. doi:10.1016/j.enggeo.2005.08.001.">Aristizábal <em>et al.</em>, 2005</a>]</span>.</p>
+<p>En este diagrama, la biotita, el anfíbol y el piroxeno se proyectan hacia el vértice FM y los feldespatos sobre el lado A–CNK. La trayectoria de un basalto muestra primero pérdida de CNK y de Mg, y por ello un movimiento hacia A, y en estadios avanzados, al separarse Fe y Al, dos ramas: hacia A con gibbsita o hacia FM con óxidos de hierro. La segunda rama es la que hace que el CIA infravalore la alteración de lateritas ferruginosas.</p>
+</section>
+</section>
+<section id="lectura-conjunta">
+<h2><span class="section-number">10.5. </span>Lectura conjunta<a class="headerlink" href="#lectura-conjunta" title="Link to this heading">#</a></h2>
+<figure class="align-default" id="fig-cialoi">
+<a class="reference internal image-reference" href="_images/cia_loi_aburra.png"><img alt="_images/cia_loi_aburra.png" src="_images/cia_loi_aburra.png" style="width: 85%;" />
+</a>
+<figcaption>
+<p><span class="caption-number">Figura 10.4 </span><span class="caption-text">CIA frente a LOI para las muestras del Valle de Aburrá (valores publicados).</span><a class="headerlink" href="#fig-cialoi" title="Link to this image">#</a></p>
+</figcaption>
+</figure>
+<p>El CIA y la LOI aumentan juntos, con un cambio de pendiente cerca de CIA 65: por encima, la ganancia de agua estructural se acelera al dominar las arcillas. Las muestras ofiolíticas y metamórficas alcanzan LOI mayores a igual CIA; los valores extremos (28 a 30 %) corresponden a materiales ricos en gibbsita <span class="bibtex-citation" id="id15">[<a class="reference internal" href="referencias.html#id14" title="Edier Aristizábal, Barry Roser, and Shuichiro Yokota. Tropical chemical weathering of hillslope deposits and bedrock source in the Aburrá Valley, northern Colombian Andes. Engineering Geology, 81:389–406, 2005. doi:10.1016/j.enggeo.2005.08.001.">Aristizábal <em>et al.</em>, 2005</a>]</span>.</p>
+<div class="admonition important">
+<p class="admonition-title">Importante</p>
+<p>Tres muestras de ese estudio con muy bajo Al₂O₃ y mucho Fe y Mg tienen un CIA inferior al que corresponde a su alteración, aunque su Imob y su LOI indican meteorización avanzada; proyectadas sobre la tendencia general, su CIA sería de 87 a 94. El CIA deja de funcionar cuando el Al no domina el residuo, como ocurre en ultramáficas y en materiales con acumulación de sesquióxidos.</p>
+<p>La muestra M69B figura en la tabla publicada con CIA 9; el cálculo con sus óxidos da cerca de 49, por lo que ese valor parece una errata.</p>
+</div>
+</section>
+<section id="enriquecimiento-y-empobrecimiento-respecto-a-un-elemento-inmovil">
+<h2><span class="section-number">10.6. </span>Enriquecimiento y empobrecimiento respecto a un elemento inmóvil<a class="headerlink" href="#enriquecimiento-y-empobrecimiento-respecto-a-un-elemento-inmovil" title="Link to this heading">#</a></h2>
+<p>El porcentaje en peso de un elemento puede subir solo porque otros salen. Para separar ambos efectos se normaliza a un elemento inmóvil <span class="math notranslate nohighlight">\(i\)</span>, habitualmente <strong>Zr</strong> (alojado en circón), a veces Ti o Nb <span class="bibtex-citation" id="id16">[<a class="reference internal" href="referencias.html#id58" title="Suzanne Prestrud Anderson, William E. Dietrich, and George H Brimhall. Weathering profiles, mass-balance analysis, and rates of solute loss: Linkages between weathering and erosion in a small, steep catchment. GSA Bulletin, 114:1143–1158, 2002. doi:10.1130/0016-7606(2002)114&lt;1143:wpmbaa&gt;2.0.co;2.">Anderson <em>et al.</em>, 2002</a>, <a class="reference internal" href="referencias.html#id41" title="George H Brimhall and William E Dietrich. Constitutive mass balance relations between chemical composition, volume, density, porosity, and strain in metasomatic hydrochemical systems: Results on weathering and pedogenesis. Geochimica et Cosmochimica Acta, 51:567–587, 1987. doi:10.1016/0016-7037(87)90070-6.">Brimhall and Dietrich, 1987</a>, <a class="reference internal" href="referencias.html#id42" title="Oliver A. Chadwick, George H. Brimhall, and David M. Hendricks. From a black to a gray box — a mass balance interpretation of pedogenesis. Geomorphology, 3:369–390, 1990. doi:10.1016/0169-555x(90)90012-f.">Chadwick <em>et al.</em>, 1990</a>]</span>.</p>
+<p>El razonamiento es una conservación de masa. Si una masa de roca conserva todo su Zr y pierde otros componentes, la concentración de Zr aumenta en la misma proporción en que disminuyó la masa total. Comparar cada elemento con el Zr elimina ese efecto de cierre y revela ganancias y pérdidas reales.</p>
+<section id="factor-de-transferencia-de-masa">
+<h3><span class="section-number">10.6.1. </span>Factor de transferencia de masa τ<a class="headerlink" href="#factor-de-transferencia-de-masa" title="Link to this heading">#</a></h3>
+<div class="math notranslate nohighlight">
+\[\tau_{i,j} = \frac{C_{j,w}\;C_{i,p}}{C_{j,p}\;C_{i,w}} - 1\]</div>
+<p>donde <span class="math notranslate nohighlight">\(C\)</span> es concentración, <span class="math notranslate nohighlight">\(j\)</span> el elemento móvil, <span class="math notranslate nohighlight">\(w\)</span> el material meteorizado y <span class="math notranslate nohighlight">\(p\)</span> el protolito. τ = 0 indica que no hubo cambio relativo; τ = −1, pérdida total; τ = −0,5, pérdida de la mitad; τ &gt; 0, ganancia externa o redistribución.</p>
+<p>Con los valores de la tabla del ejemplo, para el Na₂O: τ = (0,2 × 150)/(3,6 × 250) − 1 = −0,97. Para la SiO₂: (50,0 × 150)/(64,6 × 250) − 1 = −0,54. τ se expresa a veces en porcentaje, y τ = +1 significa que la masa del elemento se duplicó. La incertidumbre de τ crece mucho para elementos poco abundantes en el protolito, porque el denominador es pequeño.</p>
+</section>
+<section id="cambio-de-volumen-deformacion">
+<h3><span class="section-number">10.6.2. </span>Cambio de volumen (deformación)<a class="headerlink" href="#cambio-de-volumen-deformacion" title="Link to this heading">#</a></h3>
+<div class="math notranslate nohighlight">
+\[\varepsilon_{i,w} = \frac{\rho_p\,C_{i,p}}{\rho_w\,C_{i,w}} - 1\]</div>
+<p>con <span class="math notranslate nohighlight">\(\rho\)</span> la densidad seca. ε ≈ 0 es meteorización isovolumétrica (saprolito); ε &lt; 0, colapso; ε &gt; 0, dilatación por bioturbación, aportes o expansión.</p>
+<p>La densidad que se usa es la seca aparente, incluida la porosidad. Para el ejemplo, con ρ del protolito de 2,70 g/cm³ y del saprolito de 1,60 g/cm³, ε = (2,70 × 150)/(1,60 × 250) − 1 = +0,01: el saprolito conserva el volumen aunque perdió 40 % de la masa. Sin medir densidades no puede distinguirse un material isovolumétrico y poroso de uno colapsado, por lo que τ sin ε describe solo la química relativa.</p>
+</section>
+<section id="fraccion-de-agotamiento-quimico">
+<h3><span class="section-number">10.6.3. </span>Fracción de agotamiento químico<a class="headerlink" href="#fraccion-de-agotamiento-quimico" title="Link to this heading">#</a></h3>
+<div class="math notranslate nohighlight">
+\[\mathrm{CDF} = 1 - \frac{\mathrm{Zr}_p}{\mathrm{Zr}_w}\]</div>
+<p>Es la fracción de la masa original perdida por disolución. Multiplicada por la tasa de denudación total <span class="math notranslate nohighlight">\(D\)</span>, da la tasa de meteorización química, <span class="math notranslate nohighlight">\(W = D \times \mathrm{CDF}\)</span> <span class="bibtex-citation" id="id17">[<a class="reference internal" href="referencias.html#id24" title="Clifford S. Riebe, James W. Kirchner, Darryl E. Granger, and Robert C. Finkel. Strong tectonic and weak climatic control of long-term chemical weathering rates. Geology, 29:511, 2001. doi:10.1130/0091-7613(2001)029&lt;0511:stawcc&gt;2.0.co;2.">Riebe <em>et al.</em>, 2001</a>]</span>.</p>
+<p>La ecuación supone estado estacionario: el material que entra desde la roca iguala al que sale por erosión y disolución. No incluye la disolución que ocurre bajo la profundidad muestreada; si el saprolito ya está agotado y solo se muestrea el suelo móvil con Zr del saprolito como referencia, se obtiene solo la parte de la meteorización que sucede en el suelo. Además, los minerales resistentes permanecen más tiempo en el suelo que los solubles, lo que sesga las muestras de cuarzo usadas para medir D y requiere una corrección cuando la CDF es alta <span class="bibtex-citation" id="id18">[<a class="reference internal" href="referencias.html#id24" title="Clifford S. Riebe, James W. Kirchner, Darryl E. Granger, and Robert C. Finkel. Strong tectonic and weak climatic control of long-term chemical weathering rates. Geology, 29:511, 2001. doi:10.1130/0091-7613(2001)029&lt;0511:stawcc&gt;2.0.co;2.">Riebe <em>et al.</em>, 2001</a>]</span>.</p>
+</section>
+<section id="ejemplo-ilustrativo">
+<h3><span class="section-number">10.6.4. </span>Ejemplo ilustrativo<a class="headerlink" href="#ejemplo-ilustrativo" title="Link to this heading">#</a></h3>
+<p>Valores supuestos para mostrar el cálculo (no son datos medidos).</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p></p></th>
+<th class="head"><p>Zr (ppm)</p></th>
+<th class="head"><p>SiO₂</p></th>
+<th class="head"><p>Al₂O₃</p></th>
+<th class="head"><p>Na₂O</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Protolito</p></td>
+<td><p>150</p></td>
+<td><p>64,6</p></td>
+<td><p>16,8</p></td>
+<td><p>3,6</p></td>
+</tr>
+<tr class="row-odd"><td><p>Saprolito</p></td>
+<td><p>250</p></td>
+<td><p>50,0</p></td>
+<td><p>25,2</p></td>
+<td><p>0,2</p></td>
+</tr>
+<tr class="row-even"><td><p>τ respecto a Zr</p></td>
+<td><p>—</p></td>
+<td><p>−0,54</p></td>
+<td><p>−0,10</p></td>
+<td><p>−0,97</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>CDF = 1 − 150/250 = 0,40. Aunque el Al₂O₃ aumentó de 16,8 a 25,2 %, su τ es ligeramente negativo: no se ganó aluminio, se perdieron otras cosas.</p>
+<figure class="align-default" id="fig-tau">
+<a class="reference internal image-reference" href="_images/tau_perfil.png"><img alt="_images/tau_perfil.png" src="_images/tau_perfil.png" style="width: 85%;" />
+</a>
+<figcaption>
+<p><span class="caption-number">Figura 10.5 </span><span class="caption-text">Formas típicas de perfiles de τ: agotamiento con frente profundo, agotamiento parcial, adición superficial y redistribución. Esquema sin datos.</span><a class="headerlink" href="#fig-tau" title="Link to this image">#</a></p>
+</figcaption>
+</figure>
+</section>
+<section id="supuestos-que-deben-comprobarse">
+<h3><span class="section-number">10.6.5. </span>Supuestos que deben comprobarse<a class="headerlink" href="#supuestos-que-deben-comprobarse" title="Link to this heading">#</a></h3>
+<p>El elemento de referencia puede no ser inmóvil, y el protolito puede no ser homogéneo. En Puerto Rico, el Ti no se conserva en los perfiles sobre rocas volcaniclásticas, mientras que el Zr es efectivamente inmóvil salvo cerca de la superficie, donde el polvo aporta Zr adicional <span class="bibtex-citation" id="id19">[<a class="reference internal" href="referencias.html#id15" title="Heather L. Buss, María Chapela Lara, Oliver W. Moore, Andrew C. Kurtz, Marjorie S. Schulz, and Art F. White. Lithological influences on contemporary and long-term regolith weathering at the Luquillo Critical Zone Observatory. Geochimica et Cosmochimica Acta, 196:224–251, 2017. doi:10.1016/j.gca.2016.09.038.">Buss <em>et al.</em>, 2017</a>]</span>. Conviene comparar relaciones Ti/Zr en todo el perfil, muestrear varias rocas frescas y evitar aplicar τ a depósitos transportados de fuentes mezcladas.</p>
+<p>El circón se hereda en granos de tamaño de limo y arena fina, de modo que la selección granulométrica por agua o fauna modifica el Zr sin reacción química. El Ti puede migrar como coloide y el Zr puede liberarse de minerales secundarios que no son circón en algunas rocas volcánicas vítreas. Cuando dos elementos candidatos dan resultados distintos, la diferencia es una estimación del error del método.</p>
+</section>
+<section id="seleccion-de-particulas-y-fauna">
+<h3><span class="section-number">10.6.6. </span>Selección de partículas y fauna<a class="headerlink" href="#seleccion-de-particulas-y-fauna" title="Link to this heading">#</a></h3>
+<p>En una ladera, el enriquecimiento aparente de un elemento en la parte baja puede no ser químico. <span class="bibtex-citation" id="id20">Wackett <em>et al.</em> [<a class="reference internal" href="referencias.html#id87" title="A. A. Wackett, K. Yoo, R. Amundson, A. M. Heimsath, and N. A. Jelinski. Climate controls on coupled processes of chemical weathering, bioturbation, and sediment transport across hillslopes. Earth Surface Processes and Landforms, 43(8):1575–1590, 2018. doi:10.1002/esp.4337.">2018</a>]</span> muestran que la excavación biológica de cuarzo y la posterior selección de partículas por el flujo superficial producen gradientes mineralógicos y geoquímicos que pueden interpretarse erróneamente como cambios en la tasa de meteorización. Antes de aplicar un balance de masa conviene revisar la granulometría y separar las posiciones que erosionan de las que acumulan.</p>
+<p>La comprobación práctica consiste en separar la tierra fina de la fracción gruesa, analizar ambas y ponderar por masa, y en comparar posiciones de cima y de pie con el mismo protolito. Si la relación Zr/Ti cambia con la granulometría, la referencia elegida no es neutra frente a la selección.</p>
+</section>
+<section id="procedimiento-completo-de-un-balance-de-masa">
+<h3><span class="section-number">10.6.7. </span>Procedimiento completo de un balance de masa<a class="headerlink" href="#procedimiento-completo-de-un-balance-de-masa" title="Link to this heading">#</a></h3>
+<ol class="arabic simple">
+<li><p>Elegir el protolito: varias muestras frescas, con su media y dispersión.</p></li>
+<li><p>Medir densidad seca (método de la parafina o del cilindro) en todas las muestras.</p></li>
+<li><p>Verificar la inmovilidad relativa: graficar Ti frente a Zr; las muestras deben alinearse sobre una recta que pasa por el origen y por el protolito.</p></li>
+<li><p>Calcular τ para cada elemento y ε para cada muestra.</p></li>
+<li><p>Integrar en profundidad para obtener la masa perdida por unidad de área,</p></li>
+</ol>
+<div class="math notranslate nohighlight">
+\[m_j = \rho_p \frac{C_{j,p}}{100} \int_0^{z_f} \tau_{i,j}(z)\,\frac{1}{1+\varepsilon(z)}\, dz\]</div>
+<p>donde <span class="math notranslate nohighlight">\(z_f\)</span> es la profundidad del frente y <span class="math notranslate nohighlight">\(C_{j,p}\)</span> se expresa en porcentaje.
+6. Dividir por la edad o multiplicar la CDF por la tasa de denudación para obtener el flujo de meteorización.
+7. Propagar la incertidumbre del protolito, que suele dominar sobre la analítica.</p>
+<p>La formulación se basa en los trabajos de <span class="bibtex-citation" id="id21">Brimhall and Dietrich [<a class="reference internal" href="referencias.html#id41" title="George H Brimhall and William E Dietrich. Constitutive mass balance relations between chemical composition, volume, density, porosity, and strain in metasomatic hydrochemical systems: Results on weathering and pedogenesis. Geochimica et Cosmochimica Acta, 51:567–587, 1987. doi:10.1016/0016-7037(87)90070-6.">1987</a>]</span>, <span class="bibtex-citation" id="id22">Chadwick <em>et al.</em> [<a class="reference internal" href="referencias.html#id42" title="Oliver A. Chadwick, George H. Brimhall, and David M. Hendricks. From a black to a gray box — a mass balance interpretation of pedogenesis. Geomorphology, 3:369–390, 1990. doi:10.1016/0169-555x(90)90012-f.">1990</a>]</span> y <span class="bibtex-citation" id="id23">Anderson <em>et al.</em> [<a class="reference internal" href="referencias.html#id58" title="Suzanne Prestrud Anderson, William E. Dietrich, and George H Brimhall. Weathering profiles, mass-balance analysis, and rates of solute loss: Linkages between weathering and erosion in a small, steep catchment. GSA Bulletin, 114:1143–1158, 2002. doi:10.1130/0016-7606(2002)114&lt;1143:wpmbaa&gt;2.0.co;2.">2002</a>]</span>.</p>
+</section>
+<section id="tipos-de-perfil-de">
+<h3><span class="section-number">10.6.8. </span>Tipos de perfil de τ<a class="headerlink" href="#tipos-de-perfil-de" title="Link to this heading">#</a></h3>
+<p>Los perfiles se clasifican por su forma: de <strong>agotamiento</strong> completo desde un frente (la mayoría de Na en granitoides), de agotamiento <strong>parcial</strong> con gradiente hasta la superficie, de <strong>adición</strong> superficial (polvo, ceniza, ciclado biológico) y de <strong>agotamiento y enriquecimiento</strong> (Fe o Al redistribuidos). La pendiente del frente informa sobre la relación entre velocidad de reacción y de avance: un frente abrupto indica reacción rápida respecto al transporte.</p>
+<p>Un frente de agotamiento puede caracterizarse por su profundidad media (donde τ alcanza la mitad del valor superficial) y por su espesor. Perfiles con frentes anidados a distinta profundidad para Na, Ca, Mg y K reflejan el orden de disolución de sus minerales portadores y permiten estimar la tasa de cada uno cuando se conoce la edad.</p>
+</section>
+</section>
+<section id="que-indice-usar">
+<h2><span class="section-number">10.7. </span>Qué índice usar<a class="headerlink" href="#que-indice-usar" title="Link to this heading">#</a></h2>
+<div class="pst-scrollable-table-container"><table class="table" id="tab-guia">
+<caption><span class="caption-number">Tabla 10.3 </span><span class="caption-text">Guía de selección</span><a class="headerlink" href="#tab-guia" title="Link to this table">#</a></caption>
+<thead>
+<tr class="row-odd"><th class="head"><p>Situación</p></th>
+<th class="head"><p>Recomendación</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Granitoides y gneises, grado bajo a alto</p></td>
+<td><p>CIA, PIA, A–CN–K</p></td>
+</tr>
+<tr class="row-odd"><td><p>Lavado extremo, lateritas</p></td>
+<td><p>WIP, Ki, τ; el CIA se satura en 100</p></td>
+</tr>
+<tr class="row-even"><td><p>Ultramáficas</p></td>
+<td><p>τ de Mg y Si, LOI, A–CNK–FM o ternario SiO₂–MgO–Fe₂O₃; el CIA no es informativo</p></td>
+</tr>
+<tr class="row-odd"><td><p>Perfil in situ con Zr medido</p></td>
+<td><p>τ, ε, CDF</p></td>
+</tr>
+<tr class="row-even"><td><p>Depósitos y sedimentos</p></td>
+<td><p>CIA y A–CN–K, con control de procedencia, selección y metasomatismo</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>En cualquier caso se recomienda informar la tabla de datos originales, el método analítico, el criterio de CaO*, el protolito adoptado y las densidades. Con esos elementos, otro investigador puede recalcular cualquier índice. Una figura de índices contra profundidad, junto con la columna de grados de meteorización y la mineralogía, comunica más que una tabla de valores aislados.</p>
+</section>
+</section>
+
+    <script type="text/x-thebe-config">
+    {
+        requestKernel: true,
+        binderOptions: {
+            repo: "binder-examples/jupyter-stacks-datascience",
+            ref: "master",
+        },
+        codeMirrorConfig: {
+            theme: "abcdef",
+            mode: "python"
+        },
+        kernelOptions: {
+            name: "python3",
+            path: "./."
+        },
+        predefinedOutput: true
+    }
+    </script>
+    <script>kernelName = 'python3'</script>
+
+                </article>
+              
+
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+    <a class="left-prev"
+       href="09_cic_ph.html"
+       title="página anterior">
+      <i class="fa-solid fa-angle-left"></i>
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">anterior</p>
+        <p class="prev-next-title"><span class="section-number">9. </span>Capacidad de intercambio catiónico y pH</p>
+      </div>
+    </a>
+    <a class="right-next"
+       href="11_graniticas.html"
+       title="siguiente página">
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">siguiente</p>
+        <p class="prev-next-title"><span class="section-number">11. </span>Meteorización de rocas graníticas</p>
+      </div>
+      <i class="fa-solid fa-angle-right"></i>
+    </a>
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item"><div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> Contenido
+  </div>
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#preparacion-de-los-datos">10.1. Preparación de los datos</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#chemical-index-of-alteration-cia">10.2. Chemical Index of Alteration (CIA)</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#ejemplo-de-calculo">10.2.1. Ejemplo de cálculo</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#otros-indices">10.3. Otros índices</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#rocas-parentales-heterogeneas">10.3.1. Rocas parentales heterogéneas</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#que-mide-cada-indice-y-cuando-falla">10.3.2. Qué mide cada índice y cuándo falla</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#sensibilidad-al-cao">10.3.3. Sensibilidad al CaO*</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#diagramas-ternarios">10.4. Diagramas ternarios</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#acnk">10.4.1. A–CN–K</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#acnkfm">10.4.2. A–CNK–FM</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#lectura-conjunta">10.5. Lectura conjunta</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#enriquecimiento-y-empobrecimiento-respecto-a-un-elemento-inmovil">10.6. Enriquecimiento y empobrecimiento respecto a un elemento inmóvil</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#factor-de-transferencia-de-masa">10.6.1. Factor de transferencia de masa τ</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#cambio-de-volumen-deformacion">10.6.2. Cambio de volumen (deformación)</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#fraccion-de-agotamiento-quimico">10.6.3. Fracción de agotamiento químico</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#ejemplo-ilustrativo">10.6.4. Ejemplo ilustrativo</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#supuestos-que-deben-comprobarse">10.6.5. Supuestos que deben comprobarse</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#seleccion-de-particulas-y-fauna">10.6.6. Selección de partículas y fauna</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#procedimiento-completo-de-un-balance-de-masa">10.6.7. Procedimiento completo de un balance de masa</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#tipos-de-perfil-de">10.6.8. Tipos de perfil de τ</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#que-indice-usar">10.7. Qué índice usar</a></li>
+</ul>
+  </nav></div>
+
+</div></div>
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+<div class="bd-footer-content__inner container">
+  
+  <div class="footer-item">
+    
+<p class="component-author">
+Por Edier V. Aristizábal G.
+</p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+
+  <p class="copyright">
+    
+      © Copyright 2023.
+      <br/>
+    
+  </p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+</div>
+          </footer>
+        
+
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script defer src="_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb"></script>
+<script defer src="_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb"></script>
+
+  <footer class="bd-footer">
+  </footer>
+  </body>
+</html>

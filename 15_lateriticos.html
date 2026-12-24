@@ -1,0 +1,965 @@
+
+<!DOCTYPE html>
+
+
+<html lang="es" data-content_root="./" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>15. Suelos lateríticos &#8212; Meteorización y formación de suelos en ambientes tropicales</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="_static/styles/theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+<link href="_static/styles/pydata-sphinx-theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=03e43079" />
+    <link rel="stylesheet" type="text/css" href="_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
+    <link rel="stylesheet" type="text/css" href="_static/togglebutton.css?v=9c3e77be" />
+    <link rel="stylesheet" type="text/css" href="_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-thebe.css?v=4fa983c6" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=6a604523" />
+    <link rel="stylesheet" type="text/css" href="_static/custom.css?v=b11b0763" />
+  
+  <!-- So that users can add custom icons -->
+  <script defer src="_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb" />
+<link rel="preload" as="script" href="_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb" />
+
+    <script src="_static/documentation_options.js?v=78d55cf8"></script>
+    <script src="_static/doctools.js?v=9a2dae69"></script>
+    <script src="_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="_static/copybutton.js?v=f281be69"></script>
+    <script src="_static/scripts/sphinx-book-theme.js?v=fab101a9"></script>
+    <script>let toggleHintShow = 'Haz clic para mostrar';</script>
+    <script>let toggleHintHide = 'Haz clic para ocultar';</script>
+    <script>let toggleOpenOnPrint = 'true';</script>
+    <script src="_static/togglebutton.js?v=b8b12719"></script>
+    <script src="_static/translations.js?v=d190bf04"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="_static/design-tabs.js?v=fcb327ea"></script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script async="async" src="_static/sphinx-thebe.js?v=c100c467"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script>window.MathJax = {"options": {"processHtmlClass": "tex2jax_process|mathjax_process|math|output_area"}}</script>
+    <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = '15_lateriticos';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <link rel="canonical" href="https://edieraristizabal.github.io/SUELOS/15_lateriticos.html" />
+    <link rel="index" title="Índice" href="genindex.html" />
+    <link rel="search" title="Búsqueda" href="search.html" />
+    <link rel="next" title="16. La catena de suelos" href="16_catena.html" />
+    <link rel="prev" title="14. Meteorización de materiales volcánicos" href="14_volcanicos.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="docsearch:language" content="es"/>
+  <meta name="docsearch:version" content="" />
+  
+    
+    <script src="_static/searchtools.js"></script>
+    <script src="_static/language_data.js"></script>
+    <script src="searchindex.js"></script>
+  
+  </head>
+  <body data-default-mode="">
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Saltar al contenido principal</a></div>
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Volver arriba</button>
+  
+  
+  
+  
+  <dialog id="pst-search-dialog">
+    
+<form class="bd-search d-flex align-items-center"
+      action="search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search..."
+         aria-label="Search..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Advertencia de versión"></aside>
+</div>
+
+  
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Navegación del sitio">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Búsqueda" aria-label="Búsqueda" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Búsqueda</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Búsqueda" aria-label="Búsqueda" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Búsqueda</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+    <button class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="En esta página">
+      <span class="fa-solid fa-outdent"></span>
+    </button>
+  
+</div>
+
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+    
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="intro.html">
+  
+  
+  
+  
+  
+    
+    
+      
+    
+    
+    <img src="_static/logo.png" class="logo__image only-light" alt=""/>
+    <img src="_static/logo.png" class="logo__image only-dark pst-js-only" alt=""/>
+  
+  
+    <p class="title logo__title">SUELOS</p>
+  
+</a></div>
+        <div class="sidebar-primary-item">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Búsqueda" aria-label="Búsqueda" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Búsqueda</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button></div>
+        <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
+    <div class="bd-toc-item navbar-nav active">
+        <p aria-level="2" class="caption" role="heading"><span class="caption-text">Parte I: El suelo y su perfil</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="01_suelo_regolito.html">1. Suelo y regolito</a></li>
+<li class="toctree-l1"><a class="reference internal" href="02_pedogenesis.html">2. Pedología y procesos formadores del suelo</a></li>
+<li class="toctree-l1"><a class="reference internal" href="03_perfiles.html">3. El perfil de suelo y de meteorización</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Parte II: Procesos de meteorización</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="04_meteorizacion_fisica.html">4. La roca y la meteorización física</a></li>
+<li class="toctree-l1"><a class="reference internal" href="05_meteorizacion_quimica.html">5. Meteorización química</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Parte III: Meteorización de minerales</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="06_silicatos.html">6. Meteorización de los silicatos</a></li>
+<li class="toctree-l1"><a class="reference internal" href="07_sulfuros_carbonatos.html">7. Meteorización de sulfuros y carbonatos</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Parte IV: Productos secundarios e índices</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="08_arcillas.html">8. Arcillas secundarias: mineralogía y familias</a></li>
+<li class="toctree-l1"><a class="reference internal" href="09_cic_ph.html">9. Capacidad de intercambio catiónico y pH</a></li>
+<li class="toctree-l1"><a class="reference internal" href="10_indices.html">10. Índices de meteorización química</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Parte V: Litologías y ambientes</span></p>
+<ul class="current nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="11_graniticas.html">11. Meteorización de rocas graníticas</a></li>
+<li class="toctree-l1"><a class="reference internal" href="12_basicas.html">12. Meteorización de rocas básicas</a></li>
+<li class="toctree-l1"><a class="reference internal" href="13_dunitas_serpentinitas.html">13. Meteorización de dunitas y serpentinitas</a></li>
+<li class="toctree-l1"><a class="reference internal" href="14_volcanicos.html">14. Meteorización de materiales volcánicos</a></li>
+<li class="toctree-l1 current active"><a class="current reference internal" href="#">15. Suelos lateríticos</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Parte VI: Paisaje y clima</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="16_catena.html">16. La catena de suelos</a></li>
+<li class="toctree-l1"><a class="reference internal" href="17_paisaje.html">17. Meteorización y evolución del paisaje</a></li>
+<li class="toctree-l1"><a class="reference internal" href="18_clima.html">18. Meteorización de silicatos y regulación del clima</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Referencias</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="referencias.html">Referencias</a></li>
+</ul>
+
+    </div>
+</nav></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+
+<div class="sbt-scroll-pixel-helper"></div>
+
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item"><button class="sidebar-toggle primary-toggle btn btn-sm" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <span class="fa-solid fa-bars"></span>
+</button></div>
+      
+    </div>
+  
+  
+    <div class="header-article-items__end">
+      
+        <div class="header-article-item">
+
+<div class="article-header-buttons">
+
+
+
+
+
+<div class="dropdown dropdown-source-buttons">
+  <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Source repositories">
+    <i class="fab fa-github"></i>
+  </button>
+  <ul class="dropdown-menu">
+      
+      
+      
+      <li><a href="https://github.com/edieraristizabal/SUELOS" target="_blank"
+   class="btn btn-sm btn-source-repository-button dropdown-item"
+   title="Repositorio de origen"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fab fa-github"></i>
+  </span>
+<span class="btn__text-container">Repository</span>
+</a>
+</li>
+      
+      
+      
+      
+      <li><a href="https://github.com/edieraristizabal/SUELOS/issues/new?title=Issue%20on%20page%20%2F15_lateriticos.html&body=Your%20issue%20content%20here." target="_blank"
+   class="btn btn-sm btn-source-issues-button dropdown-item"
+   title="Abrir un problema"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-lightbulb"></i>
+  </span>
+<span class="btn__text-container">Open issue</span>
+</a>
+</li>
+      
+  </ul>
+</div>
+
+
+
+
+
+
+<div class="dropdown dropdown-download-buttons">
+  <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Descarga esta pagina">
+    <i class="fas fa-download"></i>
+  </button>
+  <ul class="dropdown-menu">
+      
+      
+      
+      <li><a href="_sources/15_lateriticos.md" target="_blank"
+   class="btn btn-sm btn-download-source-button dropdown-item"
+   title="Descargar archivo fuente"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file"></i>
+  </span>
+<span class="btn__text-container">.md</span>
+</a>
+</li>
+      
+      
+      
+      
+      <li>
+<button onclick="window.print()"
+  class="btn btn-sm btn-download-pdf-button dropdown-item"
+  title="Imprimir en PDF"
+  data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file-pdf"></i>
+  </span>
+<span class="btn__text-container">.pdf</span>
+</button>
+</li>
+      
+  </ul>
+</div>
+
+
+
+
+<button onclick="toggleFullScreen()"
+  class="btn btn-sm btn-fullscreen-button pst-navbar-icon"
+  title="Modo de pantalla completa"
+  data-bs-placement="bottom" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-expand"></i>
+  </span>
+
+</button>
+
+
+
+<button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button pst-js-only" aria-label="Tema" data-bs-title="Tema"  data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <i class="theme-switch fa-solid fa-sun                fa-lg" data-mode="light" title="Claro"></i>
+  <i class="theme-switch fa-solid fa-moon               fa-lg" data-mode="dark"  title="Oscuro"></i>
+  <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"  title="Sistema"></i>
+</button>
+
+
+<button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Búsqueda" aria-label="Búsqueda" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+</button>
+<button class="sidebar-toggle secondary-toggle btn btn-sm pst-navbar-icon" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <span class="fa-solid fa-list"></span>
+</button>
+</div></div>
+      
+    </div>
+  
+</div>
+</div>
+              
+              
+
+<div id="jb-print-docs-body" class="onlyprint">
+    <h1>Suelos lateríticos</h1>
+    <!-- Table of contents -->
+    <div id="print-main-content">
+        <div id="jb-print-toc">
+            
+            <div>
+                <h2> Contenido </h2>
+            </div>
+            <nav aria-label="Page">
+                <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#terminologia">15.1. Terminología</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#como-se-forman">15.2. Cómo se forman</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#la-desilicificacion-paso-a-paso">15.2.1. La desilicificación paso a paso</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#la-vegetacion-frena-la-desilicificacion">15.2.2. La vegetación frena la desilicificación</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#enriquecimiento-relativo-y-absoluto">15.2.3. Enriquecimiento relativo y absoluto</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#el-perfil">15.3. El perfil</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#el-hierro-en-la-construccion-del-perfil">15.4. El hierro en la construcción del perfil</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#del-relieve-a-la-inversion-del-relieve">15.4.1. Del relieve a la inversión del relieve</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#hierro-o-aluminio">15.5. ¿Hierro o aluminio?</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#actividad-del-agua-goethita-hematita-y-sustitucion-de-al">15.5.1. Actividad del agua, goethita, hematita y sustitución de Al</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#cronologia-fechar-la-meteorizacion">15.6. Cronología: fechar la meteorización</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#cuanto-tarda-en-formarse">15.6.1. Cuánto tarda en formarse</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#lateritas-de-niquel">15.7. Lateritas de níquel</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#cerro-matoso">15.7.1. Cerro Matoso</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#propiedades-de-los-suelos-lateriticos">15.8. Propiedades de los suelos lateríticos</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#lateritas-del-valle-de-aburra">15.9. Lateritas del Valle de Aburrá</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#valor-paleoambiental-y-sus-limites">15.10. Valor paleoambiental y sus límites</a></li>
+</ul>
+            </nav>
+        </div>
+    </div>
+</div>
+
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <section class="tex2jax_ignore mathjax_ignore" id="suelos-lateriticos">
+<h1><span class="section-number">15. </span>Suelos lateríticos<a class="headerlink" href="#suelos-lateriticos" title="Link to this heading">#</a></h1>
+<p>Las lateritas son los productos más evolucionados de la meteorización y algunos de los materiales más antiguos expuestos en los continentes. Forman suelos, corazas que sostienen mesetas y yacimientos de Al, Fe, Ni, Co, Mn, Au y elementos de tierras raras.</p>
+<p>Este capítulo precisa la terminología, explica la desilicificación y la redistribución del hierro, describe el perfil, separa los controles del Fe y el Al, discute cómo se fechan y cuánto tardan, y cierra con los depósitos de níquel y las implicaciones geotécnicas.</p>
+<section id="terminologia">
+<h2><span class="section-number">15.1. </span>Terminología<a class="headerlink" href="#terminologia" title="Link to this heading">#</a></h2>
+<p>El término <strong>laterita</strong> se ha usado para cosas tan distintas que conviene precisar.</p>
+<div class="pst-scrollable-table-container"><table class="table" id="tab-terminos-laterita">
+<caption><span class="caption-number">Tabla 15.1 </span><span class="caption-text">Vocabulario de los materiales ferralíticos</span><a class="headerlink" href="#tab-terminos-laterita" title="Link to this table">#</a></caption>
+<thead>
+<tr class="row-odd"><th class="head"><p>Término</p></th>
+<th class="head"><p>Definición</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Laterita (sentido geoquímico)</p></td>
+<td><p>Producto de meteorización intensa enriquecido en Fe y Al respecto a la roca: goethita, hematita, hidróxidos de Al, caolinita y cuarzo residual</p></td>
+</tr>
+<tr class="row-odd"><td><p>Plintita</p></td>
+<td><p>Material rico en Fe, pobre en humus, que endurece irreversiblemente con ciclos de humectación y secado</p></td>
+</tr>
+<tr class="row-even"><td><p>Petroplintita, ferricreta, coraza (<em>cuirasse</em>; <em>canga</em> sobre formaciones de hierro bandeado)</p></td>
+<td><p>Material ya endurecido</p></td>
+</tr>
+<tr class="row-odd"><td><p>Bauxita</p></td>
+<td><p>Residuo dominado por gibbsita, boehmita o diásporo</p></td>
+</tr>
+<tr class="row-even"><td><p>Latosol, Oxisol, Ferralsol</p></td>
+<td><p>Categorías de suelo; no implican coraza</p></td>
+</tr>
+<tr class="row-odd"><td><p><em>Stone line</em></p></td>
+<td><p>Nivel de gravas, nódulos o cuarzo entre el suelo superficial y el saprolito</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>La definición química más citada es la de <span class="bibtex-citation" id="id1">Schellmann [<a class="reference internal" href="referencias.html#id124" title="W. Schellmann. Considerations on the definition and classification of laterites. In Proceedings of the International Seminar on Lateritisation Processes, Trivandrum, 1–10. Rotterdam, 1981. Balkema.">1981</a>]</span>: las lateritas son productos de meteorización subaérea intensa en los que el contenido de Fe o Al es mayor, y el de Si menor, que en la roca parental simplemente caolinizada. Fijar el límite respecto a la roca caolinizada, y no respecto a la roca fresca, evita llamar laterita a cualquier saprolito rojo. En geotecnia se emplea además para suelos residuales muy meteorizados, pobres en sílice, con concentración de sesquióxidos y algún grado de cementación <span class="bibtex-citation" id="id2">[<a class="reference internal" href="referencias.html#id111" title="Edier Aristizábal, Yamile Valencia, Alexander Guerra, Marcela Vélez, and Oscar Echeverri. Caracterización geotécnica de perfiles de meteorización desarrollados sobre rocas ígneas en ambientes tropicales. Boletín de Ciencias de la Tierra, pages 47–60, 2011.">Aristizábal <em>et al.</em>, 2011</a>, <a class="reference internal" href="referencias.html#id120" title="G. E. Blight, editor. Mechanics of residual soils. Balkema, Rotterdam, 1997.">Blight, 1997</a>]</span>. Los <strong>sesquióxidos</strong> agrupan óxidos, oxihidróxidos e hidróxidos de Fe y Al (y, por extensión en este uso, de Mn), que condicionan el color, las propiedades físicas y químicas y la clasificación del suelo.</p>
+</section>
+<section id="como-se-forman">
+<h2><span class="section-number">15.2. </span>Cómo se forman<a class="headerlink" href="#como-se-forman" title="Link to this heading">#</a></h2>
+<p>La <strong>ferralitización</strong> combina hidrólisis intensa, <strong>desilicificación</strong> y acumulación residual durante 10⁵ a 10⁷ años. Exige calor, excedente de agua, drenaje al menos estacional y una superficie que se erosione más despacio de lo que avanza la meteorización.</p>
+<p>El balance de agua es el motor. Cada litro que atraviesa el perfil exporta unos pocos miligramos de sílice, de modo que disolver los silicatos de varios metros de roca requiere el paso acumulado de una columna de agua enorme. Con una infiltración de centenares de milímetros al año, eso significa tiempos de cientos de miles a millones de años. Esta aritmética explica que las lateritas maduras se asocien a superficies antiguas y que el clima actual de un sitio no baste para predecir su presencia.</p>
+<section id="la-desilicificacion-paso-a-paso">
+<h3><span class="section-number">15.2.1. </span>La desilicificación paso a paso<a class="headerlink" href="#la-desilicificacion-paso-a-paso" title="Link to this heading">#</a></h3>
+<div class="math notranslate nohighlight">
+\[\mathrm{2\,KAlSi_3O_8 + 2H^+ + 9H_2O \rightarrow Al_2Si_2O_5(OH)_4 + 2K^+ + 4H_4SiO_4}\]</div>
+<div class="math notranslate nohighlight">
+\[\mathrm{Al_2Si_2O_5(OH)_4 + 5H_2O \rightarrow 2\,Al(OH)_3 + 2\,H_4SiO_4}\]</div>
+<p>La segunda reacción solo avanza si la actividad de H₄SiO₄ permanece por debajo del equilibrio caolinita–gibbsita, del orden de 10⁻⁵ a 10⁻⁴ mol/L a 25 °C según las constantes adoptadas. Por eso la gibbsita abunda en posiciones muy bien drenadas y la caolinita donde el agua se demora.</p>
+<p>El paso de caolinita a gibbsita reduce además el volumen sólido y crea porosidad, lo que favorece el drenaje y refuerza la propia desilicificación. La reacción inversa (resilicificación) ocurre cuando agua rica en sílice invade material gibbsítico, por ascenso del nivel freático o aporte lateral, y genera caolinita secundaria dentro de bauxitas y corazas.</p>
+</section>
+<section id="la-vegetacion-frena-la-desilicificacion">
+<h3><span class="section-number">15.2.2. </span>La vegetación frena la desilicificación<a class="headerlink" href="#la-vegetacion-frena-la-desilicificacion" title="Link to this heading">#</a></h3>
+<p>La geoquímica inorgánica no basta. En la Amazonia central, la caolinita se mantiene en los horizontes superiores, por encima de materiales gibbsíticos, porque la selva recicla sílice: las raíces la extraen en profundidad y la hojarasca la devuelve a la superficie, donde alimenta la resilicificación <span class="bibtex-citation" id="id3">[<a class="reference internal" href="referencias.html#id96" title="Y. Lucas, F. J. Luizão, A. Chauvel, J. Rouiller, and D. Nahon. The relation between biological activity of the rain forest and mineral composition of soils. Science, 260:521–523, 1993. doi:10.1126/science.260.5107.521.">Lucas <em>et al.</em>, 1993</a>]</span>. Es un ejemplo de cómo la biota invierte el gradiente que predeciría un lavado descendente.</p>
+<p>La sílice biológica circula en forma de fitolitos, mucho más solubles que el cuarzo. El flujo anual que las plantas devuelven al suelo puede ser comparable o superior al que exporta el drenaje, de modo que la deforestación interrumpe el reciclaje y puede alterar el equilibrio mineral en la parte superior del perfil a escala de siglos.</p>
+</section>
+<section id="enriquecimiento-relativo-y-absoluto">
+<h3><span class="section-number">15.2.3. </span>Enriquecimiento relativo y absoluto<a class="headerlink" href="#enriquecimiento-relativo-y-absoluto" title="Link to this heading">#</a></h3>
+<p>El enriquecimiento en Fe o Al tiene dos componentes: <strong>relativo</strong>, porque otros elementos salen, y <strong>absoluto</strong>, porque Fe o Al llegan desde otra parte del perfil o de la ladera. Se separan con el factor τ respecto a un elemento inmóvil (<a class="reference internal" href="10_indices.html"><span class="doc">capítulo 10</span></a>): τ_Fe ≈ 0 indica acumulación puramente residual; τ_Fe &gt; 0, importación. Cabe esperar τ_Fe positivo en zonas de acumulación (moteados densos, corazas de pie de ladera) y negativo en las zonas pálidas.</p>
+<p>Como ejemplo, una coraza con el doble de Fe₂O₃ que el saprolito puede haberse formado sin importar un solo átomo de Fe si la masa total se redujo a la mitad. Solo si la concentración crece más que la del Zr hay aporte externo. La distinción decide dónde buscar la fuente: en el mismo perfil, en unidades desaparecidas por erosión o en la ladera situada encima.</p>
+</section>
+</section>
+<section id="el-perfil">
+<h2><span class="section-number">15.3. </span>El perfil<a class="headerlink" href="#el-perfil" title="Link to this heading">#</a></h2>
+<figure class="align-default" id="fig-laterita">
+<a class="reference internal image-reference" href="_images/perfil_laterita.png"><img alt="_images/perfil_laterita.png" src="_images/perfil_laterita.png" style="width: 98%;" />
+</a>
+<figcaption>
+<p><span class="caption-number">Figura 15.1 </span><span class="caption-text">Perfil laterítico completo. La coraza puede faltar o haber sido exhumada.</span><a class="headerlink" href="#fig-laterita" title="Link to this image">#</a></p>
+</figcaption>
+</figure>
+<div class="pst-scrollable-table-container"><table class="table" id="tab-unidades-laterita">
+<caption><span class="caption-number">Tabla 15.2 </span><span class="caption-text">Unidades del perfil de abajo hacia arriba</span><a class="headerlink" href="#tab-unidades-laterita" title="Link to this table">#</a></caption>
+<thead>
+<tr class="row-odd"><th class="head"><p>Unidad</p></th>
+<th class="head"><p>Rasgos</p></th>
+<th class="head"><p>Proceso dominante</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Saprock</p></td>
+<td><p>Alteración en bordes de grano y fracturas</p></td>
+<td><p>Oxidación e hidrólisis incipiente</p></td>
+</tr>
+<tr class="row-odd"><td><p>Saprolito (grueso y fino)</p></td>
+<td><p>Fábrica conservada, caolinita, pseudomorfos</p></td>
+<td><p>Hidrólisis casi isovolumétrica</p></td>
+</tr>
+<tr class="row-even"><td><p>Zona pálida</p></td>
+<td><p>Blanca a gris, pobre en Fe</p></td>
+<td><p>Reducción y exportación de Fe</p></td>
+</tr>
+<tr class="row-odd"><td><p>Zona moteada</p></td>
+<td><p>Manchas y concentraciones rojas y ocres</p></td>
+<td><p>Redistribución redox</p></td>
+</tr>
+<tr class="row-even"><td><p>Coraza nodular, vermiforme o pisolítica</p></td>
+<td><p>Cementación por hematita y goethita</p></td>
+<td><p>Acumulación, deshidratación, disolución y reprecipitación</p></td>
+</tr>
+<tr class="row-odd"><td><p>Cobertura móvil</p></td>
+<td><p>Nódulos sueltos, suelo arcilloso, a veces <em>stone line</em></p></td>
+<td><p>Degradación de la coraza, bioturbación, lavado y reptación en ladera</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>La coraza no es un estado final inmóvil. En su base puede seguir avanzando sobre la zona moteada mientras en el techo se desmantela: los óxidos se disuelven bajo la influencia de la materia orgánica, la hematita se rehidrata a goethita y se liberan nódulos que alimentan la cobertura.</p>
+</section>
+<section id="el-hierro-en-la-construccion-del-perfil">
+<h2><span class="section-number">15.4. </span>El hierro en la construcción del perfil<a class="headerlink" href="#el-hierro-en-la-construccion-del-perfil" title="Link to this heading">#</a></h2>
+<figure class="align-default" id="fig-fe-freatico">
+<a class="reference internal image-reference" href="_images/fe_freatico.png"><img alt="_images/fe_freatico.png" src="_images/fe_freatico.png" style="width: 98%;" />
+</a>
+<figcaption>
+<p><span class="caption-number">Figura 15.2 </span><span class="caption-text">Movilización y fijación del hierro en la franja de fluctuación del nivel freático. Esquema.</span><a class="headerlink" href="#fig-fe-freatico" title="Link to this image">#</a></p>
+</figcaption>
+</figure>
+<p>En la estación húmeda el nivel freático sube, los microorganismos consumen el O₂ y reducen el Fe³⁺ a Fe²⁺, que migra; en la seca el aire regresa y el Fe precipita:</p>
+<div class="math notranslate nohighlight">
+\[\mathrm{4\,Fe^{2+} + O_2 + 6H_2O \rightarrow 4\,FeOOH + 8H^+}\]</div>
+<p>La oxidación <strong>libera protones</strong>, que atacan la caolinita vecina: el ciclo redox es a la vez un motor de meteorización ácida, proceso conocido como <strong>ferrólisis</strong>. Repetido miles de veces produce la zona pálida, la moteada y las concentraciones nodulares.</p>
+<p>En la alta Amazonia, a lo largo de una catena desarrollada sobre sedimentos terciarios, el hierro se exporta lateralmente con las aguas altas por flujo subsuperficial y escorrentía y se fija durante la recesión, acumulándose como plintita nodular; la hematita disminuye pendiente abajo y la goethita varía poco <span class="bibtex-citation" id="id4">[<a class="reference internal" href="referencias.html#id94" title="E. Fritsch, A. J. Herbillon, N. R. Do Nascimento, M. Grimaldi, and A. J. Melfi. From plinthic acrisols to plinthosols and gleysols: iron and groundwater dynamics in the tertiary sediments of the upper Amazon basin. European Journal of Soil Science, 58:989–1006, 2006. doi:10.1111/j.1365-2389.2006.00877.x.">Fritsch <em>et al.</em>, 2006</a>]</span>. En la selva del sur de Camerún, las ferricretas de pie de ladera se forman por acumulación in situ de goethita alumínica y hematita justo por encima del nivel freático medio <span class="bibtex-citation" id="id5">[<a class="reference internal" href="referencias.html#id95" title="E. Temgoua, D. Bitom, H.-R. Pfeifer, and Y. Lucas. Toeslope ferricretes in the tropical rainforest of southern Cameroon: internal properties, mechanisms and conditions of genesis. Journal of African Earth Sciences, 197:104739, 2023. doi:10.1016/j.jafrearsci.2022.104739.">Temgoua <em>et al.</em>, 2023</a>]</span>. Ambos casos muestran que una coraza puede originarse <strong>lejos de las cimas</strong> y en la actualidad.</p>
+<figure class="align-default" id="fig-cebolla">
+<a class="reference internal image-reference" href="_images/lat_cebolla.jpg"><img alt="_images/lat_cebolla.jpg" src="_images/lat_cebolla.jpg" style="width: 75%;" />
+</a>
+<figcaption>
+<p><span class="caption-number">Figura 15.3 </span><span class="caption-text">Meteorización en capas concéntricas (de cebolla) conservada en una laterita: las bandas heredan la geometría de un bloque original. Fotografía de N. Chadwick, <a class="reference external" href="https://commons.wikimedia.org/wiki/File:Onion_skin_weathering_in_a_laterite_-_geograph.org.uk_-_7097666.jpg">Wikimedia Commons</a>, licencia CC BY-SA 2.0.</span><a class="headerlink" href="#fig-cebolla" title="Link to this image">#</a></p>
+</figcaption>
+</figure>
+<section id="del-relieve-a-la-inversion-del-relieve">
+<h3><span class="section-number">15.4.1. </span>Del relieve a la inversión del relieve<a class="headerlink" href="#del-relieve-a-la-inversion-del-relieve" title="Link to this heading">#</a></h3>
+<p>Si la erosión o el descenso del nivel de base exponen la plintita, esta se seca y endurece. Una coraza formada en una depresión resiste luego más que las laderas vecinas y puede terminar coronando mesetas (<strong>inversión del relieve</strong>). Las superficies escalonadas con corazas de distinta edad son por ello marcadores geomorfológicos de antiguos niveles de base.</p>
+<p>La secuencia tiene implicaciones para la cartografía: una coraza en una cima actual puede registrar un antiguo fondo de valle, y los clastos ferruginosos en depósitos de vertiente aguas abajo indican su desmantelamiento. Para reconstruir la historia se combinan la morfología escalonada, la petrografía de los óxidos y las edades de las distintas generaciones.</p>
+</section>
+</section>
+<section id="hierro-o-aluminio">
+<h2><span class="section-number">15.5. </span>¿Hierro o aluminio?<a class="headerlink" href="#hierro-o-aluminio" title="Link to this heading">#</a></h2>
+<div class="pst-scrollable-table-container"><table class="table" id="tab-fe-al">
+<caption><span class="caption-number">Tabla 15.3 </span><span class="caption-text">Factores que separan ferricretas de bauxitas</span><a class="headerlink" href="#tab-fe-al" title="Link to this table">#</a></caption>
+<thead>
+<tr class="row-odd"><th class="head"><p>Factor</p></th>
+<th class="head"><p>Favorece acumulación de Fe</p></th>
+<th class="head"><p>Favorece acumulación de Al</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Material parental</p></td>
+<td><p>Rocas máficas y ultramáficas, hierro bandeado</p></td>
+<td><p>Rocas aluminosas pobres en Fe y cuarzo</p></td>
+</tr>
+<tr class="row-odd"><td><p>Drenaje</p></td>
+<td><p>Nivel freático fluctuante</p></td>
+<td><p>Drenaje vertical rápido y permanente</p></td>
+</tr>
+<tr class="row-even"><td><p>Redox</p></td>
+<td><p>Ciclos que movilizan y reconcentran Fe</p></td>
+<td><p>Reducción que exporta Fe y deja Al</p></td>
+</tr>
+<tr class="row-odd"><td><p>Ligandos orgánicos</p></td>
+<td><p></p></td>
+<td><p>Complejan y redistribuyen Al y Fe</p></td>
+</tr>
+<tr class="row-even"><td><p>Clima</p></td>
+<td><p>Estación seca marcada</p></td>
+<td><p>Lluvia abundante y regular</p></td>
+</tr>
+<tr class="row-odd"><td><p>Sílice en solución</p></td>
+<td><p></p></td>
+<td><p>Muy baja, condición para gibbsita</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>En condiciones oxidantes y pH de 4,5 a 8, Fe³⁺ y Al son muy poco solubles (<a class="reference internal" href="05_meteorizacion_quimica.html#fig-solubilidad"><span class="std std-numref">Figura 5.1</span></a>); separarlos requiere reducción, que moviliza solo el Fe, o complejación y acidez.</p>
+<section id="actividad-del-agua-goethita-hematita-y-sustitucion-de-al">
+<h3><span class="section-number">15.5.1. </span>Actividad del agua, goethita, hematita y sustitución de Al<a class="headerlink" href="#actividad-del-agua-goethita-hematita-y-sustitucion-de-al" title="Link to this heading">#</a></h3>
+<p>La distribución de goethita, hematita y caolinita no depende solo de la composición global. La actividad del agua, la actividad de la sílice y el tamaño de los poros controlan qué fase es estable y cuánto aluminio sustituye al hierro en sus estructuras; al disminuir la actividad del agua las fases hidratadas ceden ante las deshidratadas, proceso ligado a la formación de concreciones y nódulos <span class="bibtex-citation" id="id6">[<a class="reference internal" href="referencias.html#id80" title="Y. Tardy and D. Nahon. Geochemistry of laterites, stability of al-goethite, al-hematite, and fe3+-kaolinite in bauxites and ferricretes; an approach to the mechanism of concretion formation. American Journal of Science, 285(10):865–903, 1985. URL: http://dx.doi.org/10.2475/ajs.285.10.865, doi:10.2475/ajs.285.10.865.">Tardy and Nahon, 1985</a>]</span>.</p>
+<div class="math notranslate nohighlight">
+\[\mathrm{2\,\alpha\text{-}FeOOH \rightleftharpoons \alpha\text{-}Fe_2O_3 + H_2O}\]</div>
+<p>En poros muy finos el agua capilar tiene actividad menor que 1, lo que desplaza este equilibrio hacia la hematita aun en climas húmedos.</p>
+<p>Las consecuencias se observan en el perfil: dominio de goethita en la zona moteada profunda y en la cobertura rehidratada, y de hematita en el interior de nódulos y corazas. La sustitución de Al modifica la solubilidad de los óxidos y su respuesta a las extracciones, por lo que debe considerarse al interpretar el Fe extraíble con ditionito.</p>
+</section>
+</section>
+<section id="cronologia-fechar-la-meteorizacion">
+<h2><span class="section-number">15.6. </span>Cronología: fechar la meteorización<a class="headerlink" href="#cronologia-fechar-la-meteorizacion" title="Link to this heading">#</a></h2>
+<p>La edad de una laterita no tiene relación necesaria con la de su roca. Se fecha con minerales <strong>neoformados</strong>.</p>
+<div class="pst-scrollable-table-container"><table class="table" id="tab-geocronologia">
+<caption><span class="caption-number">Tabla 15.4 </span><span class="caption-text">Geocronómetros del regolito</span><a class="headerlink" href="#tab-geocronologia" title="Link to this table">#</a></caption>
+<thead>
+<tr class="row-odd"><th class="head"><p>Método</p></th>
+<th class="head"><p>Mineral</p></th>
+<th class="head"><p>Qué fecha</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>K–Ar y ⁴⁰Ar/³⁹Ar</p></td>
+<td><p>Óxidos de Mn potásicos (criptomelana, holandita), alunita, jarosita</p></td>
+<td><p>Precipitación del mineral supergénico</p></td>
+</tr>
+<tr class="row-odd"><td><p>(U–Th)/He</p></td>
+<td><p>Goethita, hematita</p></td>
+<td><p>Cristalización o recristalización de óxidos</p></td>
+</tr>
+<tr class="row-even"><td><p>Resonancia paramagnética electrónica (RPE)</p></td>
+<td><p>Caolinita</p></td>
+<td><p>Acumulación de defectos por radiación desde su formación</p></td>
+</tr>
+<tr class="row-odd"><td><p>Paleomagnetismo</p></td>
+<td><p>Hematita, goethita</p></td>
+<td><p>Intervalo de adquisición de la remanencia</p></td>
+</tr>
+<tr class="row-even"><td><p>Nucleidos cosmogénicos</p></td>
+<td><p>Cuarzo, hematita</p></td>
+<td><p>Exposición y erosión de la superficie</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>En la región de Carajás, los óxidos de Mn supergénicos registran meteorización desde antes de 72 ± 6 Ma <span class="bibtex-citation" id="id7">[<a class="reference internal" href="referencias.html#id99" title="P. M. Vasconcelos, P. R. Renne, G. H. Brimhall, and T. A. Becker. Direct dating of weathering phenomena by Ar-Ar and K-Ar analysis of supergene K-Mn oxides. Geochimica et Cosmochimica Acta, 58:1635–1665, 1994. doi:10.1016/0016-7037(94)90565-7.">Vasconcelos <em>et al.</em>, 1994</a>]</span>. En un perfil sobre sedimentos de la Formación Alter do Chão en Manaos, <span class="bibtex-citation" id="id8">Ansart <em>et al.</em> [<a class="reference internal" href="referencias.html#id100" title="C. Ansart, D. Guinoiseau, C. Quantin, D. Calmels, C. Gautheron, P. Agrinier, and others. Lateritic Cenozoic paleoenvironmental and paleoclimatic conditions in the Central Amazon basin, Brazil, inferred from mineralogy, geochemistry and geochronology. Palaeogeography, Palaeoclimatology, Palaeoecology, 662:112674, 2025. doi:10.1016/j.palaeo.2024.112674.">2025</a>]</span> distinguen tres episodios: uno oligoceno, de más de 10 Ma de duración, que formó caolinita bien ordenada en condiciones de buen drenaje; una coraza ferruginosa hacia el Mioceno medio (16 ± 3 Ma), atribuida a migración lateral de Fe y precipitación en el frente oxidante de un nivel freático oscilante; y, hacia 10 Ma, el reemplazo de la caolinita superior por otra de menor cristalinidad. Un perfil es, por tanto, un <strong>palimpsesto</strong>: cada parte puede tener una edad y un ambiente diferentes.</p>
+<section id="cuanto-tarda-en-formarse">
+<h3><span class="section-number">15.6.1. </span>Cuánto tarda en formarse<a class="headerlink" href="#cuanto-tarda-en-formarse" title="Link to this heading">#</a></h3>
+<p><span class="bibtex-citation" id="id9">Nahon [<a class="reference internal" href="referencias.html#id82" title="Daniel Nahon. Altérations dans la zone tropicale. signification à travers les mécanismes anciens et/ou encore actuels. Comptes Rendus. Géoscience, 335(16):1109–1119, 2003. URL: http://dx.doi.org/10.1016/j.crte.2003.10.008, doi:10.1016/j.crte.2003.10.008.">2003</a>]</span> recoge tasas de formación de mantos lateríticos de 4 a 40 m por millón de años y estima que 20 m requieren del orden de 500 000 años; muchas cubiertas acumulan de medio millón a varios millones de años, y el frente basal puede avanzar cerca del doble de rápido que la erosión superficial.</p>
+<figure class="align-default" id="fig-tiempo">
+<a class="reference internal image-reference" href="_images/tiempo_laterita.png"><img alt="_images/tiempo_laterita.png" src="_images/tiempo_laterita.png" style="width: 75%;" />
+</a>
+<figcaption>
+<p><span class="caption-number">Figura 15.4 </span><span class="caption-text">Tiempo mínimo para formar un espesor dado con las tasas de avance citadas por <span class="bibtex-citation" id="id10">Nahon [<a class="reference internal" href="referencias.html#id82" title="Daniel Nahon. Altérations dans la zone tropicale. signification à travers les mécanismes anciens et/ou encore actuels. Comptes Rendus. Géoscience, 335(16):1109–1119, 2003. URL: http://dx.doi.org/10.1016/j.crte.2003.10.008, doi:10.1016/j.crte.2003.10.008.">2003</a>]</span>, suponiendo tasa constante y sin erosión.</span><a class="headerlink" href="#fig-tiempo" title="Link to this image">#</a></p>
+</figcaption>
+</figure>
+<p>Las tasas suponen continuidad, pero la formación real es episódica, con pausas climáticas y truncamientos. Comparadas con tasas de erosión de paisajes tectónicamente activos, de 0,1 a más de 1 mm por año, las velocidades de avance del frente lateríticas, del orden de 0,004 a 0,04 mm por año, muestran por qué los mantos gruesos no sobreviven en frentes orogénicos.</p>
+</section>
+</section>
+<section id="lateritas-de-niquel">
+<h2><span class="section-number">15.7. </span>Lateritas de níquel<a class="headerlink" href="#lateritas-de-niquel" title="Link to this heading">#</a></h2>
+<p>Sobre peridotitas y serpentinitas la ferralitización produce los principales recursos de níquel de origen supergénico. El Ni, disperso en el olivino en pocas décimas por ciento, se libera al disolverse el mineral, se incorpora a la goethita o desciende y se fija en silicatos secundarios, donde sustituye al Mg <span class="bibtex-citation" id="id11">[<a class="reference internal" href="referencias.html#id97" title="C. R. M. Butt and D. Cluzel. Nickel laterite ore deposits: weathered serpentinites. Elements, 9:123–128, 2013. doi:10.2113/gselements.9.2.123.">Butt and Cluzel, 2013</a>]</span>.</p>
+<div class="pst-scrollable-table-container"><table class="table" id="tab-ni">
+<caption><span class="caption-number">Tabla 15.5 </span><span class="caption-text">Tipos de depósito de laterita niquelífera</span><a class="headerlink" href="#tab-ni" title="Link to this table">#</a></caption>
+<thead>
+<tr class="row-odd"><th class="head"><p>Tipo</p></th>
+<th class="head"><p>Mena principal</p></th>
+<th class="head"><p>Condiciones favorables</p></th>
+<th class="head"><p>Ley típica de Ni</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Óxido (limonítico)</p></td>
+<td><p>Goethita con Ni (± óxidos de Mn con Co)</p></td>
+<td><p>Perfil muy lixiviado</p></td>
+<td><p>~1–1,6 %</p></td>
+</tr>
+<tr class="row-odd"><td><p>Silicato hidratado de Mg (saprolítico, «garnierita»)</p></td>
+<td><p>Serpentina, talco y clorita niquelíferos</p></td>
+<td><p>Levantamiento tectónico, nivel freático profundo, fracturas abiertas</p></td>
+<td><p>~1,8–2,5 %</p></td>
+</tr>
+<tr class="row-even"><td><p>Arcilla</p></td>
+<td><p>Esmectitas niquelíferas (nontronita)</p></td>
+<td><p>Drenaje restringido</p></td>
+<td><p>~1–1,5 %</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Clasificación según <span class="bibtex-citation" id="id12">Butt and Cluzel [<a class="reference internal" href="referencias.html#id97" title="C. R. M. Butt and D. Cluzel. Nickel laterite ore deposits: weathered serpentinites. Elements, 9:123–128, 2013. doi:10.2113/gselements.9.2.123.">2013</a>]</span>; los intervalos de ley son orientativos.</p>
+<p>El <strong>enriquecimiento supergénico</strong> del tipo silicatado exige que el Ni disuelto en la limonita encuentre abajo un medio de pH más alto y rico en Mg y Si. Por ello el control tectónico es decisivo: un levantamiento moderado baja el nivel freático, abre las fracturas y permite que el frente descienda.</p>
+<figure class="align-default" id="fig-sulawesi">
+<a class="reference internal image-reference" href="_images/lat_sulawesi.jpg"><img alt="_images/lat_sulawesi.jpg" src="_images/lat_sulawesi.jpg" style="width: 75%;" />
+</a>
+<figcaption>
+<p><span class="caption-number">Figura 15.5 </span><span class="caption-text">Corte de un perfil niquelífero con las capas de limonita, saprolito y roca, Indonesia. Fotografía de U. R. Irfan, I. Alimuddin e I. B. Pasalli, <a class="reference external" href="https://commons.wikimedia.org/wiki/File:Laterite-profile-at-observation-station-11.jpg">Wikimedia Commons</a>, licencia CC BY 3.0.</span><a class="headerlink" href="#fig-sulawesi" title="Link to this image">#</a></p>
+</figcaption>
+</figure>
+<figure class="align-default" id="fig-schellmann">
+<a class="reference internal image-reference" href="_images/lat_quimica.jpg"><img alt="_images/lat_quimica.jpg" src="_images/lat_quimica.jpg" style="width: 60%;" />
+</a>
+<figcaption>
+<p><span class="caption-number">Figura 15.6 </span><span class="caption-text">Variación química con la profundidad en una laterita sobre serpentinita de Kalimantan, Indonesia: el MgO y la SiO₂ disminuyen hacia arriba mientras el Fe₂O₃ domina la parte superior; la sílice vuelve a aumentar cerca de la superficie. Figura de Schellat, <a class="reference external" href="https://commons.wikimedia.org/wiki/File:Chemical_laterite_profile_005.jpg">Wikimedia Commons</a>, licencia CC BY-SA 3.0.</span><a class="headerlink" href="#fig-schellmann" title="Link to this image">#</a></p>
+</figcaption>
+</figure>
+<section id="cerro-matoso">
+<h3><span class="section-number">15.7.1. </span>Cerro Matoso<a class="headerlink" href="#cerro-matoso" title="Link to this heading">#</a></h3>
+<p>El depósito colombiano de Cerro Matoso, en Montelíbano (Córdoba), desarrollado sobre peridotita, es un ejemplo de referencia cuya mineralogía y geoquímica describen <span class="bibtex-citation" id="id13">Gleeson <em>et al.</em> [<a class="reference internal" href="referencias.html#id98" title="S. A. Gleeson, R. J. Herrington, J. Durango, C. A. Velásquez, and G. Koll. The mineralogy and geochemistry of the Cerro Matoso Ni laterite deposit, Montelíbano, Colombia. Economic Geology, 99:1197–1213, 2004. doi:10.2113/gsecongeo.99.6.1197.">2004</a>]</span>. Domina la mena de tipo silicato hidratado de Mg, con sectores que tienen características de tipo óxido: un mismo depósito puede pertenecer a más de una categoría según la parte del perfil.</p>
+<p>La lectura de un yacimiento de este tipo aplica todo lo anterior: protolito ultramáfico, pérdida masiva de Mg y Si, concentración residual de Fe, redistribución descendente de Ni y control de las fracturas sobre la geometría de la mena. La variabilidad lateral a pocas decenas de metros obliga a una malla de perforación densa.</p>
+</section>
+</section>
+<section id="propiedades-de-los-suelos-lateriticos">
+<h2><span class="section-number">15.8. </span>Propiedades de los suelos lateríticos<a class="headerlink" href="#propiedades-de-los-suelos-lateriticos" title="Link to this heading">#</a></h2>
+<p>Los Ferralsols y materiales afines tienen agregados muy estables cementados por óxidos, alta porosidad en dos escalas (macroporos entre agregados y microporos dentro de ellos), permeabilidad elevada pese a su contenido de arcilla, baja CIC, pH ácido y fuerte fijación de fosfato.</p>
+<div class="pst-scrollable-table-container"><table class="table" id="tab-geotecnia-laterita">
+<caption><span class="caption-number">Tabla 15.6 </span><span class="caption-text">Implicaciones geotécnicas</span><a class="headerlink" href="#tab-geotecnia-laterita" title="Link to this table">#</a></caption>
+<thead>
+<tr class="row-odd"><th class="head"><p>Rasgo</p></th>
+<th class="head"><p>Implicación</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Agregados cementados</p></td>
+<td><p>La remoldeación cambia granulometría y límites; el resultado depende de la energía de preparación</p></td>
+</tr>
+<tr class="row-odd"><td><p>Endurecimiento al secar</p></td>
+<td><p>Cortes y explanaciones cambian de comportamiento con la exposición</p></td>
+</tr>
+<tr class="row-even"><td><p>Doble porosidad</p></td>
+<td><p>Curva de retención bimodal; succión relevante en taludes</p></td>
+</tr>
+<tr class="row-odd"><td><p>Coraza sobre material blando</p></td>
+<td><p>Caída de bloques y falla por socavación de la base</p></td>
+</tr>
+<tr class="row-even"><td><p>Contrastes de permeabilidad</p></td>
+<td><p>Niveles colgados de agua en coraza, moteada o saprolito</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<section id="lateritas-del-valle-de-aburra">
+<h2><span class="section-number">15.9. </span>Lateritas del Valle de Aburrá<a class="headerlink" href="#lateritas-del-valle-de-aburra" title="Link to this heading">#</a></h2>
+<p>En el noroccidente y suroriente del valle hay fuerte enriquecimiento en sesquióxidos, con goethita, hematita, hidróxidos de aluminio, caolinita y cuarzo. Algunos materiales granulares o nodulares muestran removilización y reconcentración del hierro y pueden describirse como ferricretas. Entre depósitos de ladera sucesivos hay niveles de nódulos ferruginosos redondeados, interpretados como registro de niveles freáticos fluctuantes en condiciones distintas de las actuales <span class="bibtex-citation" id="id14">[<a class="reference internal" href="referencias.html#id14" title="Edier Aristizábal, Barry Roser, and Shuichiro Yokota. Tropical chemical weathering of hillslope deposits and bedrock source in the Aburrá Valley, northern Colombian Andes. Engineering Geology, 81:389–406, 2005. doi:10.1016/j.enggeo.2005.08.001.">Aristizábal <em>et al.</em>, 2005</a>]</span>. Esas capas introducen contrastes de permeabilidad, marcan antiguas superficies dentro de la ladera y dan una cronología relativa de los depósitos.</p>
+<p>Desde el punto de vista geomorfológico, la presencia de niveles ferruginosos entre depósitos sucesivos indica pausas de estabilidad lo bastante largas para movilizar y reconcentrar hierro. Con los datos disponibles no se les puede asignar edad absoluta, y sería una línea de investigación aplicar (U–Th)/He en óxidos o métodos isotópicos a esos niveles.</p>
+</section>
+<section id="valor-paleoambiental-y-sus-limites">
+<h2><span class="section-number">15.10. </span>Valor paleoambiental y sus límites<a class="headerlink" href="#valor-paleoambiental-y-sus-limites" title="Link to this heading">#</a></h2>
+<p>Lateritas y bauxitas fósiles indican meteorización intensa bajo climas cálidos y húmedos y superficies estables. Su lectura requiere tres cautelas: el <strong>tiempo</strong> puede compensar condiciones menos extremas; una coraza puede formarse por acumulación lateral local y no reflejar un clima regional; y cada generación de minerales debe datarse por separado.</p>
+<p>Los isótopos de oxígeno e hidrógeno de caolinitas y óxidos añaden información sobre el agua en la que se formaron, siempre que se conozca la generación muestreada. La reconstrucción más sólida combina petrografía, mineralogía, geocronología por fases y posición geomorfológica.</p>
+</section>
+</section>
+
+    <script type="text/x-thebe-config">
+    {
+        requestKernel: true,
+        binderOptions: {
+            repo: "binder-examples/jupyter-stacks-datascience",
+            ref: "master",
+        },
+        codeMirrorConfig: {
+            theme: "abcdef",
+            mode: "python"
+        },
+        kernelOptions: {
+            name: "python3",
+            path: "./."
+        },
+        predefinedOutput: true
+    }
+    </script>
+    <script>kernelName = 'python3'</script>
+
+                </article>
+              
+
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+    <a class="left-prev"
+       href="14_volcanicos.html"
+       title="página anterior">
+      <i class="fa-solid fa-angle-left"></i>
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">anterior</p>
+        <p class="prev-next-title"><span class="section-number">14. </span>Meteorización de materiales volcánicos</p>
+      </div>
+    </a>
+    <a class="right-next"
+       href="16_catena.html"
+       title="siguiente página">
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">siguiente</p>
+        <p class="prev-next-title"><span class="section-number">16. </span>La catena de suelos</p>
+      </div>
+      <i class="fa-solid fa-angle-right"></i>
+    </a>
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item"><div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> Contenido
+  </div>
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#terminologia">15.1. Terminología</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#como-se-forman">15.2. Cómo se forman</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#la-desilicificacion-paso-a-paso">15.2.1. La desilicificación paso a paso</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#la-vegetacion-frena-la-desilicificacion">15.2.2. La vegetación frena la desilicificación</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#enriquecimiento-relativo-y-absoluto">15.2.3. Enriquecimiento relativo y absoluto</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#el-perfil">15.3. El perfil</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#el-hierro-en-la-construccion-del-perfil">15.4. El hierro en la construcción del perfil</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#del-relieve-a-la-inversion-del-relieve">15.4.1. Del relieve a la inversión del relieve</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#hierro-o-aluminio">15.5. ¿Hierro o aluminio?</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#actividad-del-agua-goethita-hematita-y-sustitucion-de-al">15.5.1. Actividad del agua, goethita, hematita y sustitución de Al</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#cronologia-fechar-la-meteorizacion">15.6. Cronología: fechar la meteorización</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#cuanto-tarda-en-formarse">15.6.1. Cuánto tarda en formarse</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#lateritas-de-niquel">15.7. Lateritas de níquel</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#cerro-matoso">15.7.1. Cerro Matoso</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#propiedades-de-los-suelos-lateriticos">15.8. Propiedades de los suelos lateríticos</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#lateritas-del-valle-de-aburra">15.9. Lateritas del Valle de Aburrá</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#valor-paleoambiental-y-sus-limites">15.10. Valor paleoambiental y sus límites</a></li>
+</ul>
+  </nav></div>
+
+</div></div>
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+<div class="bd-footer-content__inner container">
+  
+  <div class="footer-item">
+    
+<p class="component-author">
+Por Edier V. Aristizábal G.
+</p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+
+  <p class="copyright">
+    
+      © Copyright 2023.
+      <br/>
+    
+  </p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+</div>
+          </footer>
+        
+
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script defer src="_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb"></script>
+<script defer src="_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb"></script>
+
+  <footer class="bd-footer">
+  </footer>
+  </body>
+</html>

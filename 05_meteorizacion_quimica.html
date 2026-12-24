@@ -1,0 +1,984 @@
+
+<!DOCTYPE html>
+
+
+<html lang="es" data-content_root="./" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>5. Meteorización química &#8212; Meteorización y formación de suelos en ambientes tropicales</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="_static/styles/theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+<link href="_static/styles/pydata-sphinx-theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=03e43079" />
+    <link rel="stylesheet" type="text/css" href="_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
+    <link rel="stylesheet" type="text/css" href="_static/togglebutton.css?v=9c3e77be" />
+    <link rel="stylesheet" type="text/css" href="_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-thebe.css?v=4fa983c6" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=6a604523" />
+    <link rel="stylesheet" type="text/css" href="_static/custom.css?v=b11b0763" />
+  
+  <!-- So that users can add custom icons -->
+  <script defer src="_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb" />
+<link rel="preload" as="script" href="_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb" />
+
+    <script src="_static/documentation_options.js?v=78d55cf8"></script>
+    <script src="_static/doctools.js?v=9a2dae69"></script>
+    <script src="_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="_static/copybutton.js?v=f281be69"></script>
+    <script src="_static/scripts/sphinx-book-theme.js?v=fab101a9"></script>
+    <script>let toggleHintShow = 'Haz clic para mostrar';</script>
+    <script>let toggleHintHide = 'Haz clic para ocultar';</script>
+    <script>let toggleOpenOnPrint = 'true';</script>
+    <script src="_static/togglebutton.js?v=b8b12719"></script>
+    <script src="_static/translations.js?v=d190bf04"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="_static/design-tabs.js?v=fcb327ea"></script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script async="async" src="_static/sphinx-thebe.js?v=c100c467"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script>window.MathJax = {"options": {"processHtmlClass": "tex2jax_process|mathjax_process|math|output_area"}}</script>
+    <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = '05_meteorizacion_quimica';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <link rel="canonical" href="https://edieraristizabal.github.io/SUELOS/05_meteorizacion_quimica.html" />
+    <link rel="index" title="Índice" href="genindex.html" />
+    <link rel="search" title="Búsqueda" href="search.html" />
+    <link rel="next" title="6. Meteorización de los silicatos" href="06_silicatos.html" />
+    <link rel="prev" title="4. La roca y la meteorización física" href="04_meteorizacion_fisica.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="docsearch:language" content="es"/>
+  <meta name="docsearch:version" content="" />
+  
+    
+    <script src="_static/searchtools.js"></script>
+    <script src="_static/language_data.js"></script>
+    <script src="searchindex.js"></script>
+  
+  </head>
+  <body data-default-mode="">
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Saltar al contenido principal</a></div>
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Volver arriba</button>
+  
+  
+  
+  
+  <dialog id="pst-search-dialog">
+    
+<form class="bd-search d-flex align-items-center"
+      action="search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search..."
+         aria-label="Search..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Advertencia de versión"></aside>
+</div>
+
+  
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Navegación del sitio">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Búsqueda" aria-label="Búsqueda" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Búsqueda</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Búsqueda" aria-label="Búsqueda" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Búsqueda</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+    <button class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="En esta página">
+      <span class="fa-solid fa-outdent"></span>
+    </button>
+  
+</div>
+
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+    
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="intro.html">
+  
+  
+  
+  
+  
+    
+    
+      
+    
+    
+    <img src="_static/logo.png" class="logo__image only-light" alt=""/>
+    <img src="_static/logo.png" class="logo__image only-dark pst-js-only" alt=""/>
+  
+  
+    <p class="title logo__title">SUELOS</p>
+  
+</a></div>
+        <div class="sidebar-primary-item">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Búsqueda" aria-label="Búsqueda" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Búsqueda</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button></div>
+        <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
+    <div class="bd-toc-item navbar-nav active">
+        <p aria-level="2" class="caption" role="heading"><span class="caption-text">Parte I: El suelo y su perfil</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="01_suelo_regolito.html">1. Suelo y regolito</a></li>
+<li class="toctree-l1"><a class="reference internal" href="02_pedogenesis.html">2. Pedología y procesos formadores del suelo</a></li>
+<li class="toctree-l1"><a class="reference internal" href="03_perfiles.html">3. El perfil de suelo y de meteorización</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Parte II: Procesos de meteorización</span></p>
+<ul class="current nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="04_meteorizacion_fisica.html">4. La roca y la meteorización física</a></li>
+<li class="toctree-l1 current active"><a class="current reference internal" href="#">5. Meteorización química</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Parte III: Meteorización de minerales</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="06_silicatos.html">6. Meteorización de los silicatos</a></li>
+<li class="toctree-l1"><a class="reference internal" href="07_sulfuros_carbonatos.html">7. Meteorización de sulfuros y carbonatos</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Parte IV: Productos secundarios e índices</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="08_arcillas.html">8. Arcillas secundarias: mineralogía y familias</a></li>
+<li class="toctree-l1"><a class="reference internal" href="09_cic_ph.html">9. Capacidad de intercambio catiónico y pH</a></li>
+<li class="toctree-l1"><a class="reference internal" href="10_indices.html">10. Índices de meteorización química</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Parte V: Litologías y ambientes</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="11_graniticas.html">11. Meteorización de rocas graníticas</a></li>
+<li class="toctree-l1"><a class="reference internal" href="12_basicas.html">12. Meteorización de rocas básicas</a></li>
+<li class="toctree-l1"><a class="reference internal" href="13_dunitas_serpentinitas.html">13. Meteorización de dunitas y serpentinitas</a></li>
+<li class="toctree-l1"><a class="reference internal" href="14_volcanicos.html">14. Meteorización de materiales volcánicos</a></li>
+<li class="toctree-l1"><a class="reference internal" href="15_lateriticos.html">15. Suelos lateríticos</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Parte VI: Paisaje y clima</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="16_catena.html">16. La catena de suelos</a></li>
+<li class="toctree-l1"><a class="reference internal" href="17_paisaje.html">17. Meteorización y evolución del paisaje</a></li>
+<li class="toctree-l1"><a class="reference internal" href="18_clima.html">18. Meteorización de silicatos y regulación del clima</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Referencias</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="referencias.html">Referencias</a></li>
+</ul>
+
+    </div>
+</nav></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+
+<div class="sbt-scroll-pixel-helper"></div>
+
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item"><button class="sidebar-toggle primary-toggle btn btn-sm" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <span class="fa-solid fa-bars"></span>
+</button></div>
+      
+    </div>
+  
+  
+    <div class="header-article-items__end">
+      
+        <div class="header-article-item">
+
+<div class="article-header-buttons">
+
+
+
+
+
+<div class="dropdown dropdown-source-buttons">
+  <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Source repositories">
+    <i class="fab fa-github"></i>
+  </button>
+  <ul class="dropdown-menu">
+      
+      
+      
+      <li><a href="https://github.com/edieraristizabal/SUELOS" target="_blank"
+   class="btn btn-sm btn-source-repository-button dropdown-item"
+   title="Repositorio de origen"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fab fa-github"></i>
+  </span>
+<span class="btn__text-container">Repository</span>
+</a>
+</li>
+      
+      
+      
+      
+      <li><a href="https://github.com/edieraristizabal/SUELOS/issues/new?title=Issue%20on%20page%20%2F05_meteorizacion_quimica.html&body=Your%20issue%20content%20here." target="_blank"
+   class="btn btn-sm btn-source-issues-button dropdown-item"
+   title="Abrir un problema"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-lightbulb"></i>
+  </span>
+<span class="btn__text-container">Open issue</span>
+</a>
+</li>
+      
+  </ul>
+</div>
+
+
+
+
+
+
+<div class="dropdown dropdown-download-buttons">
+  <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Descarga esta pagina">
+    <i class="fas fa-download"></i>
+  </button>
+  <ul class="dropdown-menu">
+      
+      
+      
+      <li><a href="_sources/05_meteorizacion_quimica.md" target="_blank"
+   class="btn btn-sm btn-download-source-button dropdown-item"
+   title="Descargar archivo fuente"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file"></i>
+  </span>
+<span class="btn__text-container">.md</span>
+</a>
+</li>
+      
+      
+      
+      
+      <li>
+<button onclick="window.print()"
+  class="btn btn-sm btn-download-pdf-button dropdown-item"
+  title="Imprimir en PDF"
+  data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file-pdf"></i>
+  </span>
+<span class="btn__text-container">.pdf</span>
+</button>
+</li>
+      
+  </ul>
+</div>
+
+
+
+
+<button onclick="toggleFullScreen()"
+  class="btn btn-sm btn-fullscreen-button pst-navbar-icon"
+  title="Modo de pantalla completa"
+  data-bs-placement="bottom" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-expand"></i>
+  </span>
+
+</button>
+
+
+
+<button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button pst-js-only" aria-label="Tema" data-bs-title="Tema"  data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <i class="theme-switch fa-solid fa-sun                fa-lg" data-mode="light" title="Claro"></i>
+  <i class="theme-switch fa-solid fa-moon               fa-lg" data-mode="dark"  title="Oscuro"></i>
+  <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"  title="Sistema"></i>
+</button>
+
+
+<button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Búsqueda" aria-label="Búsqueda" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+</button>
+<button class="sidebar-toggle secondary-toggle btn btn-sm pst-navbar-icon" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <span class="fa-solid fa-list"></span>
+</button>
+</div></div>
+      
+    </div>
+  
+</div>
+</div>
+              
+              
+
+<div id="jb-print-docs-body" class="onlyprint">
+    <h1>Meteorización química</h1>
+    <!-- Table of contents -->
+    <div id="print-main-content">
+        <div id="jb-print-toc">
+            
+            <div>
+                <h2> Contenido </h2>
+            </div>
+            <nav aria-label="Page">
+                <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#enlaces-agua-y-protones">5.1. Enlaces, agua y protones</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#fuentes-de-acidez">5.1.1. Fuentes de acidez</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#termodinamica-que-reacciones-pueden-ocurrir">5.2. Termodinámica: qué reacciones pueden ocurrir</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#disolucion-congruente-e-incongruente">5.3. Disolución congruente e incongruente</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#disolucion-simple">5.4. Disolución simple</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#hidrolisis">5.5. Hidrólisis</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#secuencia-molecular-en-un-aluminosilicato">5.5.1. Secuencia molecular en un aluminosilicato</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#grado-de-hidrolisis">5.5.2. Grado de hidrólisis</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#hidratacion-y-deshidratacion">5.6. Hidratación y deshidratación</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#oxidacion-y-reduccion">5.7. Oxidación y reducción</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#oxidacion-del-hierro-en-silicatos">5.7.1. Oxidación del hierro en silicatos</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#reduccion-y-papel-de-los-microorganismos">5.7.2. Reducción y papel de los microorganismos</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#ciclos-redox-moteados-y-nodulos">5.7.3. Ciclos redox, moteados y nódulos</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#goethita-o-hematita">5.7.4. ¿Goethita o hematita?</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#el-papel-de-los-organismos">5.8. El papel de los organismos</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#complejacion-y-quelacion">5.9. Complejación y quelación</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#comparacion-de-procesos">5.10. Comparación de procesos</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#cinetica-a-que-velocidad-ocurren">5.11. Cinética: a qué velocidad ocurren</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#leyes-de-velocidad">5.11.1. Leyes de velocidad</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#que-controla-el-paso-lento">5.11.2. Qué controla el paso lento</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#capa-lixiviada-o-disolucion-y-reprecipitacion">5.11.3. ¿Capa lixiviada o disolución y reprecipitación?</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#del-laboratorio-al-campo">5.11.4. Del laboratorio al campo</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#controles-de-la-velocidad">5.12. Controles de la velocidad</a></li>
+</ul>
+            </nav>
+        </div>
+    </div>
+</div>
+
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <section class="tex2jax_ignore mathjax_ignore" id="meteorizacion-quimica">
+<h1><span class="section-number">5. </span>Meteorización química<a class="headerlink" href="#meteorizacion-quimica" title="Link to this heading">#</a></h1>
+<p>La <strong>meteorización química</strong> transforma la composición de los minerales mediante reacciones con agua, oxígeno, dióxido de carbono y compuestos orgánicos. Antes de describir cada reacción conviene entender qué enlaces se rompen y de dónde vienen los reactivos.</p>
+<p>El capítulo sigue el orden lógico del problema: qué enlaces y qué reactivos intervienen, qué reacciones permite la termodinámica, qué tipos de reacción ocurren, quién las facilita y a qué velocidad avanzan.</p>
+<section id="enlaces-agua-y-protones">
+<h2><span class="section-number">5.1. </span>Enlaces, agua y protones<a class="headerlink" href="#enlaces-agua-y-protones" title="Link to this heading">#</a></h2>
+<p>En un <strong>enlace iónico</strong> predomina la atracción electrostática entre cationes y aniones (halita, y en buena medida la unión entre Ca²⁺ y CO₃²⁻ en la calcita). En un <strong>enlace covalente</strong> los átomos comparten electrones de forma direccional; el enlace Si–O tiene un carácter aproximadamente mitad covalente y es muy fuerte. Los puentes de hidrógeno y las fuerzas de van der Waals, mucho más débiles, mantienen unidas las capas de varios filosilicatos.</p>
+<p>La molécula de agua es <strong>polar</strong>: el oxígeno concentra carga negativa parcial y los hidrógenos carga positiva parcial. Por eso puede rodear iones (<strong>solvatación</strong>) y adherirse a superficies minerales, cuyos enlaces rotos exponen oxígenos con carga negativa y cationes con carga positiva. El agua además se disocia, <span class="math notranslate nohighlight">\(\mathrm{H_2O \rightleftharpoons H^+ + OH^-}\)</span>, y el <strong>protón</strong> es el ion <span class="math notranslate nohighlight">\(\mathrm{H^+}\)</span>: un átomo de hidrógeno que ha perdido su único electrón y queda reducido a un núcleo con carga positiva. En agua no existe aislado, sino unido a una molécula de agua como ion hidronio (<span class="math notranslate nohighlight">\(\mathrm{H_3O^+}\)</span>), aunque por brevedad se escribe <span class="math notranslate nohighlight">\(\mathrm{H^+}\)</span>. Es la especie que define la acidez: el pH es <span class="math notranslate nohighlight">\(-\log a_{\mathrm{H^+}}\)</span>, de modo que una solución ácida es una solución con alta actividad de protones. Por su tamaño minúsculo y su carga concentrada, el protón es muy reactivo frente a los oxígenos de la superficie de los minerales, y de ahí viene el llamado ataque protónico (o ácido) a los silicatos.</p>
+<section id="fuentes-de-acidez">
+<h3><span class="section-number">5.1.1. </span>Fuentes de acidez<a class="headerlink" href="#fuentes-de-acidez" title="Link to this heading">#</a></h3>
+<div class="pst-scrollable-table-container"><table class="table" id="tab-protones">
+<caption><span class="caption-number">Tabla 5.1 </span><span class="caption-text">Fuentes de protones en el regolito</span><a class="headerlink" href="#tab-protones" title="Link to this table">#</a></caption>
+<thead>
+<tr class="row-odd"><th class="head"><p>Fuente</p></th>
+<th class="head"><p>Reacción o mecanismo</p></th>
+<th class="head"><p>Importancia</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>CO₂ disuelto</p></td>
+<td><p><span class="math notranslate nohighlight">\(\mathrm{CO_2 + H_2O \rightleftharpoons H_2CO_3 \rightleftharpoons H^+ + HCO_3^-}\)</span></p></td>
+<td><p>Dominante; la respiración eleva el CO₂ del suelo uno o dos órdenes sobre el atmosférico</p></td>
+</tr>
+<tr class="row-odd"><td><p>Ácidos orgánicos</p></td>
+<td><p>Oxálico, cítrico, fúlvicos</p></td>
+<td><p>Aportan H⁺ y complejan Al y Fe</p></td>
+</tr>
+<tr class="row-even"><td><p>Oxidación de sulfuros</p></td>
+<td><p>Produce H₂SO₄</p></td>
+<td><p>Local, muy agresiva</p></td>
+</tr>
+<tr class="row-odd"><td><p>Nitrificación</p></td>
+<td><p><span class="math notranslate nohighlight">\(\mathrm{NH_4^+ + 2O_2 \rightarrow NO_3^- + 2H^+ + H_2O}\)</span></p></td>
+<td><p>Suelos fertilizados</p></td>
+</tr>
+<tr class="row-even"><td><p>Intercambio en raíces</p></td>
+<td><p>La planta toma cationes y libera H⁺</p></td>
+<td><p>Acidificación en la rizosfera</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Los microorganismos intervienen además disolviendo o precipitando minerales, cambiando localmente pH y potencial redox, y produciendo polímeros que retienen agua sobre las superficies <span class="bibtex-citation" id="id1">[<a class="reference internal" href="referencias.html#id4" title="Javier Cuadros. Clay minerals interaction with microorganisms: a review. Clay Minerals, 52:235–261, 2017. doi:10.1180/claymin.2017.052.2.05.">Cuadros, 2017</a>]</span>.</p>
+</section>
+</section>
+<section id="termodinamica-que-reacciones-pueden-ocurrir">
+<h2><span class="section-number">5.2. </span>Termodinámica: qué reacciones pueden ocurrir<a class="headerlink" href="#termodinamica-que-reacciones-pueden-ocurrir" title="Link to this heading">#</a></h2>
+<p>La dirección de una reacción la determina el cambio de energía libre,</p>
+<div class="math notranslate nohighlight">
+\[\Delta G_r = RT\ln\frac{Q}{K}\]</div>
+<p>donde <span class="math notranslate nohighlight">\(K\)</span> es la constante de equilibrio y <span class="math notranslate nohighlight">\(Q\)</span> el cociente de actividades en la solución. Si <span class="math notranslate nohighlight">\(Q&lt;K\)</span> la solución está subsaturada y el mineral tiende a disolverse; si <span class="math notranslate nohighlight">\(Q&gt;K\)</span>, a precipitar. El <strong>índice de saturación</strong> <span class="math notranslate nohighlight">\(SI=\log_{10}(Q/K)\)</span> resume lo mismo. Calcularlo para el agua de un manantial o de un lisímetro indica qué minerales secundarios son estables en ese punto.</p>
+<p>Como el agua que circula por el perfil cambia de composición con la profundidad y el tiempo de residencia, un mismo perfil puede favorecer gibbsita en la parte bien lavada y caolinita o esmectita donde el agua se concentra. Los <strong>diagramas de actividad</strong>, con ejes como <span class="math notranslate nohighlight">\(\log(a_{K^+}/a_{H^+})\)</span> frente a <span class="math notranslate nohighlight">\(\log a_{H_4SiO_4}\)</span>, representan esos campos de estabilidad (<a class="reference internal" href="06_silicatos.html#fig-estabilidad"><span class="std std-numref">Figura 6.2</span></a>).</p>
+<p>La termodinámica dice qué es posible, no qué ocurre ni con qué rapidez: muchas fases estables no precipitan por barreras de nucleación y aparecen antes fases metaestables (ferrihidrita, alófana, sílice amorfa).</p>
+</section>
+<section id="disolucion-congruente-e-incongruente">
+<h2><span class="section-number">5.3. </span>Disolución congruente e incongruente<a class="headerlink" href="#disolucion-congruente-e-incongruente" title="Link to this heading">#</a></h2>
+<p>Una disolución es <strong>congruente</strong> cuando todos los componentes pasan a la solución en la proporción del mineral y no queda residuo sólido. Es <strong>incongruente</strong> cuando parte de los componentes forma un sólido nuevo.</p>
+<p>La clasificación por congruencia no coincide con la distinción entre disolución e hidrólisis. <strong>Disolución</strong> e <strong>hidrólisis</strong> describen el mecanismo químico; congruencia e incongruencia describen el balance del producto. La forsterita se disuelve congruentemente mediante ataque protónico, es decir, por hidrólisis; la anortita reacciona incongruentemente y deja caolinita.</p>
+<p>La congruencia depende de las condiciones y no solo del mineral. La gibbsita puede disolverse congruentemente en un medio muy ácido; la caolinita se disuelve dejando gibbsita cuando el agua está muy diluida en sílice y precipita a partir de ella cuando la sílice aumenta. El criterio operativo para saber qué ocurre es comparar las relaciones de elementos en el agua con las del mineral: si la relación Si/Na del manantial es menor que la que daría la disolución total de la albita, parte de la sílice ha quedado en un sólido.</p>
+<p>Ese razonamiento permite usar el agua como sensor mineralógico. A partir de Na y H₄SiO₄ disueltos, corregidos por lluvia, se puede inferir si la plagioclasa está produciendo esmectita, caolinita o gibbsita en la cuenca.</p>
+</section>
+<section id="disolucion-simple">
+<h2><span class="section-number">5.4. </span>Disolución simple<a class="headerlink" href="#disolucion-simple" title="Link to this heading">#</a></h2>
+<p>En la disolución simple el agua separa los iones sin transferir protones al producto:</p>
+<div class="math notranslate nohighlight">
+\[\mathrm{NaCl \rightarrow Na^+ + Cl^-} \qquad \mathrm{CaSO_4\cdot 2H_2O \rightarrow Ca^{2+} + SO_4^{2-} + 2H_2O}\]</div>
+<p>Las moléculas polares se orientan alrededor de los iones de la superficie, debilitan la atracción del cristal y los arrastran. Halita y yeso desaparecen rápidamente de los perfiles húmedos.</p>
+<p>La <strong>disolución de carbonatos</strong> es distinta: el protón se une al carbonato y lo convierte en bicarbonato, de modo que la solubilidad aumenta mucho con la acidez.</p>
+<div class="math notranslate nohighlight">
+\[\mathrm{CaCO_3 + CO_2 + H_2O \rightleftharpoons Ca^{2+} + 2\,HCO_3^-}\]</div>
+<p>La <strong>sílice</strong> se disuelve rompiendo puentes Si–O–Si por adición de agua, hasta formar ácido ortosilícico:</p>
+<div class="math notranslate nohighlight">
+\[\mathrm{SiO_2 + 2H_2O \rightleftharpoons H_4SiO_4}\]</div>
+<p>Su solubilidad es casi constante entre pH 2 y 8 y aumenta por encima de pH 9; la sílice amorfa es unas veinte veces más soluble que el cuarzo.</p>
+<figure class="align-default" id="fig-solubilidad">
+<a class="reference internal image-reference" href="_images/solubilidad_ph.png"><img alt="_images/solubilidad_ph.png" src="_images/solubilidad_ph.png" style="width: 85%;" />
+</a>
+<figcaption>
+<p><span class="caption-number">Figura 5.1 </span><span class="caption-text">Solubilidad teórica a 25 °C de gibbsita, hidróxido férrico amorfo, sílice amorfa y cuarzo en función del pH (curvas calculadas con constantes termodinámicas estándar, sin complejos orgánicos).</span><a class="headerlink" href="#fig-solubilidad" title="Link to this image">#</a></p>
+</figcaption>
+</figure>
+<p>La <a class="reference internal" href="#fig-solubilidad"><span class="std std-numref">Figura 5.1</span></a> explica la geoquímica de las lateritas: en el intervalo de pH de los suelos (4,5 a 8) el Al y el Fe³⁺ son miles a millones de veces menos solubles que la sílice.</p>
+</section>
+<section id="hidrolisis">
+<h2><span class="section-number">5.5. </span>Hidrólisis<a class="headerlink" href="#hidrolisis" title="Link to this heading">#</a></h2>
+<p>Es la reacción más importante para los silicatos y la principal fuente de minerales de arcilla. El protón (<span class="math notranslate nohighlight">\(\mathrm{H^+}\)</span>, ver la sección «Enlaces, agua y protones») ataca los oxígenos de la superficie y los cationes pasan a la solución.</p>
+<p>Debe distinguirse del uso químico general del término, que designa la reacción de un ion con el agua. En meteorización, la hidrólisis de un silicato es el conjunto de protonación, extracción de cationes y ruptura de la red. Su indicio en campo es indirecto: feldespatos opacos y blanquecinos que se rayan con la uña, arcilla en pseudomorfos y, en el agua, bicarbonato como anión principal, porque el protón consumido procede del ácido carbónico y deja su base conjugada en solución.</p>
+<section id="secuencia-molecular-en-un-aluminosilicato">
+<h3><span class="section-number">5.5.1. </span>Secuencia molecular en un aluminosilicato<a class="headerlink" href="#secuencia-molecular-en-un-aluminosilicato" title="Link to this heading">#</a></h3>
+<ol class="arabic simple">
+<li><p><strong>Intercambio catiónico superficial.</strong> Los H⁺ sustituyen a K⁺, Na⁺ y Ca²⁺, que ocupan cavidades de la red compensando la carga del Al tetraédrico. Estos cationes no están dentro de los tetraedros; están entre ellos, unidos por enlaces predominantemente iónicos, y por eso salen primero.</p></li>
+<li><p><strong>Protonación de oxígenos puente.</strong> El protón se enlaza a un oxígeno Si–O–Al o Si–O–Si y le retira densidad electrónica, debilitando y alargando el enlace. Los enlaces Al–O–Si ceden antes que los Si–O–Si.</p></li>
+<li><p><strong>Ruptura y liberación.</strong> Cuando un tetraedro pierde todos sus puentes se desprende como <span class="math notranslate nohighlight">\(\mathrm{H_4SiO_4}\)</span>, que sigue siendo un tetraedro de SiO₄, pero aislado y neutro.</p></li>
+<li><p><strong>Capa lixiviada y precipitación.</strong> Puede quedar transitoriamente una superficie empobrecida en cationes y aluminio. El Al, casi insoluble, precipita con parte de la sílice como mineral secundario.</p></li>
+</ol>
+<p>El Si⁴⁺ y el Al³⁺ no se oxidan ni se reducen en este proceso: conservan su valencia y solo cambian de coordinación y de vecinos.</p>
+</section>
+<section id="grado-de-hidrolisis">
+<h3><span class="section-number">5.5.2. </span>Grado de hidrólisis<a class="headerlink" href="#grado-de-hidrolisis" title="Link to this heading">#</a></h3>
+<p>Para el feldespato potásico, la cantidad de sílice retenida define el producto:</p>
+<div class="math notranslate nohighlight">
+\[\text{(a)}\quad \mathrm{3\,KAlSi_3O_8 + 2H^+ + 12H_2O \rightarrow KAl_3Si_3O_{10}(OH)_2 + 2K^+ + 6H_4SiO_4}\]</div>
+<div class="math notranslate nohighlight">
+\[\text{(b)}\quad \mathrm{2\,KAlSi_3O_8 + 2H^+ + 9H_2O \rightarrow Al_2Si_2O_5(OH)_4 + 2K^+ + 4H_4SiO_4}\]</div>
+<div class="math notranslate nohighlight">
+\[\text{(c)}\quad \mathrm{KAlSi_3O_8 + H^+ + 7H_2O \rightarrow Al(OH)_3 + K^+ + 3H_4SiO_4}\]</div>
+<p>La reacción (a) es una <strong>hidrólisis parcial</strong> con producto micáceo o esmectítico (<strong>bisialitización</strong>); la (b), que produce caolinita, es la <strong>monosialitización</strong>; la (c), que solo deja gibbsita, es la <strong>alitización</strong> o hidrólisis total.</p>
+<p>Las tres reacciones forman una serie de pérdida creciente de sílice: en (a) se retiene dos tercios de la sílice total liberada por el feldespato entre la mica y la solución (seis de nueve moles pasan al agua), en (b) pasan cuatro de seis y en (c) las tres unidades completas. La relación molar SiO₂/Al₂O₃ del sólido residual baja de 6 en el feldespato a 2 en la mica y en la caolinita ideal 2:2, y a 0 en la gibbsita. De ahí que el índice Ki (<a class="reference internal" href="10_indices.html"><span class="doc">capítulo 10</span></a>) sirva para leer el grado de hidrólisis alcanzado.</p>
+<p>Qué reacción predomina depende de la dilución: el lavado intenso mantiene baja la actividad de H₄SiO₄ y favorece (b) o (c); el agua estancada o la evaporación la elevan y favorecen (a) o la formación de esmectita.</p>
+</section>
+</section>
+<section id="hidratacion-y-deshidratacion">
+<h2><span class="section-number">5.6. </span>Hidratación y deshidratación<a class="headerlink" href="#hidratacion-y-deshidratacion" title="Link to this heading">#</a></h2>
+<p>La <strong>hidratación</strong> incorpora moléculas de agua o grupos hidroxilo a una estructura sólida sin extraer otros componentes:</p>
+<div class="math notranslate nohighlight">
+\[\mathrm{CaSO_4 + 2H_2O \rightleftharpoons CaSO_4\cdot 2H_2O}\quad(\text{anhidrita–yeso})\]</div>
+<div class="math notranslate nohighlight">
+\[\mathrm{Fe_2O_3 + H_2O \rightleftharpoons 2\,FeOOH}\quad(\text{hematita–goethita})\]</div>
+<p>Implica cambios de volumen (la anhidrita aumenta cerca de 60 % al pasar a yeso). El hinchamiento de las esmectitas por agua interlaminar y el paso de halloysita de 7 Å a 10 Å son hidrataciones reversibles.</p>
+<p>La deshidratación es igualmente relevante en los trópicos. El secado de un saprolito con halloysita de 10 Å elimina irreversiblemente el agua interlaminar y modifica la plasticidad, la granulometría y la densidad máxima de compactación; por eso los ensayos de suelos volcánicos y residuales deben hacerse sin secado previo en horno o comparando ambos procedimientos. La deshidratación lenta de la ferrihidrita y de la goethita contribuye además al enrojecimiento y endurecimiento de horizontes expuestos.</p>
+</section>
+<section id="oxidacion-y-reduccion">
+<h2><span class="section-number">5.7. </span>Oxidación y reducción<a class="headerlink" href="#oxidacion-y-reduccion" title="Link to this heading">#</a></h2>
+<p>En una reacción <strong>redox</strong> se transfieren electrones: quien los cede se <strong>oxida</strong>, quien los recibe se <strong>reduce</strong>. No ocurre una sin la otra. En meteorización importan sobre todo Fe, Mn y S.</p>
+<p>La disposición de un par redox a ceder o aceptar electrones se expresa como potencial Eh o como pe = Eh/0,059 V a 25 °C, y su relación con el pH sigue la ecuación de Nernst. Las medidas de Eh en suelos con electrodo de platino son orientativas, porque varios pares coexisten sin equilibrarse entre sí; las especies disueltas (Fe²⁺, Mn²⁺, nitrato, sulfato) suelen informar mejor sobre la etapa redox alcanzada.</p>
+<section id="oxidacion-del-hierro-en-silicatos">
+<h3><span class="section-number">5.7.1. </span>Oxidación del hierro en silicatos<a class="headerlink" href="#oxidacion-del-hierro-en-silicatos" title="Link to this heading">#</a></h3>
+<div class="math notranslate nohighlight">
+\[\mathrm{2\,Fe_2SiO_4 + O_2 + 6H_2O \rightarrow 4\,FeOOH + 2\,H_4SiO_4}\]</div>
+<p>El Fe²⁺ que cede un electrón pasa a Fe³⁺. La carga extra desequilibra el cristal, que la compensa expulsando cationes, y el Fe³⁺, casi insoluble, abandona la red y precipita como un mineral independiente: ferrihidrita primero, después goethita o hematita. El esqueleto restante se destruye o se transforma en arcilla.</p>
+<p>La posición del Fe en la estructura condiciona el resultado. En la biotita parte del Fe²⁺ puede oxidarse sin destruir de inmediato la red, compensando la carga por salida de K o pérdida de protones de los hidroxilos, lo que genera la secuencia hacia vermiculita. En olivino y piroxeno la oxidación precipita óxidos sobre la superficie y en fracturas, donde pueden formar recubrimientos que retrasan la disolución si son continuos, o no afectarla si son porosos.</p>
+<p>El oxígeno disuelto en agua saturada con la atmósfera es escaso, del orden de 8 a 9 mg/L, mientras que la roca ferromagnesiana contiene grandes cantidades de Fe²⁺. El frente de oxidación avanza por tanto solo tan rápido como se renueve el agua o difunda el gas, y suele ser nítido.</p>
+</section>
+<section id="reduccion-y-papel-de-los-microorganismos">
+<h3><span class="section-number">5.7.2. </span>Reducción y papel de los microorganismos<a class="headerlink" href="#reduccion-y-papel-de-los-microorganismos" title="Link to this heading">#</a></h3>
+<p>El agua por sí sola no reduce el hierro. Se requieren un <strong>donante de electrones</strong> (materia orgánica), ausencia de aceptores más favorables y, en la práctica, microorganismos que catalicen la transferencia. En un suelo saturado el O₂ se difunde unas diez mil veces más lentamente que en el aire; las bacterias aerobias lo consumen respirando</p>
+<div class="math notranslate nohighlight">
+\[\mathrm{CH_2O + O_2 \rightarrow CO_2 + H_2O}\]</div>
+<p>y, agotado el O₂, otras usan como <strong>aceptor terminal de electrones</strong> los siguientes en rendimiento energético.</p>
+<div class="pst-scrollable-table-container"><table class="table" id="tab-redox">
+<caption><span class="caption-number">Tabla 5.2 </span><span class="caption-text">Secuencia de aceptores de electrones al disminuir el potencial redox</span><a class="headerlink" href="#tab-redox" title="Link to this table">#</a></caption>
+<thead>
+<tr class="row-odd"><th class="head"><p>Orden</p></th>
+<th class="head"><p>Aceptor</p></th>
+<th class="head"><p>Producto reducido</p></th>
+<th class="head"><p>Rasgo en el suelo</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>1</p></td>
+<td><p>O₂</p></td>
+<td><p>H₂O</p></td>
+<td><p>Suelo oxidado</p></td>
+</tr>
+<tr class="row-odd"><td><p>2</p></td>
+<td><p>NO₃⁻</p></td>
+<td><p>N₂, N₂O</p></td>
+<td><p>Desnitrificación</p></td>
+</tr>
+<tr class="row-even"><td><p>3</p></td>
+<td><p>Mn⁴⁺</p></td>
+<td><p>Mn²⁺</p></td>
+<td><p>Disuelve nódulos negros</p></td>
+</tr>
+<tr class="row-odd"><td><p>4</p></td>
+<td><p>Fe³⁺</p></td>
+<td><p>Fe²⁺</p></td>
+<td><p>Colores grises, hierro móvil</p></td>
+</tr>
+<tr class="row-even"><td><p>5</p></td>
+<td><p>SO₄²⁻</p></td>
+<td><p>H₂S</p></td>
+<td><p>Sulfuros, olor</p></td>
+</tr>
+<tr class="row-odd"><td><p>6</p></td>
+<td><p>CO₂</p></td>
+<td><p>CH₄</p></td>
+<td><p>Metanogénesis</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>La reducción del hierro puede escribirse como</p>
+<div class="math notranslate nohighlight">
+\[\mathrm{4\,FeOOH + CH_2O + 8H^+ \rightarrow 4\,Fe^{2+} + CO_2 + 7H_2O}\]</div>
+<p>Consume protones, por lo que los suelos ácidos inundados elevan su pH.</p>
+<figure class="align-default" id="fig-ehph">
+<a class="reference internal image-reference" href="_images/eh_ph_hierro.png"><img alt="_images/eh_ph_hierro.png" src="_images/eh_ph_hierro.png" style="width: 80%;" />
+</a>
+<figcaption>
+<p><span class="caption-number">Figura 5.2 </span><span class="caption-text">Diagrama Eh–pH simplificado del sistema Fe–H₂O a 25 °C, con Fe disuelto 10⁻⁶ mol/L. Las líneas discontinuas delimitan la estabilidad del agua.</span><a class="headerlink" href="#fig-ehph" title="Link to this image">#</a></p>
+</figcaption>
+</figure>
+</section>
+<section id="ciclos-redox-moteados-y-nodulos">
+<h3><span class="section-number">5.7.3. </span>Ciclos redox, moteados y nódulos<a class="headerlink" href="#ciclos-redox-moteados-y-nodulos" title="Link to this heading">#</a></h3>
+<p>Con un nivel freático fluctuante, el Fe²⁺ generado en la estación húmeda migra por difusión o flujo lateral y vuelve a oxidarse donde entra aire (canales de raíces, macroporos, borde de la zona saturada). El resultado son zonas empobrecidas grises y acumulaciones rojas. Los nódulos crecen pese a las inundaciones repetidas por tres razones: la precipitación por oxidación es rápida y la disolución reductora de óxidos cristalinos es lenta; el interior de un nódulo denso permanece poco accesible a microorganismos y materia orgánica; y las superficies de óxidos ya formados catalizan la oxidación de nuevo Fe²⁺.</p>
+<p>La frecuencia y duración de la saturación determinan el patrón. Saturaciones breves producen moteados tenues alrededor de poros; saturaciones estacionales largas, con aporte lateral de Fe, producen plintita y, si el nivel desciende de forma permanente, corazas; la saturación casi continua exporta el hierro y deja horizontes grises. La posición del Fe empobrecido informa sobre el sentido del flujo: halos grises alrededor de raíces indican reducción en el poro con materia orgánica fresca, y revestimientos rojos en los poros de una matriz gris, entrada de oxígeno por ellos.</p>
+<p>Los nódulos de Fe y Mn conservan además relictos del material en que crecieron. Su datación por (U–Th)/He ha permitido asignar edades de millones de años a corazas, con la precaución de que un mismo nódulo reúne varias generaciones de óxidos.</p>
+</section>
+<section id="goethita-o-hematita">
+<h3><span class="section-number">5.7.4. </span>¿Goethita o hematita?<a class="headerlink" href="#goethita-o-hematita" title="Link to this heading">#</a></h3>
+<p>Ambas derivan con frecuencia de la ferrihidrita. La <strong>hematita</strong> (α-Fe₂O₃, roja) se favorece por temperatura alta, baja actividad del agua, pH cercano a la neutralidad, poca materia orgánica y liberación rápida de Fe. La <strong>goethita</strong> (α-FeOOH, amarilla) se favorece por humedad persistente, temperaturas menores, abundante materia orgánica y Al en solución. Se distinguen por color, difracción de rayos X, espectroscopía de reflectancia y propiedades térmicas y magnéticas <span class="bibtex-citation" id="id2">[<a class="reference internal" href="referencias.html#id65" title="G. J. Churchman and D. J. Lowe. Alteration, formation, and occurrence of minerals in soils. In P. M. Huang, Y. Li, and M. E. Sumner, editors, Handbook of Soil Sciences. Vol. 1: Properties and Processes, pages 20.1–20.72. CRC Press, 2 edition, 2012.">Churchman and Lowe, 2012</a>]</span>.</p>
+<p>La sustitución de Al por Fe en la estructura de ambos óxidos es una segunda señal: aumenta en goethitas de suelos muy lavados y desilicificados, donde la actividad de Al es alta, y modifica los parámetros de celda medibles por difracción. La relación hematita/(hematita + goethita) se ha usado como indicador paleoclimático, pero debe aplicarse con cautela porque la goethita también se forma a partir de hematita cuando las condiciones se vuelven más húmedas, y el color superficial puede ser posterior al perfil que lo contiene.</p>
+<p>En términos mecánicos, los óxidos actúan como cemento entre partículas de arcilla. Su disolución reductora bajo un embalse, un relleno sanitario o una fuga de agua residual puede debilitar la microestructura.</p>
+</section>
+</section>
+<section id="el-papel-de-los-organismos">
+<h2><span class="section-number">5.8. </span>El papel de los organismos<a class="headerlink" href="#el-papel-de-los-organismos" title="Link to this heading">#</a></h2>
+<p>La meteorización en el suelo ocurre en un medio biológico <span class="bibtex-citation" id="id3">[<a class="reference internal" href="referencias.html#id109" title="R. D. Finlay, S. Mahmood, N. Rosenstock, E. B. Bolou-Bi, S. J. Köhler, Z. Fahad, and others. Reviews and syntheses: biological weathering and its consequences at different spatial levels – from nanoscale to global scale. Biogeosciences, 17:1507–1533, 2020. doi:10.5194/bg-17-1507-2020.">Finlay <em>et al.</em>, 2020</a>]</span>. Los efectos se suman a escalas muy distintas.</p>
+<div class="pst-scrollable-table-container"><table class="table" id="tab-biologica">
+<caption><span class="caption-number">Tabla 5.3 </span><span class="caption-text">Mecanismos biológicos de meteorización</span><a class="headerlink" href="#tab-biologica" title="Link to this table">#</a></caption>
+<thead>
+<tr class="row-odd"><th class="head"><p>Escala</p></th>
+<th class="head"><p>Mecanismo</p></th>
+<th class="head"><p>Efecto</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Nanómetros a micrómetros</p></td>
+<td><p>Exudados, polímeros extracelulares y biopelículas en contacto con el mineral</p></td>
+<td><p>Microambientes de pH y saturación distintos de la solución</p></td>
+</tr>
+<tr class="row-odd"><td><p>Micrómetros</p></td>
+<td><p>Hifas de hongos micorrícicos que secretan ácidos y penetran granos</p></td>
+<td><p>Poros tubulares y transporte de nutrientes a la planta <span class="bibtex-citation" id="id4">[<a class="reference internal" href="referencias.html#id107" title="A. G. Jongmans, N. van Breemen, U. Lundström, P. A. W. van Hees, R. D. Finlay, M. Srinivasan, and others. Rock-eating fungi. Nature, 389:682–683, 1997. doi:10.1038/39493.">Jongmans <em>et al.</em>, 1997</a>]</span></p></td>
+</tr>
+<tr class="row-even"><td><p>Rizosfera</p></td>
+<td><p>Extracción de cationes, liberación de H⁺ y CO₂</p></td>
+<td><p>Mantiene la subsaturación; acidifica</p></td>
+</tr>
+<tr class="row-odd"><td><p>Perfil</p></td>
+<td><p>Respiración que eleva el CO₂; macroporos; bioturbación</p></td>
+<td><p>Más ácido carbónico, más flujo, más mezcla</p></td>
+</tr>
+<tr class="row-even"><td><p>Paisaje</p></td>
+<td><p>Evapotranspiración que regula el agua que atraviesa el perfil; ciclado de Si y bases</p></td>
+<td><p>Cambia el balance de solutos <span class="bibtex-citation" id="id5">[<a class="reference internal" href="referencias.html#id96" title="Y. Lucas, F. J. Luizão, A. Chauvel, J. Rouiller, and D. Nahon. The relation between biological activity of the rain forest and mineral composition of soils. Science, 260:521–523, 1993. doi:10.1126/science.260.5107.521.">Lucas <em>et al.</em>, 1993</a>]</span></p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>La magnitud de la contribución biológica sigue discutiéndose, porque es difícil separarla de la abiótica: los organismos alteran precisamente las variables (pH, ligandos, flujo, saturación) que aparecen en las leyes abióticas <span class="bibtex-citation" id="id6">[<a class="reference internal" href="referencias.html#id4" title="Javier Cuadros. Clay minerals interaction with microorganisms: a review. Clay Minerals, 52:235–261, 2017. doi:10.1180/claymin.2017.052.2.05.">Cuadros, 2017</a>, <a class="reference internal" href="referencias.html#id109" title="R. D. Finlay, S. Mahmood, N. Rosenstock, E. B. Bolou-Bi, S. J. Köhler, Z. Fahad, and others. Reviews and syntheses: biological weathering and its consequences at different spatial levels – from nanoscale to global scale. Biogeosciences, 17:1507–1533, 2020. doi:10.5194/bg-17-1507-2020.">Finlay <em>et al.</em>, 2020</a>]</span>.</p>
+</section>
+<section id="complejacion-y-quelacion">
+<h2><span class="section-number">5.9. </span>Complejación y quelación<a class="headerlink" href="#complejacion-y-quelacion" title="Link to this heading">#</a></h2>
+<p>Los aniones orgánicos forman complejos con Al³⁺ y Fe³⁺ que permanecen solubles en condiciones en las que estos metales precipitarían. Aceleran la disolución al retirar productos y desestabilizar la superficie, y transportan metales hacia abajo, donde la degradación microbiana del ligando los libera (podzolización).</p>
+<p>El oxalato y el citrato forman anillos quelato con Al³⁺, mucho más estables que los complejos con un solo punto de unión. Los ligandos actúan de dos maneras: adsorbidos en la superficie, polarizan y debilitan los enlaces metal–oxígeno; en solución, reducen la actividad del metal libre y aumentan el grado de subsaturación. El efecto es notable para fases ricas en Al y Fe y menor para el cuarzo.</p>
+<p>El transporte termina cuando la relación metal/carbono del complejo aumenta hasta que precipita, o cuando los microorganismos degradan el ligando. En la podzolización esto crea la secuencia E blanco sobre Bh y Bs. En el trópico se reconoce en arenas cuarzosas mal drenadas, donde los podzoles gigantes pueden tener horizontes eluviales de varios metros.</p>
+</section>
+<section id="comparacion-de-procesos">
+<h2><span class="section-number">5.10. </span>Comparación de procesos<a class="headerlink" href="#comparacion-de-procesos" title="Link to this heading">#</a></h2>
+<div class="pst-scrollable-table-container"><table class="table" id="tab-comparacion">
+<caption><span class="caption-number">Tabla 5.4 </span><span class="caption-text">Procesos químicos, productos y formación de arcillas</span><a class="headerlink" href="#tab-comparacion" title="Link to this table">#</a></caption>
+<thead>
+<tr class="row-odd"><th class="head"><p>Proceso</p></th>
+<th class="head"><p>Qué hace</p></th>
+<th class="head"><p>Sólido residual</p></th>
+<th class="head"><p>¿Genera filosilicatos?</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Disolución simple</p></td>
+<td><p>Separa iones</p></td>
+<td><p>Ninguno</p></td>
+<td><p>No</p></td>
+</tr>
+<tr class="row-odd"><td><p>Carbonatación de carbonatos</p></td>
+<td><p>Protona el CO₃²⁻</p></td>
+<td><p>Solo impurezas</p></td>
+<td><p>No (libera arcillas heredadas)</p></td>
+</tr>
+<tr class="row-even"><td><p>Hidrólisis de silicatos</p></td>
+<td><p>Extrae cationes y rompe la red</p></td>
+<td><p>Arcillas, óxidos</p></td>
+<td><p>Sí, es la vía principal</p></td>
+</tr>
+<tr class="row-odd"><td><p>Oxidación–reducción</p></td>
+<td><p>Cambia la valencia de Fe, Mn, S</p></td>
+<td><p>Óxidos, oxihidróxidos</p></td>
+<td><p>Indirectamente: desestabiliza silicatos</p></td>
+</tr>
+<tr class="row-even"><td><p>Hidratación</p></td>
+<td><p>Añade agua a la estructura</p></td>
+<td><p>Fase hidratada</p></td>
+<td><p>No por sí sola</p></td>
+</tr>
+<tr class="row-odd"><td><p>Complejación</p></td>
+<td><p>Mantiene Al y Fe en solución</p></td>
+<td><p>Redistribución</p></td>
+<td><p>Indirectamente</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Los óxidos e hidróxidos de hierro y aluminio comparten con las arcillas el tamaño de partícula (menor de 2 µm), pero <strong>no son filosilicatos</strong>: carecen de láminas de tetraedros de sílice. Conviene distinguir <em>fracción arcilla</em> (criterio de tamaño) de <em>mineral de arcilla</em> (criterio estructural).</p>
+</section>
+<section id="cinetica-a-que-velocidad-ocurren">
+<h2><span class="section-number">5.11. </span>Cinética: a qué velocidad ocurren<a class="headerlink" href="#cinetica-a-que-velocidad-ocurren" title="Link to this heading">#</a></h2>
+<section id="leyes-de-velocidad">
+<h3><span class="section-number">5.11.1. </span>Leyes de velocidad<a class="headerlink" href="#leyes-de-velocidad" title="Link to this heading">#</a></h3>
+<p>Para la disolución de un mineral se usa con frecuencia una expresión de la forma</p>
+<div class="math notranslate nohighlight">
+\[r = A\;k_0\,e^{-E_a/RT}\;a_{H^+}^{\,n}\;\left(1-\left(\frac{Q}{K}\right)^{p}\right)^{q}\]</div>
+<p>con <span class="math notranslate nohighlight">\(A\)</span> el área reactiva, <span class="math notranslate nohighlight">\(k_0\)</span> y <span class="math notranslate nohighlight">\(E_a\)</span> los parámetros de Arrhenius, <span class="math notranslate nohighlight">\(n\)</span> el orden respecto al protón y <span class="math notranslate nohighlight">\(p\)</span>, <span class="math notranslate nohighlight">\(q\)</span> exponentes empíricos. La disolución de la mayoría de los silicatos tiene tres regímenes según el pH: ácido (<span class="math notranslate nohighlight">\(n&gt;0\)</span>), neutro (casi independiente) y básico (dependiente de OH⁻). El factor entre paréntesis, derivado de la teoría del estado de transición, anula la tasa en el equilibrio.</p>
+<figure class="align-default" id="fig-cinetica">
+<a class="reference internal image-reference" href="_images/cinetica.png"><img alt="_images/cinetica.png" src="_images/cinetica.png" style="width: 98%;" />
+</a>
+<figcaption>
+<p><span class="caption-number">Figura 5.3 </span><span class="caption-text">Izquierda: dependencia de la constante cinética con la temperatura para tres energías de activación. Derecha: factor de afinidad en su forma más simple. Curvas calculadas con las ecuaciones del texto.</span><a class="headerlink" href="#fig-cinetica" title="Link to this image">#</a></p>
+</figcaption>
+</figure>
+<p>Los parámetros publicados se refieren a una superficie, un intervalo de pH y de temperatura concretos, y no deben combinarse de fuentes distintas sin verificar las unidades y la normalización por área (área BET o área geométrica, que pueden diferir en órdenes de magnitud). Las energías de activación aparentes de la disolución de silicatos son mayores que las típicas de difusión en agua (unos 20 kJ/mol), lo que en el laboratorio se interpreta como control por reacción de superficie. La forma simple <span class="math notranslate nohighlight">\(1-Q/K\)</span> no reproduce bien varios experimentos cerca del equilibrio, donde la velocidad cae antes de lo previsto; de ahí los exponentes empíricos <span class="math notranslate nohighlight">\(p\)</span> y <span class="math notranslate nohighlight">\(q\)</span>.</p>
+</section>
+<section id="que-controla-el-paso-lento">
+<h3><span class="section-number">5.11.2. </span>Qué controla el paso lento<a class="headerlink" href="#que-controla-el-paso-lento" title="Link to this heading">#</a></h3>
+<p>Hay dos casos extremos. En el control por <strong>reacción de superficie</strong>, el desprendimiento de iones es lento y la composición del agua en la interfaz es la de la solución. En el control por <strong>transporte</strong>, la reacción es rápida y la velocidad la fija la llegada de agua fresca o la difusión a través de capas. En el campo abunda el segundo: la escorrentía y el tiempo de residencia del agua determinan si la solución se acerca a la saturación <span class="bibtex-citation" id="id7">[<a class="reference internal" href="referencias.html#id18" title="K. Maher and C. P. Chamberlain. Hydrologic Regulation of Chemical Weathering and the Geologic Carbon Cycle. Science, 343:1502–1504, 2014. doi:10.1126/science.1250770.">Maher and Chamberlain, 2014</a>]</span>.</p>
+<p>Un criterio útil es el <strong>número de Damköhler</strong>, la razón entre el tiempo de residencia del agua y el tiempo que tarda la reacción en acercarla al equilibrio. Si es mucho menor que uno, el agua sale subsaturada y el flujo exportado es proporcional a la tasa de reacción y al área: régimen cinético. Si es mucho mayor que uno, el agua sale casi saturada y el flujo es proporcional al caudal: régimen de transporte. En el segundo caso, duplicar la temperatura o el área tiene poco efecto, mientras que duplicar la recarga casi duplica el flujo <span class="bibtex-citation" id="id8">[<a class="reference internal" href="referencias.html#id18" title="K. Maher and C. P. Chamberlain. Hydrologic Regulation of Chemical Weathering and the Geologic Carbon Cycle. Science, 343:1502–1504, 2014. doi:10.1126/science.1250770.">Maher and Chamberlain, 2014</a>]</span>.</p>
+<p>En un mismo perfil pueden coexistir ambos regímenes: macroporos con agua rápida y diluida, y microporos con agua casi estancada y saturada, comunicados por difusión.</p>
+</section>
+<section id="capa-lixiviada-o-disolucion-y-reprecipitacion">
+<h3><span class="section-number">5.11.3. </span>¿Capa lixiviada o disolución y reprecipitación?<a class="headerlink" href="#capa-lixiviada-o-disolucion-y-reprecipitacion" title="Link to this heading">#</a></h3>
+<p>Sobre las superficies alteradas de silicatos se observa una capa rica en sílice. La interpretación clásica es una <strong>capa lixiviada</strong>: los cationes salen por difusión y la red residual controla la tasa. La alternativa es la <strong>disolución congruente en la interfaz seguida de precipitación inmediata</strong> de sílice amorfa. Observaciones a escala nanométrica muestran interfaces químicamente abruptas, compatibles con el segundo mecanismo, tanto en muestras naturales como experimentales <span class="bibtex-citation" id="id9">[<a class="reference internal" href="referencias.html#id108" title="R. Hellmann, R. Wirth, D. Daval, J.-P. Barnes, J.-M. Penisson, D. Tisserand, and others. Unifying natural and laboratory chemical weathering with interfacial dissolution–reprecipitation: a study based on the nanometer-scale chemistry of fluid–silicate interfaces. Chemical Geology, 294–295:203–216, 2012. doi:10.1016/j.chemgeo.2011.12.002.">Hellmann <em>et al.</em>, 2012</a>]</span>. La cuestión importa porque determina qué ley de velocidad extrapolar del laboratorio al campo.</p>
+<p>En el modelo de capa lixiviada la velocidad de liberación de cationes decrece con la raíz del tiempo mientras la capa engruesa, hasta que la disolución de la capa iguala su producción. En el modelo interfacial la disolución y la precipitación están acopladas en una película de fluido de espesor nanométrico, cuya composición puede diferir mucho de la del agua de poro; la porosidad de la sílice formada controla entonces el acceso a la superficie fresca. El segundo modelo explica que la saturación local respecto a sílice amorfa se alcance aunque la solución global esté muy diluida <span class="bibtex-citation" id="id10">[<a class="reference internal" href="referencias.html#id108" title="R. Hellmann, R. Wirth, D. Daval, J.-P. Barnes, J.-M. Penisson, D. Tisserand, and others. Unifying natural and laboratory chemical weathering with interfacial dissolution–reprecipitation: a study based on the nanometer-scale chemistry of fluid–silicate interfaces. Chemical Geology, 294–295:203–216, 2012. doi:10.1016/j.chemgeo.2011.12.002.">Hellmann <em>et al.</em>, 2012</a>]</span>. No hay consenso cerrado, y es posible que ambos mecanismos operen en condiciones distintas.</p>
+</section>
+<section id="del-laboratorio-al-campo">
+<h3><span class="section-number">5.11.4. </span>Del laboratorio al campo<a class="headerlink" href="#del-laboratorio-al-campo" title="Link to this heading">#</a></h3>
+<p>Las tasas de campo suelen ser varios órdenes de magnitud menores que las experimentales <span class="bibtex-citation" id="id11">[<a class="reference internal" href="referencias.html#id78" title="Art F. White and Susan L. Brantley. The effect of time on the weathering of silicate minerals: why do weathering rates differ in the laboratory and field? Chemical Geology, 202:479–506, 2003.">White and Brantley, 2003</a>, <a class="reference internal" href="referencias.html#id86" title="M. J. Wilson. Weathering of the primary rock-forming minerals: processes, products and rates. Clay Minerals, 39(3):233–266, 2004. URL: http://dx.doi.org/10.1180/0009855043930133, doi:10.1180/0009855043930133.">Wilson, 2004</a>]</span>. Las causas propuestas se suman: el área medida por adsorción de gas no es el área realmente mojada y reactiva; las soluciones de poro están cerca de la saturación; los recubrimientos secundarios aíslan la superficie; los sitios más reactivos se consumen primero; y el agua solo fluye por una parte de la porosidad.</p>
+<p>La dependencia de la tasa con la edad puede aproximarse por una ley de potencia, con tasas por unidad de área que disminuyen al pasar de experimentos de semanas a suelos de millones de años <span class="bibtex-citation" id="id12">[<a class="reference internal" href="referencias.html#id78" title="Art F. White and Susan L. Brantley. The effect of time on the weathering of silicate minerals: why do weathering rates differ in the laboratory and field? Chemical Geology, 202:479–506, 2003.">White and Brantley, 2003</a>]</span>. Parte de esa tendencia es real (agotamiento y recubrimiento) y parte es consecuencia de promediar sobre periodos largos con condiciones cambiantes.</p>
+<p>La consecuencia para el modelado es que las constantes de laboratorio no deben introducirse sin corrección en un modelo de paisaje o de clima. Los modelos de transporte reactivo que representan explícitamente flujo, saturación, precipitación secundaria y área mojada reducen la discrepancia, pero requieren calibrar el área reactiva, que sigue siendo el parámetro menos restringido.</p>
+</section>
+</section>
+<section id="controles-de-la-velocidad">
+<h2><span class="section-number">5.12. </span>Controles de la velocidad<a class="headerlink" href="#controles-de-la-velocidad" title="Link to this heading">#</a></h2>
+<p><strong>Temperatura.</strong> La constante cinética sigue la ley de Arrhenius, <span class="math notranslate nohighlight">\(k = A e^{-E_a/RT}\)</span>. Con energías de activación de 50 a 80 kJ/mol, un aumento de 10 °C cerca de 20 °C multiplica la tasa por dos o tres. <strong>Agua.</strong> Controla la saturación; muchas reacciones de campo están limitadas por el transporte de solutos y no por la cinética de superficie <span class="bibtex-citation" id="id13">[<a class="reference internal" href="referencias.html#id18" title="K. Maher and C. P. Chamberlain. Hydrologic Regulation of Chemical Weathering and the Geologic Carbon Cycle. Science, 343:1502–1504, 2014. doi:10.1126/science.1250770.">Maher and Chamberlain, 2014</a>]</span>. <strong>pH.</strong> La disolución de silicatos tiene un mínimo cerca de la neutralidad y aumenta en medio ácido y alcalino. <strong>Mineralogía, área reactiva y edad.</strong> Las tasas medidas en campo son menores que las de laboratorio en varios órdenes de magnitud y decrecen con la duración de la exposición, por agotamiento de sitios reactivos, recubrimientos secundarios y soluciones cercanas al equilibrio <span class="bibtex-citation" id="id14">[<a class="reference internal" href="referencias.html#id78" title="Art F. White and Susan L. Brantley. The effect of time on the weathering of silicate minerals: why do weathering rates differ in the laboratory and field? Chemical Geology, 202:479–506, 2003.">White and Brantley, 2003</a>]</span>.</p>
+<p>Una revisión general de estos controles y de su expresión en perfiles tropicales puede consultarse en <span class="bibtex-citation" id="id15">Formoso [<a class="reference internal" href="referencias.html#id81" title="Milton L.L. Formoso. Some topics on geochemistry of weathering: a review. Anais da Academia Brasileira de Ciências, 78(4):809–820, 2006. URL: http://dx.doi.org/10.1590/S0001-37652006000400014, doi:10.1590/s0001-37652006000400014.">2006</a>]</span>.</p>
+</section>
+</section>
+
+    <script type="text/x-thebe-config">
+    {
+        requestKernel: true,
+        binderOptions: {
+            repo: "binder-examples/jupyter-stacks-datascience",
+            ref: "master",
+        },
+        codeMirrorConfig: {
+            theme: "abcdef",
+            mode: "python"
+        },
+        kernelOptions: {
+            name: "python3",
+            path: "./."
+        },
+        predefinedOutput: true
+    }
+    </script>
+    <script>kernelName = 'python3'</script>
+
+                </article>
+              
+
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+    <a class="left-prev"
+       href="04_meteorizacion_fisica.html"
+       title="página anterior">
+      <i class="fa-solid fa-angle-left"></i>
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">anterior</p>
+        <p class="prev-next-title"><span class="section-number">4. </span>La roca y la meteorización física</p>
+      </div>
+    </a>
+    <a class="right-next"
+       href="06_silicatos.html"
+       title="siguiente página">
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">siguiente</p>
+        <p class="prev-next-title"><span class="section-number">6. </span>Meteorización de los silicatos</p>
+      </div>
+      <i class="fa-solid fa-angle-right"></i>
+    </a>
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item"><div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> Contenido
+  </div>
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#enlaces-agua-y-protones">5.1. Enlaces, agua y protones</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#fuentes-de-acidez">5.1.1. Fuentes de acidez</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#termodinamica-que-reacciones-pueden-ocurrir">5.2. Termodinámica: qué reacciones pueden ocurrir</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#disolucion-congruente-e-incongruente">5.3. Disolución congruente e incongruente</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#disolucion-simple">5.4. Disolución simple</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#hidrolisis">5.5. Hidrólisis</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#secuencia-molecular-en-un-aluminosilicato">5.5.1. Secuencia molecular en un aluminosilicato</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#grado-de-hidrolisis">5.5.2. Grado de hidrólisis</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#hidratacion-y-deshidratacion">5.6. Hidratación y deshidratación</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#oxidacion-y-reduccion">5.7. Oxidación y reducción</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#oxidacion-del-hierro-en-silicatos">5.7.1. Oxidación del hierro en silicatos</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#reduccion-y-papel-de-los-microorganismos">5.7.2. Reducción y papel de los microorganismos</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#ciclos-redox-moteados-y-nodulos">5.7.3. Ciclos redox, moteados y nódulos</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#goethita-o-hematita">5.7.4. ¿Goethita o hematita?</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#el-papel-de-los-organismos">5.8. El papel de los organismos</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#complejacion-y-quelacion">5.9. Complejación y quelación</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#comparacion-de-procesos">5.10. Comparación de procesos</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#cinetica-a-que-velocidad-ocurren">5.11. Cinética: a qué velocidad ocurren</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#leyes-de-velocidad">5.11.1. Leyes de velocidad</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#que-controla-el-paso-lento">5.11.2. Qué controla el paso lento</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#capa-lixiviada-o-disolucion-y-reprecipitacion">5.11.3. ¿Capa lixiviada o disolución y reprecipitación?</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#del-laboratorio-al-campo">5.11.4. Del laboratorio al campo</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#controles-de-la-velocidad">5.12. Controles de la velocidad</a></li>
+</ul>
+  </nav></div>
+
+</div></div>
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+<div class="bd-footer-content__inner container">
+  
+  <div class="footer-item">
+    
+<p class="component-author">
+Por Edier V. Aristizábal G.
+</p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+
+  <p class="copyright">
+    
+      © Copyright 2023.
+      <br/>
+    
+  </p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+</div>
+          </footer>
+        
+
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script defer src="_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb"></script>
+<script defer src="_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb"></script>
+
+  <footer class="bd-footer">
+  </footer>
+  </body>
+</html>

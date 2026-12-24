@@ -1,0 +1,842 @@
+
+<!DOCTYPE html>
+
+
+<html lang="es" data-content_root="./" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>2. Pedología y procesos formadores del suelo &#8212; Meteorización y formación de suelos en ambientes tropicales</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="_static/styles/theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+<link href="_static/styles/pydata-sphinx-theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=03e43079" />
+    <link rel="stylesheet" type="text/css" href="_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
+    <link rel="stylesheet" type="text/css" href="_static/togglebutton.css?v=9c3e77be" />
+    <link rel="stylesheet" type="text/css" href="_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-thebe.css?v=4fa983c6" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=6a604523" />
+    <link rel="stylesheet" type="text/css" href="_static/custom.css?v=b11b0763" />
+  
+  <!-- So that users can add custom icons -->
+  <script defer src="_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb" />
+<link rel="preload" as="script" href="_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb" />
+
+    <script src="_static/documentation_options.js?v=78d55cf8"></script>
+    <script src="_static/doctools.js?v=9a2dae69"></script>
+    <script src="_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="_static/copybutton.js?v=f281be69"></script>
+    <script src="_static/scripts/sphinx-book-theme.js?v=fab101a9"></script>
+    <script>let toggleHintShow = 'Haz clic para mostrar';</script>
+    <script>let toggleHintHide = 'Haz clic para ocultar';</script>
+    <script>let toggleOpenOnPrint = 'true';</script>
+    <script src="_static/togglebutton.js?v=b8b12719"></script>
+    <script src="_static/translations.js?v=d190bf04"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="_static/design-tabs.js?v=fcb327ea"></script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script async="async" src="_static/sphinx-thebe.js?v=c100c467"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script>window.MathJax = {"options": {"processHtmlClass": "tex2jax_process|mathjax_process|math|output_area"}}</script>
+    <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = '02_pedogenesis';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <link rel="canonical" href="https://edieraristizabal.github.io/SUELOS/02_pedogenesis.html" />
+    <link rel="index" title="Índice" href="genindex.html" />
+    <link rel="search" title="Búsqueda" href="search.html" />
+    <link rel="next" title="3. El perfil de suelo y de meteorización" href="03_perfiles.html" />
+    <link rel="prev" title="1. Suelo y regolito" href="01_suelo_regolito.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="docsearch:language" content="es"/>
+  <meta name="docsearch:version" content="" />
+  
+    
+    <script src="_static/searchtools.js"></script>
+    <script src="_static/language_data.js"></script>
+    <script src="searchindex.js"></script>
+  
+  </head>
+  <body data-default-mode="">
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Saltar al contenido principal</a></div>
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Volver arriba</button>
+  
+  
+  
+  
+  <dialog id="pst-search-dialog">
+    
+<form class="bd-search d-flex align-items-center"
+      action="search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search..."
+         aria-label="Search..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Advertencia de versión"></aside>
+</div>
+
+  
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Navegación del sitio">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Búsqueda" aria-label="Búsqueda" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Búsqueda</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Búsqueda" aria-label="Búsqueda" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Búsqueda</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+    <button class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="En esta página">
+      <span class="fa-solid fa-outdent"></span>
+    </button>
+  
+</div>
+
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+    
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="intro.html">
+  
+  
+  
+  
+  
+    
+    
+      
+    
+    
+    <img src="_static/logo.png" class="logo__image only-light" alt=""/>
+    <img src="_static/logo.png" class="logo__image only-dark pst-js-only" alt=""/>
+  
+  
+    <p class="title logo__title">SUELOS</p>
+  
+</a></div>
+        <div class="sidebar-primary-item">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Búsqueda" aria-label="Búsqueda" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Búsqueda</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button></div>
+        <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
+    <div class="bd-toc-item navbar-nav active">
+        <p aria-level="2" class="caption" role="heading"><span class="caption-text">Parte I: El suelo y su perfil</span></p>
+<ul class="current nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="01_suelo_regolito.html">1. Suelo y regolito</a></li>
+<li class="toctree-l1 current active"><a class="current reference internal" href="#">2. Pedología y procesos formadores del suelo</a></li>
+<li class="toctree-l1"><a class="reference internal" href="03_perfiles.html">3. El perfil de suelo y de meteorización</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Parte II: Procesos de meteorización</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="04_meteorizacion_fisica.html">4. La roca y la meteorización física</a></li>
+<li class="toctree-l1"><a class="reference internal" href="05_meteorizacion_quimica.html">5. Meteorización química</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Parte III: Meteorización de minerales</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="06_silicatos.html">6. Meteorización de los silicatos</a></li>
+<li class="toctree-l1"><a class="reference internal" href="07_sulfuros_carbonatos.html">7. Meteorización de sulfuros y carbonatos</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Parte IV: Productos secundarios e índices</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="08_arcillas.html">8. Arcillas secundarias: mineralogía y familias</a></li>
+<li class="toctree-l1"><a class="reference internal" href="09_cic_ph.html">9. Capacidad de intercambio catiónico y pH</a></li>
+<li class="toctree-l1"><a class="reference internal" href="10_indices.html">10. Índices de meteorización química</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Parte V: Litologías y ambientes</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="11_graniticas.html">11. Meteorización de rocas graníticas</a></li>
+<li class="toctree-l1"><a class="reference internal" href="12_basicas.html">12. Meteorización de rocas básicas</a></li>
+<li class="toctree-l1"><a class="reference internal" href="13_dunitas_serpentinitas.html">13. Meteorización de dunitas y serpentinitas</a></li>
+<li class="toctree-l1"><a class="reference internal" href="14_volcanicos.html">14. Meteorización de materiales volcánicos</a></li>
+<li class="toctree-l1"><a class="reference internal" href="15_lateriticos.html">15. Suelos lateríticos</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Parte VI: Paisaje y clima</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="16_catena.html">16. La catena de suelos</a></li>
+<li class="toctree-l1"><a class="reference internal" href="17_paisaje.html">17. Meteorización y evolución del paisaje</a></li>
+<li class="toctree-l1"><a class="reference internal" href="18_clima.html">18. Meteorización de silicatos y regulación del clima</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Referencias</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="referencias.html">Referencias</a></li>
+</ul>
+
+    </div>
+</nav></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+
+<div class="sbt-scroll-pixel-helper"></div>
+
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item"><button class="sidebar-toggle primary-toggle btn btn-sm" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <span class="fa-solid fa-bars"></span>
+</button></div>
+      
+    </div>
+  
+  
+    <div class="header-article-items__end">
+      
+        <div class="header-article-item">
+
+<div class="article-header-buttons">
+
+
+
+
+
+<div class="dropdown dropdown-source-buttons">
+  <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Source repositories">
+    <i class="fab fa-github"></i>
+  </button>
+  <ul class="dropdown-menu">
+      
+      
+      
+      <li><a href="https://github.com/edieraristizabal/SUELOS" target="_blank"
+   class="btn btn-sm btn-source-repository-button dropdown-item"
+   title="Repositorio de origen"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fab fa-github"></i>
+  </span>
+<span class="btn__text-container">Repository</span>
+</a>
+</li>
+      
+      
+      
+      
+      <li><a href="https://github.com/edieraristizabal/SUELOS/issues/new?title=Issue%20on%20page%20%2F02_pedogenesis.html&body=Your%20issue%20content%20here." target="_blank"
+   class="btn btn-sm btn-source-issues-button dropdown-item"
+   title="Abrir un problema"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-lightbulb"></i>
+  </span>
+<span class="btn__text-container">Open issue</span>
+</a>
+</li>
+      
+  </ul>
+</div>
+
+
+
+
+
+
+<div class="dropdown dropdown-download-buttons">
+  <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Descarga esta pagina">
+    <i class="fas fa-download"></i>
+  </button>
+  <ul class="dropdown-menu">
+      
+      
+      
+      <li><a href="_sources/02_pedogenesis.md" target="_blank"
+   class="btn btn-sm btn-download-source-button dropdown-item"
+   title="Descargar archivo fuente"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file"></i>
+  </span>
+<span class="btn__text-container">.md</span>
+</a>
+</li>
+      
+      
+      
+      
+      <li>
+<button onclick="window.print()"
+  class="btn btn-sm btn-download-pdf-button dropdown-item"
+  title="Imprimir en PDF"
+  data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file-pdf"></i>
+  </span>
+<span class="btn__text-container">.pdf</span>
+</button>
+</li>
+      
+  </ul>
+</div>
+
+
+
+
+<button onclick="toggleFullScreen()"
+  class="btn btn-sm btn-fullscreen-button pst-navbar-icon"
+  title="Modo de pantalla completa"
+  data-bs-placement="bottom" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-expand"></i>
+  </span>
+
+</button>
+
+
+
+<button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button pst-js-only" aria-label="Tema" data-bs-title="Tema"  data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <i class="theme-switch fa-solid fa-sun                fa-lg" data-mode="light" title="Claro"></i>
+  <i class="theme-switch fa-solid fa-moon               fa-lg" data-mode="dark"  title="Oscuro"></i>
+  <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"  title="Sistema"></i>
+</button>
+
+
+<button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Búsqueda" aria-label="Búsqueda" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+</button>
+<button class="sidebar-toggle secondary-toggle btn btn-sm pst-navbar-icon" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <span class="fa-solid fa-list"></span>
+</button>
+</div></div>
+      
+    </div>
+  
+</div>
+</div>
+              
+              
+
+<div id="jb-print-docs-body" class="onlyprint">
+    <h1>Pedología y procesos formadores del suelo</h1>
+    <!-- Table of contents -->
+    <div id="print-main-content">
+        <div id="jb-print-toc">
+            
+            <div>
+                <h2> Contenido </h2>
+            </div>
+            <nav aria-label="Page">
+                <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#la-pedologia">2.1. La pedología</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#los-factores-de-formacion">2.2. Los factores de formación</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#factor-humano">2.2.1. Factor humano</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#el-modelo-de-procesos">2.3. El modelo de procesos</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#procesos-pedogeneticos-especificos">2.4. Procesos pedogenéticos específicos</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#ferralitizacion">2.4.1. Ferralitización</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#pedogenesis-progresiva-y-regresiva">2.5. Pedogénesis progresiva y regresiva</a></li>
+</ul>
+            </nav>
+        </div>
+    </div>
+</div>
+
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <section class="tex2jax_ignore mathjax_ignore" id="pedologia-y-procesos-formadores-del-suelo">
+<h1><span class="section-number">2. </span>Pedología y procesos formadores del suelo<a class="headerlink" href="#pedologia-y-procesos-formadores-del-suelo" title="Link to this heading">#</a></h1>
+<section id="la-pedologia">
+<h2><span class="section-number">2.1. </span>La pedología<a class="headerlink" href="#la-pedologia" title="Link to this heading">#</a></h2>
+<p>La <strong>pedología</strong> estudia el suelo como cuerpo natural: su morfología, génesis, clasificación y distribución. La <strong>edafología</strong> lo estudia como medio para las plantas. Para el geólogo, la pedología aporta un método de descripción riguroso y una teoría sobre cómo se organiza el regolito superior.</p>
+<p>La disciplina nació a finales del siglo XIX cuando la escuela rusa de Dokuchaev mostró que suelos sobre rocas distintas pueden parecerse si comparten clima y vegetación, y que por tanto el suelo no es un simple residuo de la roca. Sus tres tareas actuales son describir (morfología de campo y micromorfología), explicar (génesis) y ordenar (clasificación y cartografía). La clasificación moderna se apoya en propiedades medibles y no en la génesis supuesta, para que dos observadores lleguen al mismo nombre aunque discrepen sobre la historia.</p>
+<p>El geólogo debe tener presente una diferencia de enfoque. La geología del Cuaternario usa los suelos como marcadores de estabilidad y edad (paleosuelos, cronosecuencias), mientras que la pedología los estudia como sistemas funcionales. Ambas lecturas requieren saber qué rasgos se forman en siglos (materia orgánica, carbonatos incipientes), cuáles en milenios (horizontes argílicos) y cuáles en cientos de miles de años (horizontes ferrálicos gruesos).</p>
+</section>
+<section id="los-factores-de-formacion">
+<h2><span class="section-number">2.2. </span>Los factores de formación<a class="headerlink" href="#los-factores-de-formacion" title="Link to this heading">#</a></h2>
+<p><span class="bibtex-citation" id="id1">Jenny [<a class="reference internal" href="referencias.html#id69" title="Hans Jenny. Factors of Soil Formation: A System of Quantitative Pedology. McGraw-Hill, 1941.">1941</a>]</span> formalizó la idea, heredada de Dokuchaev, de que cualquier propiedad del suelo <span class="math notranslate nohighlight">\(S\)</span> es función de cinco factores de estado:</p>
+<div class="math notranslate nohighlight">
+\[S = f(cl,\ o,\ r,\ p,\ t)\]</div>
+<p>donde <span class="math notranslate nohighlight">\(cl\)</span> es el clima, <span class="math notranslate nohighlight">\(o\)</span> los organismos, <span class="math notranslate nohighlight">\(r\)</span> el relieve, <span class="math notranslate nohighlight">\(p\)</span> el material parental y <span class="math notranslate nohighlight">\(t\)</span> el tiempo. La ecuación no se resuelve analíticamente; su utilidad es metodológica. Cuando en un área varía un solo factor y los demás permanecen aproximadamente constantes se obtiene una <strong>climosecuencia</strong>, <strong>toposecuencia</strong>, <strong>litosecuencia</strong> o <strong>cronosecuencia</strong>, que permite aislar su efecto.</p>
+<div class="pst-scrollable-table-container"><table class="table" id="tab-factores">
+<caption><span class="caption-number">Tabla 2.1 </span><span class="caption-text">Factores de formación y su expresión en el trópico</span><a class="headerlink" href="#tab-factores" title="Link to this table">#</a></caption>
+<thead>
+<tr class="row-odd"><th class="head"><p>Factor</p></th>
+<th class="head"><p>Variables que actúan</p></th>
+<th class="head"><p>Efecto típico en el trópico húmedo</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Clima</p></td>
+<td><p>Temperatura, excedente hídrico, estacionalidad</p></td>
+<td><p>Cinética rápida y lavado intenso; la estacionalidad favorece hematita y moteados</p></td>
+</tr>
+<tr class="row-odd"><td><p>Organismos</p></td>
+<td><p>Raíces, hongos, bacterias, fauna, humanos</p></td>
+<td><p>CO₂ y ácidos orgánicos, mezcla (termitas, lombrices), ciclado de Ca y K</p></td>
+</tr>
+<tr class="row-even"><td><p>Relieve</p></td>
+<td><p>Pendiente, curvatura, posición, nivel freático</p></td>
+<td><p>Redistribución de agua y sedimento (catena)</p></td>
+</tr>
+<tr class="row-odd"><td><p>Material parental</p></td>
+<td><p>Mineralogía, textura, fracturas</p></td>
+<td><p>Determina el inventario de elementos y la permeabilidad inicial</p></td>
+</tr>
+<tr class="row-even"><td><p>Tiempo</p></td>
+<td><p>Edad de la superficie, tasa de erosión</p></td>
+<td><p>Superficies estables acumulan Oxisoles; laderas activas rejuvenecen</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>El clima no actúa de forma independiente: el suelo también modifica el clima al almacenar carbono, emitir gases de efecto invernadero y controlar el albedo y la evapotranspiración <span class="bibtex-citation" id="id2">[<a class="reference internal" href="referencias.html#id28" title="Giacomo Certini and Riccardo Scalenghe. The crucial interactions between climate and soil. Science of The Total Environment, 856:159169, 2023. doi:10.1016/j.scitotenv.2022.159169.">Certini and Scalenghe, 2023</a>]</span>. El efecto del clima y del tiempo puede combinarse.</p>
+<p>La formulación de Jenny supone factores <strong>independientes</strong>, cosa que rara vez se cumple: el relieve modifica el clima local, los organismos dependen del clima y del suelo, y el material parental condiciona la forma del relieve. Además, el resultado depende de la <strong>historia</strong>: un mismo conjunto actual de factores puede dar suelos distintos si uno de ellos cambió en el pasado. Por eso las cronosecuencias y climosecuencias deben verificarse con evidencia de que los demás factores fueron realmente constantes.</p>
+<div class="pst-scrollable-table-container"><table class="table" id="tab-secuencias">
+<caption><span class="caption-number">Tabla 2.2 </span><span class="caption-text">Secuencias naturales para aislar un factor</span><a class="headerlink" href="#tab-secuencias" title="Link to this table">#</a></caption>
+<thead>
+<tr class="row-odd"><th class="head"><p>Secuencia</p></th>
+<th class="head"><p>Varía</p></th>
+<th class="head"><p>Requisito</p></th>
+<th class="head"><p>Ejemplo citado en este libro</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Cronosecuencia</p></td>
+<td><p>Edad</p></td>
+<td><p>Superficies fechadas, mismo material</p></td>
+<td><p>Terrazas de Costa Rica <span class="bibtex-citation" id="id3">[<a class="reference internal" href="referencias.html#id22" title="L.N. Pincus, P.C. Ryan, F.J. Huertas, and G.E. Alvarado. The influence of soil age and regional climate on clay mineralogy and cation exchange capacity of moist tropical soils: A case study from Late Quaternary chronosequences in Costa Rica. Geoderma, 308:130–148, 2017. doi:10.1016/j.geoderma.2017.08.033.">Pincus <em>et al.</em>, 2017</a>]</span></p></td>
+</tr>
+<tr class="row-odd"><td><p>Climosecuencia</p></td>
+<td><p>Lluvia o temperatura</p></td>
+<td><p>Misma edad y material</p></td>
+<td><p>Gradientes de Hawái <span class="bibtex-citation" id="id4">[<a class="reference internal" href="referencias.html#id103" title="P. M. Vitousek and O. A. Chadwick. Pedogenic thresholds and soil process domains in basalt-derived soils. Ecosystems, 16:1379–1395, 2013. doi:10.1007/s10021-013-9690-z.">Vitousek and Chadwick, 2013</a>]</span></p></td>
+</tr>
+<tr class="row-even"><td><p>Toposecuencia</p></td>
+<td><p>Posición en la ladera</p></td>
+<td><p>Litología uniforme</p></td>
+<td><p>Catenas de Kruger <span class="bibtex-citation" id="id5">[<a class="reference internal" href="referencias.html#id89" title="Lesego Khomo, Anthony S. Hartshorn, Kevin H. Rogers, and Oliver A. Chadwick. Impact of rainfall and topography on the distribution of clays and major cations in granitic catenas of southern africa. CATENA, 87(1):119–128, 2011. URL: http://dx.doi.org/10.1016/j.catena.2011.05.017, doi:10.1016/j.catena.2011.05.017.">Khomo <em>et al.</em>, 2011</a>]</span></p></td>
+</tr>
+<tr class="row-odd"><td><p>Litosecuencia</p></td>
+<td><p>Material parental</p></td>
+<td><p>Misma superficie y clima</p></td>
+<td><p>Granito y volcaniclásticos en Puerto Rico <span class="bibtex-citation" id="id6">[<a class="reference internal" href="referencias.html#id15" title="Heather L. Buss, María Chapela Lara, Oliver W. Moore, Andrew C. Kurtz, Marjorie S. Schulz, and Art F. White. Lithological influences on contemporary and long-term regolith weathering at the Luquillo Critical Zone Observatory. Geochimica et Cosmochimica Acta, 196:224–251, 2017. doi:10.1016/j.gca.2016.09.038.">Buss <em>et al.</em>, 2017</a>]</span></p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<section id="factor-humano">
+<h3><span class="section-number">2.2.1. </span>Factor humano<a class="headerlink" href="#factor-humano" title="Link to this heading">#</a></h3>
+<p>La agricultura, la minería, la urbanización y los rellenos alteran en años lo que la pedogénesis construye en milenios. En laderas urbanas tropicales, los llenos antrópicos, las fugas de redes y los cortes son con frecuencia el factor dominante del comportamiento del perfil. Los suelos modificados por la actividad humana tienen categorías propias en la WRB (Anthrosols y Technosols) <span class="bibtex-citation" id="id7">[<a class="reference internal" href="referencias.html#id75" title="IUSS Working Group WRB. World Reference Base for Soil Resources. International soil classification system for naming soils and creating legends for soil maps. International Union of Soil Sciences, Vienna, 4 edition, 2022.">IUSS Working Group WRB, 2022</a>]</span>.</p>
+<p>Las huellas antrópicas se reconocen por límites netos y rectos, fragmentos de ladrillo, concreto o plástico, mezcla de materiales de horizontes distintos, horizontes orgánicos enterrados e inversiones de la secuencia normal. En un lleno, la densidad y la resistencia son muy variables y no siguen la tendencia con la profundidad que se espera en un perfil residual. Confundir un lleno rojizo, construido con suelo de corte, con suelo residual es un error frecuente en exploración urbana, y solo se evita con apiques continuos y con la revisión de fotografías aéreas antiguas.</p>
+</section>
+</section>
+<section id="el-modelo-de-procesos">
+<h2><span class="section-number">2.3. </span>El modelo de procesos<a class="headerlink" href="#el-modelo-de-procesos" title="Link to this heading">#</a></h2>
+<p><span class="bibtex-citation" id="id8">Simonson [<a class="reference internal" href="referencias.html#id70" title="Roy W. Simonson. Outline of a generalized theory of soil genesis. In Soil Science Society of America Proceedings, volume 23, pages 152–156. 1959.">1959</a>]</span> propuso que todo horizonte resulta de cuatro grupos de procesos que operan simultáneamente, con distinta intensidad.</p>
+<figure class="align-default" id="fig-procesos">
+<a class="reference internal image-reference" href="_images/procesos_pedogeneticos.png"><img alt="_images/procesos_pedogeneticos.png" src="_images/procesos_pedogeneticos.png" style="width: 95%;" />
+</a>
+<figcaption>
+<p><span class="caption-number">Figura 2.1 </span><span class="caption-text">El suelo como sistema abierto: factores, adiciones, pérdidas, translocaciones y transformaciones.</span><a class="headerlink" href="#fig-procesos" title="Link to this image">#</a></p>
+</figcaption>
+</figure>
+<p>Las <strong>adiciones</strong> incorporan materia al perfil: hojarasca y raíces, solutos de la lluvia, polvo, cenizas y sedimento. Las <strong>pérdidas</strong> retiran materia: lixiviación de sílice y bases hacia el agua subterránea, erosión, emisión de CO₂, N₂ y CH₄, extracción por cosechas. Las <strong>translocaciones</strong> mueven material de un horizonte a otro sin sacarlo del perfil: arcilla en suspensión, complejos organometálicos, hierro reducido, carbonatos y sales. Las <strong>transformaciones</strong> cambian la materia en el sitio: meteorización de minerales, neoformación de arcillas y óxidos, humificación.</p>
+<p>Los cuatro grupos no tienen la misma intensidad ni la misma velocidad. Las adiciones y pérdidas cambian la masa total del perfil; las translocaciones solo la redistribuyen; las transformaciones cambian la forma química y con ella la susceptibilidad a moverse. Un catión encerrado en un feldespato no se pierde hasta que la transformación lo libera, y el hierro de la biotita no migra hasta que pasa a una forma reducible o complejable.</p>
+<p>La distinción tiene consecuencias analíticas. Las pérdidas y adiciones netas se detectan con balances de masa respecto a un elemento inmóvil (<a class="reference internal" href="10_indices.html"><span class="doc">capítulo 10</span></a>); las translocaciones se reconocen porque el déficit de un horizonte reaparece como exceso en otro, de modo que la integral sobre todo el perfil es cercana a cero; las transformaciones solo se ven con mineralogía y micromorfología, porque no alteran la química total.</p>
+<p>El modelo de Simonson puede escribirse para cualquier constituyente <span class="math notranslate nohighlight">\(j\)</span> de una capa como</p>
+<div class="math notranslate nohighlight">
+\[\Delta m_j = A_j - P_j + T_{j,\text{entra}} - T_{j,\text{sale}} + F_j\]</div>
+<p>con adiciones <span class="math notranslate nohighlight">\(A\)</span>, pérdidas <span class="math notranslate nohighlight">\(P\)</span>, translocaciones <span class="math notranslate nohighlight">\(T\)</span> y formación o destrucción neta <span class="math notranslate nohighlight">\(F\)</span>. La morfología refleja el signo y la magnitud relativa de esos términos: dos suelos con igual contenido de arcilla pueden haberla obtenido por <span class="math notranslate nohighlight">\(F\)</span> (neoformación) o por <span class="math notranslate nohighlight">\(T\)</span> (iluviación).</p>
+<p>Como ejemplo, considérese el aluminio en un perfil con E y Bt. Si el E tiene un déficit y el Bt un exceso equivalente, el proceso dominante es la translocación. Si ambos tienen exceso relativo respecto a la roca, pero el balance referido a Zr es cero, el aumento de concentración se debe a la salida de otros elementos y no a ganancia de Al. Las concentraciones en porcentaje no permiten distinguir ambos casos, porque deben sumar 100 %: cuando salen sílice y bases, todo lo demás sube aunque no se mueva.</p>
+</section>
+<section id="procesos-pedogeneticos-especificos">
+<h2><span class="section-number">2.4. </span>Procesos pedogenéticos específicos<a class="headerlink" href="#procesos-pedogeneticos-especificos" title="Link to this heading">#</a></h2>
+<div class="pst-scrollable-table-container"><table class="table" id="tab-procesos">
+<caption><span class="caption-number">Tabla 2.3 </span><span class="caption-text">Principales procesos pedogenéticos</span><a class="headerlink" href="#tab-procesos" title="Link to this table">#</a></caption>
+<thead>
+<tr class="row-odd"><th class="head"><p>Proceso</p></th>
+<th class="head"><p>Mecanismo</p></th>
+<th class="head"><p>Condición favorable</p></th>
+<th class="head"><p>Horizonte o rasgo</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Humificación y melanización</p></td>
+<td><p>Descomposición y estabilización de materia orgánica</p></td>
+<td><p>Aporte vegetal, minerales reactivos</p></td>
+<td><p>A oscuro</p></td>
+</tr>
+<tr class="row-odd"><td><p>Lixiviación</p></td>
+<td><p>Remoción de solutos</p></td>
+<td><p>Precipitación mayor que evapotranspiración</p></td>
+<td><p>Descenso del pH y de la saturación de bases</p></td>
+</tr>
+<tr class="row-even"><td><p>Argiluviación</p></td>
+<td><p>Dispersión, transporte y deposición de arcilla</p></td>
+<td><p>Alternancia húmedo–seco, bajo contenido de electrolitos</p></td>
+<td><p>E sobre Bt con revestimientos de arcilla</p></td>
+</tr>
+<tr class="row-odd"><td><p>Ferralitización (laterización)</p></td>
+<td><p>Hidrólisis total, desilicificación, acumulación residual de Fe y Al</p></td>
+<td><p>Calor, lavado, larga estabilidad</p></td>
+<td><p>Bo (óxico o ferrálico)</p></td>
+</tr>
+<tr class="row-even"><td><p>Plintitización</p></td>
+<td><p>Redistribución redox de Fe con endurecimiento</p></td>
+<td><p>Nivel freático fluctuante</p></td>
+<td><p>Moteados, plintita, coraza</p></td>
+</tr>
+<tr class="row-odd"><td><p>Podzolización</p></td>
+<td><p>Movilización de Al y Fe complejados con ácidos orgánicos</p></td>
+<td><p>Arenas, vegetación ácida</p></td>
+<td><p>E blanco sobre Bh, Bs</p></td>
+</tr>
+<tr class="row-even"><td><p>Gleización</p></td>
+<td><p>Reducción de Fe en saturación prolongada</p></td>
+<td><p>Mal drenaje</p></td>
+<td><p>Colores grises y verdosos (Bg)</p></td>
+</tr>
+<tr class="row-odd"><td><p>Andolización</p></td>
+<td><p>Precipitación de minerales de orden de corto alcance y complejos con humus</p></td>
+<td><p>Ceniza volcánica, clima húmedo</p></td>
+<td><p>A grueso y oscuro, baja densidad</p></td>
+</tr>
+<tr class="row-even"><td><p>Vertisolización</p></td>
+<td><p>Expansión y contracción de esmectitas</p></td>
+<td><p>Estación seca, Ca y Mg abundantes</p></td>
+<td><p>Grietas, superficies de fricción</p></td>
+</tr>
+<tr class="row-odd"><td><p>Calcificación y salinización</p></td>
+<td><p>Precipitación de carbonatos y sales</p></td>
+<td><p>Déficit hídrico</p></td>
+<td><p>Bk, Bz</p></td>
+</tr>
+<tr class="row-even"><td><p>Pedoturbación</p></td>
+<td><p>Mezcla por fauna, raíces o arcillas</p></td>
+<td><p>Actividad biológica</p></td>
+<td><p>Borrado de la estructura heredada</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="pst-scrollable-table-container"><table class="table" id="tab-evidencias-procesos">
+<caption><span class="caption-number">Tabla 2.4 </span><span class="caption-text">Evidencias de campo, laboratorio y micromorfología</span><a class="headerlink" href="#tab-evidencias-procesos" title="Link to this table">#</a></caption>
+<thead>
+<tr class="row-odd"><th class="head"><p>Proceso</p></th>
+<th class="head"><p>Campo</p></th>
+<th class="head"><p>Laboratorio</p></th>
+<th class="head"><p>Lámina delgada</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Argiluviación</p></td>
+<td><p>Revestimientos brillantes en agregados y poros</p></td>
+<td><p>Máximo de arcilla fina en B</p></td>
+<td><p>Argilanes laminados con extinción orientada</p></td>
+</tr>
+<tr class="row-odd"><td><p>Ferralitización</p></td>
+<td><p>Estructura microgranular, friable, colores rojos</p></td>
+<td><p>CIC muy baja, pocos minerales meteorizables, Ki bajo</p></td>
+<td><p>Microagregados de óxidos y caolinita</p></td>
+</tr>
+<tr class="row-even"><td><p>Plintitización</p></td>
+<td><p>Moteados rojos que endurecen al secar</p></td>
+<td><p>Fe libre alto, razón Fe oxalato/ditionito baja</p></td>
+<td><p>Segregaciones y nódulos con bordes difusos</p></td>
+</tr>
+<tr class="row-odd"><td><p>Gleización</p></td>
+<td><p>Colores de croma bajo</p></td>
+<td><p>Fe²⁺ reactivo, potencial redox bajo</p></td>
+<td><p>Zonas empobrecidas alrededor de poros</p></td>
+</tr>
+<tr class="row-even"><td><p>Andolización</p></td>
+<td><p>Tacto untuoso, muy baja densidad</p></td>
+<td><p>Al y Fe extraíbles con oxalato</p></td>
+<td><p>Masa isótropa</p></td>
+</tr>
+<tr class="row-odd"><td><p>Vertisolización</p></td>
+<td><p>Grietas, caras de fricción</p></td>
+<td><p>Alta expansibilidad</p></td>
+<td><p>Fábrica estriada</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>La razón <strong>Fe oxalato / Fe ditionito</strong> compara el hierro mal cristalizado con el hierro libre total: es alta en suelos jóvenes, ándicos o hidromorfos y baja en suelos antiguos bien cristalizados. La WRB la usa como criterio: un horizonte plíntico exige una razón menor de 0,1 y uno nítico de al menos 0,05 <span class="bibtex-citation" id="id9">[<a class="reference internal" href="referencias.html#id75" title="IUSS Working Group WRB. World Reference Base for Soil Resources. International soil classification system for naming soils and creating legends for soil maps. International Union of Soil Sciences, Vienna, 4 edition, 2022.">IUSS Working Group WRB, 2022</a>]</span>.</p>
+<section id="ferralitizacion">
+<h3><span class="section-number">2.4.1. </span>Ferralitización<a class="headerlink" href="#ferralitizacion" title="Link to this heading">#</a></h3>
+<p>Es el proceso característico de las superficies tropicales antiguas. Los cationes alcalinos y alcalinotérreos se exportan primero, después buena parte de la sílice, y permanecen los elementos menos solubles (Fe³⁺, Al, Ti, Zr) en goethita, hematita, gibbsita y caolinita. El resultado es un suelo profundo, de estructura granular muy estable, baja capacidad de intercambio y escasa reserva de minerales meteorizables <span class="bibtex-citation" id="id10">[<a class="reference internal" href="referencias.html#id65" title="G. J. Churchman and D. J. Lowe. Alteration, formation, and occurrence of minerals in soils. In P. M. Huang, Y. Li, and M. E. Sumner, editors, Handbook of Soil Sciences. Vol. 1: Properties and Processes, pages 20.1–20.72. CRC Press, 2 edition, 2012.">Churchman and Lowe, 2012</a>]</span>.</p>
+<p>El proceso requiere tres condiciones sostenidas: un excedente de agua que mantenga baja la sílice disuelta, drenaje libre que retire los productos y una superficie lo bastante estable para que el tiempo de residencia del material sea largo. Si el drenaje se interrumpe, la sílice se acumula y predominan las esmectitas; si la erosión es rápida, el material sale del perfil con minerales primarios todavía presentes. Por eso los Ferralsoles se asocian a superficies antiguas y de bajo relieve más que a la sola temperatura actual.</p>
+<p>La estructura microgranular, o <em>pseudoarena</em>, explica una paradoja geotécnica: un suelo con más de 60 % de arcilla puede drenar como una arena porque los óxidos cementan la arcilla en agregados de décimas de milímetro. El remoldeo y la compactación destruyen parte de los agregados, por lo que la granulometría, los límites de Atterberg y la permeabilidad dependen de la preparación de la muestra y del secado previo.</p>
+<p>Un horizonte rico en arcilla puede haberla recibido por iluviación (Bt, con revestimientos en poros y agregados) o haberla formado en el sitio (arcilla residual o neoformada). La distinción requiere observar revestimientos en campo o en lámina delgada.</p>
+<p>La iluviación necesita que la arcilla se disperse, lo que ocurre cuando la concentración de electrolitos es baja y la carga neta de las partículas es suficiente para que se repelan. En horizontes ferralíticos, los óxidos de carga positiva neutralizan la carga negativa de la caolinita y mantienen la arcilla floculada, de modo que la migración casi se detiene. En muchos perfiles coexisten ambas historias: un Bt formado bajo condiciones anteriores que después se ferralitiza y pierde sus revestimientos por mezcla biológica. La ausencia actual de argilanes no prueba que nunca hubo iluviación.</p>
+</section>
+</section>
+<section id="pedogenesis-progresiva-y-regresiva">
+<h2><span class="section-number">2.5. </span>Pedogénesis progresiva y regresiva<a class="headerlink" href="#pedogenesis-progresiva-y-regresiva" title="Link to this heading">#</a></h2>
+<p>La formación de horizontes no es irreversible. La erosión trunca el perfil, los depósitos lo entierran y la fauna lo mezcla. En laderas activas el suelo se mantiene joven porque se renueva más rápido de lo que se diferencia; en superficies estables continúa madurando hasta que la reserva de minerales meteorizables se agota. Las tasas con las que la roca se convierte en suelo, y su relación con la erosión, se tratan en el <a class="reference internal" href="17_paisaje.html"><span class="doc">capítulo 17</span></a>.</p>
+<p>Puede resumirse el desarrollo como la diferencia entre la velocidad con la que se organizan horizontes y la velocidad con la que se destruyen o renuevan. La pedogénesis <strong>progresiva</strong> profundiza el perfil y aumenta su diferenciación; la <strong>regresiva</strong> la reduce por truncamiento erosivo, enterramiento o mezcla (<em>haploidización</em>). Las dos pueden alternar en un mismo sitio al cambiar la vegetación, el clima o el uso.</p>
+<p>Los paleosuelos enterrados registran episodios de estabilidad interrumpidos. Para reconocerlos se buscan un horizonte oscuro o rojizo con límite superior neto, raíces fosilizadas, estructura pedológica bajo material sin ella y discontinuidades en los índices y en las relaciones inmóviles. En laderas andinas con depósitos de vertiente y cenizas es habitual encontrar varias secuencias apiladas, cada una con su propio grado de desarrollo, y sus superficies enterradas pueden actuar como barreras hidráulicas y superficies de falla.</p>
+</section>
+</section>
+
+    <script type="text/x-thebe-config">
+    {
+        requestKernel: true,
+        binderOptions: {
+            repo: "binder-examples/jupyter-stacks-datascience",
+            ref: "master",
+        },
+        codeMirrorConfig: {
+            theme: "abcdef",
+            mode: "python"
+        },
+        kernelOptions: {
+            name: "python3",
+            path: "./."
+        },
+        predefinedOutput: true
+    }
+    </script>
+    <script>kernelName = 'python3'</script>
+
+                </article>
+              
+
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+    <a class="left-prev"
+       href="01_suelo_regolito.html"
+       title="página anterior">
+      <i class="fa-solid fa-angle-left"></i>
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">anterior</p>
+        <p class="prev-next-title"><span class="section-number">1. </span>Suelo y regolito</p>
+      </div>
+    </a>
+    <a class="right-next"
+       href="03_perfiles.html"
+       title="siguiente página">
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">siguiente</p>
+        <p class="prev-next-title"><span class="section-number">3. </span>El perfil de suelo y de meteorización</p>
+      </div>
+      <i class="fa-solid fa-angle-right"></i>
+    </a>
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item"><div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> Contenido
+  </div>
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#la-pedologia">2.1. La pedología</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#los-factores-de-formacion">2.2. Los factores de formación</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#factor-humano">2.2.1. Factor humano</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#el-modelo-de-procesos">2.3. El modelo de procesos</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#procesos-pedogeneticos-especificos">2.4. Procesos pedogenéticos específicos</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#ferralitizacion">2.4.1. Ferralitización</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#pedogenesis-progresiva-y-regresiva">2.5. Pedogénesis progresiva y regresiva</a></li>
+</ul>
+  </nav></div>
+
+</div></div>
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+<div class="bd-footer-content__inner container">
+  
+  <div class="footer-item">
+    
+<p class="component-author">
+Por Edier V. Aristizábal G.
+</p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+
+  <p class="copyright">
+    
+      © Copyright 2023.
+      <br/>
+    
+  </p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+</div>
+          </footer>
+        
+
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script defer src="_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb"></script>
+<script defer src="_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb"></script>
+
+  <footer class="bd-footer">
+  </footer>
+  </body>
+</html>

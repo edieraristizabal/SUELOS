@@ -1,0 +1,768 @@
+
+<!DOCTYPE html>
+
+
+<html lang="es" data-content_root="./" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>7. Meteorización de sulfuros y carbonatos &#8212; Meteorización y formación de suelos en ambientes tropicales</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="_static/styles/theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+<link href="_static/styles/pydata-sphinx-theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=03e43079" />
+    <link rel="stylesheet" type="text/css" href="_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
+    <link rel="stylesheet" type="text/css" href="_static/togglebutton.css?v=9c3e77be" />
+    <link rel="stylesheet" type="text/css" href="_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-thebe.css?v=4fa983c6" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=6a604523" />
+    <link rel="stylesheet" type="text/css" href="_static/custom.css?v=b11b0763" />
+  
+  <!-- So that users can add custom icons -->
+  <script defer src="_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb" />
+<link rel="preload" as="script" href="_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb" />
+
+    <script src="_static/documentation_options.js?v=78d55cf8"></script>
+    <script src="_static/doctools.js?v=9a2dae69"></script>
+    <script src="_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="_static/copybutton.js?v=f281be69"></script>
+    <script src="_static/scripts/sphinx-book-theme.js?v=fab101a9"></script>
+    <script>let toggleHintShow = 'Haz clic para mostrar';</script>
+    <script>let toggleHintHide = 'Haz clic para ocultar';</script>
+    <script>let toggleOpenOnPrint = 'true';</script>
+    <script src="_static/togglebutton.js?v=b8b12719"></script>
+    <script src="_static/translations.js?v=d190bf04"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="_static/design-tabs.js?v=fcb327ea"></script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script async="async" src="_static/sphinx-thebe.js?v=c100c467"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script>window.MathJax = {"options": {"processHtmlClass": "tex2jax_process|mathjax_process|math|output_area"}}</script>
+    <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = '07_sulfuros_carbonatos';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <link rel="canonical" href="https://edieraristizabal.github.io/SUELOS/07_sulfuros_carbonatos.html" />
+    <link rel="index" title="Índice" href="genindex.html" />
+    <link rel="search" title="Búsqueda" href="search.html" />
+    <link rel="next" title="8. Arcillas secundarias: mineralogía y familias" href="08_arcillas.html" />
+    <link rel="prev" title="6. Meteorización de los silicatos" href="06_silicatos.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="docsearch:language" content="es"/>
+  <meta name="docsearch:version" content="" />
+  
+    
+    <script src="_static/searchtools.js"></script>
+    <script src="_static/language_data.js"></script>
+    <script src="searchindex.js"></script>
+  
+  </head>
+  <body data-default-mode="">
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Saltar al contenido principal</a></div>
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Volver arriba</button>
+  
+  
+  
+  
+  <dialog id="pst-search-dialog">
+    
+<form class="bd-search d-flex align-items-center"
+      action="search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search..."
+         aria-label="Search..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Advertencia de versión"></aside>
+</div>
+
+  
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Navegación del sitio">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Búsqueda" aria-label="Búsqueda" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Búsqueda</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Búsqueda" aria-label="Búsqueda" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Búsqueda</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+    <button class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="En esta página">
+      <span class="fa-solid fa-outdent"></span>
+    </button>
+  
+</div>
+
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+    
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="intro.html">
+  
+  
+  
+  
+  
+    
+    
+      
+    
+    
+    <img src="_static/logo.png" class="logo__image only-light" alt=""/>
+    <img src="_static/logo.png" class="logo__image only-dark pst-js-only" alt=""/>
+  
+  
+    <p class="title logo__title">SUELOS</p>
+  
+</a></div>
+        <div class="sidebar-primary-item">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Búsqueda" aria-label="Búsqueda" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Búsqueda</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button></div>
+        <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
+    <div class="bd-toc-item navbar-nav active">
+        <p aria-level="2" class="caption" role="heading"><span class="caption-text">Parte I: El suelo y su perfil</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="01_suelo_regolito.html">1. Suelo y regolito</a></li>
+<li class="toctree-l1"><a class="reference internal" href="02_pedogenesis.html">2. Pedología y procesos formadores del suelo</a></li>
+<li class="toctree-l1"><a class="reference internal" href="03_perfiles.html">3. El perfil de suelo y de meteorización</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Parte II: Procesos de meteorización</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="04_meteorizacion_fisica.html">4. La roca y la meteorización física</a></li>
+<li class="toctree-l1"><a class="reference internal" href="05_meteorizacion_quimica.html">5. Meteorización química</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Parte III: Meteorización de minerales</span></p>
+<ul class="current nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="06_silicatos.html">6. Meteorización de los silicatos</a></li>
+<li class="toctree-l1 current active"><a class="current reference internal" href="#">7. Meteorización de sulfuros y carbonatos</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Parte IV: Productos secundarios e índices</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="08_arcillas.html">8. Arcillas secundarias: mineralogía y familias</a></li>
+<li class="toctree-l1"><a class="reference internal" href="09_cic_ph.html">9. Capacidad de intercambio catiónico y pH</a></li>
+<li class="toctree-l1"><a class="reference internal" href="10_indices.html">10. Índices de meteorización química</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Parte V: Litologías y ambientes</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="11_graniticas.html">11. Meteorización de rocas graníticas</a></li>
+<li class="toctree-l1"><a class="reference internal" href="12_basicas.html">12. Meteorización de rocas básicas</a></li>
+<li class="toctree-l1"><a class="reference internal" href="13_dunitas_serpentinitas.html">13. Meteorización de dunitas y serpentinitas</a></li>
+<li class="toctree-l1"><a class="reference internal" href="14_volcanicos.html">14. Meteorización de materiales volcánicos</a></li>
+<li class="toctree-l1"><a class="reference internal" href="15_lateriticos.html">15. Suelos lateríticos</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Parte VI: Paisaje y clima</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="16_catena.html">16. La catena de suelos</a></li>
+<li class="toctree-l1"><a class="reference internal" href="17_paisaje.html">17. Meteorización y evolución del paisaje</a></li>
+<li class="toctree-l1"><a class="reference internal" href="18_clima.html">18. Meteorización de silicatos y regulación del clima</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Referencias</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="referencias.html">Referencias</a></li>
+</ul>
+
+    </div>
+</nav></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+
+<div class="sbt-scroll-pixel-helper"></div>
+
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item"><button class="sidebar-toggle primary-toggle btn btn-sm" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <span class="fa-solid fa-bars"></span>
+</button></div>
+      
+    </div>
+  
+  
+    <div class="header-article-items__end">
+      
+        <div class="header-article-item">
+
+<div class="article-header-buttons">
+
+
+
+
+
+<div class="dropdown dropdown-source-buttons">
+  <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Source repositories">
+    <i class="fab fa-github"></i>
+  </button>
+  <ul class="dropdown-menu">
+      
+      
+      
+      <li><a href="https://github.com/edieraristizabal/SUELOS" target="_blank"
+   class="btn btn-sm btn-source-repository-button dropdown-item"
+   title="Repositorio de origen"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fab fa-github"></i>
+  </span>
+<span class="btn__text-container">Repository</span>
+</a>
+</li>
+      
+      
+      
+      
+      <li><a href="https://github.com/edieraristizabal/SUELOS/issues/new?title=Issue%20on%20page%20%2F07_sulfuros_carbonatos.html&body=Your%20issue%20content%20here." target="_blank"
+   class="btn btn-sm btn-source-issues-button dropdown-item"
+   title="Abrir un problema"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-lightbulb"></i>
+  </span>
+<span class="btn__text-container">Open issue</span>
+</a>
+</li>
+      
+  </ul>
+</div>
+
+
+
+
+
+
+<div class="dropdown dropdown-download-buttons">
+  <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Descarga esta pagina">
+    <i class="fas fa-download"></i>
+  </button>
+  <ul class="dropdown-menu">
+      
+      
+      
+      <li><a href="_sources/07_sulfuros_carbonatos.md" target="_blank"
+   class="btn btn-sm btn-download-source-button dropdown-item"
+   title="Descargar archivo fuente"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file"></i>
+  </span>
+<span class="btn__text-container">.md</span>
+</a>
+</li>
+      
+      
+      
+      
+      <li>
+<button onclick="window.print()"
+  class="btn btn-sm btn-download-pdf-button dropdown-item"
+  title="Imprimir en PDF"
+  data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file-pdf"></i>
+  </span>
+<span class="btn__text-container">.pdf</span>
+</button>
+</li>
+      
+  </ul>
+</div>
+
+
+
+
+<button onclick="toggleFullScreen()"
+  class="btn btn-sm btn-fullscreen-button pst-navbar-icon"
+  title="Modo de pantalla completa"
+  data-bs-placement="bottom" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-expand"></i>
+  </span>
+
+</button>
+
+
+
+<button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button pst-js-only" aria-label="Tema" data-bs-title="Tema"  data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <i class="theme-switch fa-solid fa-sun                fa-lg" data-mode="light" title="Claro"></i>
+  <i class="theme-switch fa-solid fa-moon               fa-lg" data-mode="dark"  title="Oscuro"></i>
+  <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"  title="Sistema"></i>
+</button>
+
+
+<button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Búsqueda" aria-label="Búsqueda" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+</button>
+<button class="sidebar-toggle secondary-toggle btn btn-sm pst-navbar-icon" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <span class="fa-solid fa-list"></span>
+</button>
+</div></div>
+      
+    </div>
+  
+</div>
+</div>
+              
+              
+
+<div id="jb-print-docs-body" class="onlyprint">
+    <h1>Meteorización de sulfuros y carbonatos</h1>
+    <!-- Table of contents -->
+    <div id="print-main-content">
+        <div id="jb-print-toc">
+            
+            <div>
+                <h2> Contenido </h2>
+            </div>
+            <nav aria-label="Page">
+                <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#sulfuros">7.1. Sulfuros</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#secuencia-de-reacciones">7.1.1. Secuencia de reacciones</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#cinetica-y-control-por-oxigeno">7.1.2. Cinética y control por oxígeno</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#potencial-de-acidez">7.1.3. Potencial de acidez</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#consecuencias">7.1.4. Consecuencias</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#cuando-el-sulfuro-no-se-oxida">7.1.5. Cuando el sulfuro no se oxida</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#carbonatos">7.2. Carbonatos</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#controles-de-la-tasa">7.2.1. Controles de la tasa</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#residuo-y-suelo">7.2.2. Residuo y suelo</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#karst">7.2.3. Karst</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#calcita-frente-a-dolomita">7.2.4. Calcita frente a dolomita</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#carbonatos-pedogenicos">7.2.5. Carbonatos pedogénicos</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#acido-carbonico-o-acido-sulfurico-el-balance-de-carbono">7.3. Ácido carbónico o ácido sulfúrico: el balance de carbono</a></li>
+</ul>
+            </nav>
+        </div>
+    </div>
+</div>
+
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <section class="tex2jax_ignore mathjax_ignore" id="meteorizacion-de-sulfuros-y-carbonatos">
+<h1><span class="section-number">7. </span>Meteorización de sulfuros y carbonatos<a class="headerlink" href="#meteorizacion-de-sulfuros-y-carbonatos" title="Link to this heading">#</a></h1>
+<p>Aunque los silicatos dominan en volumen, sulfuros y carbonatos reaccionan mucho más rápido y pueden controlar la química del agua de una cuenca aun cuando ocupan una fracción pequeña de la roca.</p>
+<p>La razón es cinética: las escalas de tiempo de disolución de calcita y de oxidación de pirita son de días a años, frente a milenios o más para los silicatos. En una cuenca de montaña, unos pocos por ciento de carbonato o de sulfuro diseminado pueden aportar la mayor parte del Ca y del sulfato del río, y distorsionar cualquier estimación de meteorización de silicatos que no los separe.</p>
+<section id="sulfuros">
+<h2><span class="section-number">7.1. </span>Sulfuros<a class="headerlink" href="#sulfuros" title="Link to this heading">#</a></h2>
+<p>El más común es la <strong>pirita</strong>, FeS₂, presente en lodolitas negras, rocas metamórficas de bajo grado, zonas mineralizadas y rellenos de falla. En ella el hierro es ferroso y el azufre está reducido; ambos se oxidan.</p>
+<p>Junto a la pirita aparecen pirrotita, marcasita, calcopirita, esfalerita y arsenopirita. La pirrotita se oxida más rápido que la pirita y es la causa de daños conocidos en concretos fabricados con agregados que la contienen. No todos los sulfuros generan la misma acidez: la esfalerita oxidada por oxígeno libera sulfato y Zn sin producir protones netos, mientras que la precipitación posterior del hierro es la que acidifica en los sulfuros ferrosos.</p>
+<section id="secuencia-de-reacciones">
+<h3><span class="section-number">7.1.1. </span>Secuencia de reacciones<a class="headerlink" href="#secuencia-de-reacciones" title="Link to this heading">#</a></h3>
+<p>La oxidación inicial por oxígeno es</p>
+<div class="math notranslate nohighlight">
+\[\mathrm{2FeS_2 + 7O_2 + 2H_2O \rightarrow 2Fe^{2+} + 4SO_4^{2-} + 4H^+}\]</div>
+<p>Luego el hierro ferroso se oxida:</p>
+<div class="math notranslate nohighlight">
+\[\mathrm{4Fe^{2+} + O_2 + 4H^+ \rightarrow 4Fe^{3+} + 2H_2O}\]</div>
+<p>El Fe³⁺ es un oxidante de la pirita mucho más eficaz que el O₂ a pH bajo:</p>
+<div class="math notranslate nohighlight">
+\[\mathrm{FeS_2 + 14Fe^{3+} + 8H_2O \rightarrow 15Fe^{2+} + 2SO_4^{2-} + 16H^+}\]</div>
+<p>Las bacterias acidófilas oxidantes de hierro (<em>Acidithiobacillus</em> y afines) aceleran en varios órdenes de magnitud la regeneración del Fe³⁺ y cierran un ciclo autocatalítico. El balance global, con precipitación del hierro, es</p>
+<div class="math notranslate nohighlight">
+\[\mathrm{4FeS_2 + 15O_2 + 14H_2O \rightarrow 4Fe(OH)_3 + 8SO_4^{2-} + 16H^+}\]</div>
+<p>Cada mol de pirita libera cuatro moles de protones.</p>
+<p>La secuencia tiene etapas según el pH. Cerca de la neutralidad, la oxidación es principalmente abiótica por O₂ y el hierro precipita sobre el mineral. Al bajar el pH de 4 aproximadamente, el Fe³⁺ permanece disuelto, la oxidación bacteriana del Fe²⁺ se vuelve el paso que regula todo el proceso y la velocidad aumenta bruscamente. Por eso un material sulfuroso puede parecer inerte durante meses y acidificarse de forma rápida después: la neutralización inicial se agota y el sistema cambia de régimen.</p>
+<p>Los productos secundarios indican las condiciones. La <strong>schwertmannita</strong> y la <strong>jarosita</strong> son propias de aguas ácidas y ricas en sulfato; la ferrihidrita y la goethita, de aguas menos ácidas. Sus colores amarillos y anaranjados en taludes y drenajes son un indicador de campo inmediato.</p>
+</section>
+<section id="cinetica-y-control-por-oxigeno">
+<h3><span class="section-number">7.1.2. </span>Cinética y control por oxígeno<a class="headerlink" href="#cinetica-y-control-por-oxigeno" title="Link to this heading">#</a></h3>
+<p>La oxidación por Fe³⁺ consume el oxidante mucho más rápido que la oxidación directa por O₂, pero regenerar Fe³⁺ requiere oxígeno. Por eso, en profundidad, la velocidad la controla el <strong>suministro de O₂</strong>: por difusión en el aire de los poros es unas 10⁴ veces más eficaz que por difusión en agua. Un descenso del nivel freático, una excavación o un relleno poroso pueden activar en años una reacción que estuvo detenida durante milenios. La pirita framboidal, de gran superficie, reacciona antes que los cristales cúbicos grandes.</p>
+<p>Dentro de un fragmento la reacción avanza como un frente hacia el núcleo, y el producto que se acumula ofrece una resistencia creciente a la difusión. La velocidad de un depósito de material sulfuroso depende así de la granulometría, la porosidad de aire y la temperatura, que sube porque la reacción es exotérmica y puede activar convección de aire. Las medidas de control (cubierta de baja permeabilidad, saturación permanente, encapsulado) actúan todas sobre el suministro de oxígeno.</p>
+</section>
+<section id="potencial-de-acidez">
+<h3><span class="section-number">7.1.3. </span>Potencial de acidez<a class="headerlink" href="#potencial-de-acidez" title="Link to this heading">#</a></h3>
+<p>El balance entre sulfuros y carbonatos decide si el drenaje será ácido. En términos estequiométricos, cada mol de pirita oxidada hasta Fe(OH)₃ requiere 2 moles de CaCO₃ para neutralizarse, pasando el carbono a bicarbonato:</p>
+<div class="math notranslate nohighlight">
+\[\mathrm{FeS_2 + \tfrac{15}{4}O_2 + \tfrac72 H_2O + 4CaCO_3 \rightarrow Fe(OH)_3 + 2SO_4^{2-} + 4Ca^{2+} + 4HCO_3^-}\]</div>
+<p>Si el producto final es CO₂ y no bicarbonato, bastan 2 moles de calcita. Las pruebas de contabilidad ácido–base comparan el azufre sulfurado con la capacidad neutralizante para anticipar el comportamiento de estériles y cortes.</p>
+<p>En la contabilidad ácido–base, el potencial ácido se estima como 31,25 kg de CaCO₃ equivalente por tonelada por cada 1 % de azufre sulfurado, valor que corresponde a la estequiometría de 2 moles de CaCO₃ por mol de pirita. Se compara con el potencial de neutralización medido por titulación. La prueba es estática: no informa sobre velocidades, y la calcita puede agotarse o recubrirse antes que la pirita. Por eso se complementa con ensayos cinéticos en celdas húmedas.</p>
+</section>
+<section id="consecuencias">
+<h3><span class="section-number">7.1.4. </span>Consecuencias<a class="headerlink" href="#consecuencias" title="Link to this heading">#</a></h3>
+<div class="pst-scrollable-table-container"><table class="table" id="tab-sulfuros">
+<caption><span class="caption-number">Tabla 7.1 </span><span class="caption-text">Efectos de la oxidación de sulfuros</span><a class="headerlink" href="#tab-sulfuros" title="Link to this table">#</a></caption>
+<thead>
+<tr class="row-odd"><th class="head"><p>Efecto</p></th>
+<th class="head"><p>Mecanismo</p></th>
+<th class="head"><p>Relevancia</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Drenaje ácido de roca y de minas</p></td>
+<td><p>H₂SO₄ sin neutralizar</p></td>
+<td><p>Moviliza Al y metales (Cu, Zn, As, Pb)</p></td>
+</tr>
+<tr class="row-odd"><td><p>Aceleración de la hidrólisis</p></td>
+<td><p>Protones atacan silicatos vecinos</p></td>
+<td><p>Halos de alteración intensa</p></td>
+</tr>
+<tr class="row-even"><td><p>Minerales secundarios</p></td>
+<td><p>Jarosita, schwertmannita, goethita, yeso</p></td>
+<td><p>Colores amarillos y ocres (<em>gossan</em>)</p></td>
+</tr>
+<tr class="row-odd"><td><p>Expansión y fractura</p></td>
+<td><p>Los sulfatos ocupan más volumen que el sulfuro</p></td>
+<td><p>Levantamiento de cimentaciones, desmoronamiento de lutitas</p></td>
+</tr>
+<tr class="row-even"><td><p>Pérdida de resistencia</p></td>
+<td><p>Disolución de cementos y apertura de poros</p></td>
+<td><p>Inestabilidad de taludes</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>En suelos inundados con materia orgánica y sulfato ocurre el proceso inverso: la reducción bacteriana forma sulfuros, y su drenaje posterior genera <strong>suelos sulfatados ácidos</strong>.</p>
+</section>
+<section id="cuando-el-sulfuro-no-se-oxida">
+<h3><span class="section-number">7.1.5. </span>Cuando el sulfuro no se oxida<a class="headerlink" href="#cuando-el-sulfuro-no-se-oxida" title="Link to this heading">#</a></h3>
+<p>La profundidad de la alteración y la del frente de oxidación no tienen que coincidir. En filitas grafitosas bajo un perfil laterítico en Malasia, la plagioclasa y la sericita se habían transformado en caolinita mientras la pirita y el grafito permanecían estables, señal de meteorización en condiciones anaerobias; la roca solo podía considerarse fresca unos 65 a 70 m por debajo del frente somero de oxidación <span class="bibtex-citation" id="id1">[<a class="reference internal" href="referencias.html#id88" title="E. Wiesner. Weathering beneath lateritic profiles. Bulletin of Engineering Geology and the Environment, 58(1):71–74, 1999. doi:10.1007/s100640050069.">Wiesner, 1999</a>]</span>. Un macizo de color oscuro y aspecto sano puede tener la resistencia de un suelo, y al exponerlo en una excavación la pirita todavía intacta comienza a oxidarse.</p>
+<p>La consecuencia para la exploración es que el color no basta para definir el límite de la roca fresca en formaciones grafitosas o carbonosas. Se requieren resistencia, mineralogía y contenido de azufre en profundidad. La misma advertencia vale para lutitas negras: en el testigo recién extraído parecen competentes, y en pocas semanas expuestas se abren por yeso precipitado en los planos de estratificación.</p>
+</section>
+</section>
+<section id="carbonatos">
+<h2><span class="section-number">7.2. </span>Carbonatos<a class="headerlink" href="#carbonatos" title="Link to this heading">#</a></h2>
+<p>La calcita (CaCO₃) y la dolomita (CaMg(CO₃)₂) se disuelven de forma esencialmente congruente:</p>
+<div class="math notranslate nohighlight">
+\[\mathrm{CaCO_3 + CO_2 + H_2O \rightleftharpoons Ca^{2+} + 2HCO_3^-}\]</div>
+<div class="math notranslate nohighlight">
+\[\mathrm{CaMg(CO_3)_2 + 2CO_2 + 2H_2O \rightleftharpoons Ca^{2+} + Mg^{2+} + 4HCO_3^-}\]</div>
+<p>La reacción es reversible y muy sensible al CO₂: donde el agua desgasifica en una cueva o un manantial precipitan espeleotemas y travertinos. La solubilidad del CO₂ disminuye con la temperatura, pero en el trópico húmedo la respiración del suelo eleva tanto su presión parcial y la escorrentía es tan alta que las tasas de denudación kárstica son elevadas.</p>
+<p>La disolución depende de tres mecanismos paralelos en la superficie del mineral: ataque por protones, por ácido carbónico y por agua. A pH bajo domina el primero y la velocidad la limita el transporte de H⁺ hacia la superficie, de modo que la agitación la acelera; cerca de la neutralidad y con poco CO₂ domina la reacción de superficie. En sistemas naturales el equilibrio se alcanza rápido, y el flujo exportado depende sobre todo del caudal y del CO₂ disponible.</p>
+<section id="controles-de-la-tasa">
+<h3><span class="section-number">7.2.1. </span>Controles de la tasa<a class="headerlink" href="#controles-de-la-tasa" title="Link to this heading">#</a></h3>
+<p>Los experimentos con tabletas de roca enterradas muestran que, a escala global, la precipitación anual es uno de los principales controles de la disolución de carbonatos en el suelo; a escala local, la duración de la saturación y la química del agua del suelo; la duración del experimento y el estado de la superficie de las tabletas también afectan el resultado <span class="bibtex-citation" id="id2">[<a class="reference internal" href="referencias.html#id9" title="Tsuyoshi Hattanji and Yukinori Matsukura. Factors Controlling Weathering Rates of Carbonate Rocks in Soil: An Approach from a Field Weathering Experiment. Journal of Geography (Chigaku Zasshi), 126:355–367, 2017. doi:10.5026/jgeography.126.355.">Hattanji and Matsukura, 2017</a>]</span>. En la compilación de ríos de <span class="bibtex-citation" id="id3">Bluth and Kump [<a class="reference internal" href="referencias.html#id3" title="Gregg J.S. Bluth and Lee R. Kump. Lithologic and climatologic controls of river chemistry. Geochimica et Cosmochimica Acta, 58:2341–2359, 1994. doi:10.1016/0016-7037(94)90015-9.">1994</a>]</span>, los carbonatos ocupan el extremo superior de producción de solutos, por encima de lutitas, basaltos, granitos y areniscas a escorrentía comparable.</p>
+<p>La denudación kárstica se estima de tres maneras con escalas distintas: tabletas enterradas (años, punto), carga disuelta de manantiales (años, cuenca) y nucleidos cosmogénicos de ³⁶Cl en la superficie de la roca (milenios). La primera mide la disolución en un punto del suelo y no incluye la que ocurre en profundidad; la segunda integra todo, pero requiere conocer el área de recarga, que en el karst no coincide con la cuenca topográfica. Las discrepancias entre métodos son informativas sobre dónde se concentra la disolución <span class="bibtex-citation" id="id4">[<a class="reference internal" href="referencias.html#id9" title="Tsuyoshi Hattanji and Yukinori Matsukura. Factors Controlling Weathering Rates of Carbonate Rocks in Soil: An Approach from a Field Weathering Experiment. Journal of Geography (Chigaku Zasshi), 126:355–367, 2017. doi:10.5026/jgeography.126.355.">Hattanji and Matsukura, 2017</a>]</span>.</p>
+</section>
+<section id="residuo-y-suelo">
+<h3><span class="section-number">7.2.2. </span>Residuo y suelo<a class="headerlink" href="#residuo-y-suelo" title="Link to this heading">#</a></h3>
+<p>Como la disolución no deja producto propio, el suelo sobre calizas se forma con las <strong>impurezas insolubles</strong> (arcillas, óxidos, cuarzo, pedernal) y con aportes externos. Se requiere disolver varios metros de roca para acumular unos centímetros de residuo. La <em>terra rossa</em> es un residuo enriquecido en hematita. En un perfil residual sobre caliza en Indiana dominaba la montmorillonita en toda la columna, mientras que en tills de la misma región las arcillas expansivas aumentaban hacia la zona más meteorizada a expensas de ilita y clorita <span class="bibtex-citation" id="id5">[<a class="reference internal" href="referencias.html#id79" title="Haydn H. Murray and R. K. Leininger. Effect of weathering on clay minerals. Clays and Clay Minerals, 4:340–347, 1955. doi:10.1346/ccmn.1955.0040138.">Murray and Leininger, 1955</a>]</span>.</p>
+<p>El cálculo del residuo ilustra la escala temporal. Una caliza con 2 % en masa de insolubles y densidad de 2,7 g/cm³ deja, para un residuo con densidad seca de 1,3 g/cm³, unos 4 cm de suelo por cada metro de roca disuelta. Con tasas de denudación de decenas de milímetros por milenio, un metro de <em>terra rossa</em> representa cientos de miles de años, salvo que haya aportes de polvo, cenizas o aluvión, que son muy frecuentes y que las relaciones de elementos inmóviles permiten detectar.</p>
+</section>
+<section id="karst">
+<h3><span class="section-number">7.2.3. </span>Karst<a class="headerlink" href="#karst" title="Link to this heading">#</a></h3>
+<p>La disolución a lo largo de discontinuidades genera lapiaz, dolinas, sumideros y cavernas, con drenaje subterráneo. El contacto suelo–roca es extremadamente irregular y el colapso de cavidades en el suelo es un peligro geotécnico frecuente. Se llama <strong>karst</strong> al conjunto de formas y de drenaje producido por disolución, sea cual sea la litología: en teoría toda roca es soluble, de modo que el criterio es el proceso y no el material (calizas, dolomías, evaporitas, pero también cuarcitas, rocas ultramáficas u otras, cuando la disolución domina). El término <strong>pseudokarst</strong> designa las formas semejantes (depresiones cerradas, cavidades, sumideros) generadas por procesos que no son disolución, como la erosión interna o tubificación, el colapso de tubos de lava, la fusión de hielo (termokarst) o la remoción mecánica de material, independientemente de la geología (<a class="reference internal" href="13_dunitas_serpentinitas.html"><span class="doc">capítulo 13</span></a>).</p>
+<p>El karst tropical incluye conos y torres separados por depresiones, resultado de la disolución intensa y de la incisión en macizos fracturados. Bajo cobertura, los pináculos y canales del contacto suelo–roca hacen que la profundidad de cimentación cambie metros en distancias cortas, y la erosión del suelo hacia cavidades genera bóvedas que colapsan cuando desciende el nivel freático o se concentra agua. La exploración requiere geofísica de alta densidad y perforaciones dirigidas a las anomalías.</p>
+</section>
+<section id="calcita-frente-a-dolomita">
+<h3><span class="section-number">7.2.4. </span>Calcita frente a dolomita<a class="headerlink" href="#calcita-frente-a-dolomita" title="Link to this heading">#</a></h3>
+<p>La calcita se disuelve varias veces más rápido que la dolomita lejos del equilibrio, de modo que en rocas mixtas la dolomita permanece como residuo arenoso. Las aguas de cuencas carbonatadas tienen relaciones Ca/Mg y Sr/Ca que delatan qué mineral domina y si hay <strong>precipitación secundaria</strong> de calcita, que retira Ca y deja Mg en solución.</p>
+<p>En campo se distinguen por la efervescencia con ácido clorhídrico diluido, inmediata en calcita y débil o solo con polvo en dolomita. La diferencia de velocidades produce en rocas dolomíticas una arena de cristales sueltos por disolución preferente de los bordes de grano, material sin cohesión que puede fluir hacia excavaciones subterráneas.</p>
+</section>
+<section id="carbonatos-pedogenicos">
+<h3><span class="section-number">7.2.5. </span>Carbonatos pedogénicos<a class="headerlink" href="#carbonatos-pedogenicos" title="Link to this heading">#</a></h3>
+<p>En climas con déficit hídrico el Ca liberado por silicatos o aportado por polvo precipita en el perfil como <strong>carbonato pedogénico</strong> (horizonte cálcico, <em>calcreta</em>). Si el Ca proviene de silicatos, ese carbonato almacena CO₂ atmosférico; si proviene de disolver un carbonato previo, no hay ganancia neta.</p>
+<p>Se reconocen como revestimientos bajo los clastos, filamentos, nódulos y capas endurecidas, con una secuencia de desarrollo que crece con la edad y sirve como cronómetro relativo. Sus isótopos de carbono reflejan la proporción de plantas C3 y C4 y sus isótopos de oxígeno la composición del agua, por lo que se usan en reconstrucciones paleoambientales. Son raros en el trópico húmedo, pero aparecen en valles interandinos secos.</p>
+</section>
+</section>
+<section id="acido-carbonico-o-acido-sulfurico-el-balance-de-carbono">
+<h2><span class="section-number">7.3. </span>Ácido carbónico o ácido sulfúrico: el balance de carbono<a class="headerlink" href="#acido-carbonico-o-acido-sulfurico-el-balance-de-carbono" title="Link to this heading">#</a></h2>
+<p>La identidad del ácido cambia el efecto climático de la meteorización.</p>
+<div class="pst-scrollable-table-container"><table class="table" id="tab-balance-co2">
+<caption><span class="caption-number">Tabla 7.2 </span><span class="caption-text">Efecto sobre el CO₂ atmosférico según mineral y ácido</span><a class="headerlink" href="#tab-balance-co2" title="Link to this table">#</a></caption>
+<thead>
+<tr class="row-odd"><th class="head"><p>Caso</p></th>
+<th class="head"><p>Reacción resumida</p></th>
+<th class="head"><p>Efecto neto a escala de 10⁵–10⁶ años</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Carbonato + H₂CO₃</p></td>
+<td><p><span class="math notranslate nohighlight">\(\mathrm{CaCO_3 + H_2CO_3 \rightarrow Ca^{2+} + 2HCO_3^-}\)</span></p></td>
+<td><p>Nulo: el CO₂ vuelve al precipitar el carbonato marino</p></td>
+</tr>
+<tr class="row-odd"><td><p>Carbonato + H₂SO₄</p></td>
+<td><p><span class="math notranslate nohighlight">\(\mathrm{2CaCO_3 + H_2SO_4 \rightarrow 2Ca^{2+} + 2HCO_3^- + SO_4^{2-}}\)</span></p></td>
+<td><p>Fuente de CO₂</p></td>
+</tr>
+<tr class="row-even"><td><p>Silicato de Ca o Mg + H₂CO₃</p></td>
+<td><p><span class="math notranslate nohighlight">\(\mathrm{CaSiO_3 + 2CO_2 + H_2O \rightarrow Ca^{2+} + 2HCO_3^- + SiO_2}\)</span></p></td>
+<td><p>Sumidero de CO₂</p></td>
+</tr>
+<tr class="row-odd"><td><p>Silicato + H₂SO₄</p></td>
+<td><p><span class="math notranslate nohighlight">\(\mathrm{CaSiO_3 + H_2SO_4 \rightarrow Ca^{2+} + SO_4^{2-} + SiO_2 + H_2O}\)</span></p></td>
+<td><p>No consume CO₂</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>El desarrollo completo de este balance está en el <a class="reference internal" href="18_clima.html"><span class="doc">capítulo 18</span></a>.</p>
+</section>
+</section>
+
+    <script type="text/x-thebe-config">
+    {
+        requestKernel: true,
+        binderOptions: {
+            repo: "binder-examples/jupyter-stacks-datascience",
+            ref: "master",
+        },
+        codeMirrorConfig: {
+            theme: "abcdef",
+            mode: "python"
+        },
+        kernelOptions: {
+            name: "python3",
+            path: "./."
+        },
+        predefinedOutput: true
+    }
+    </script>
+    <script>kernelName = 'python3'</script>
+
+                </article>
+              
+
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+    <a class="left-prev"
+       href="06_silicatos.html"
+       title="página anterior">
+      <i class="fa-solid fa-angle-left"></i>
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">anterior</p>
+        <p class="prev-next-title"><span class="section-number">6. </span>Meteorización de los silicatos</p>
+      </div>
+    </a>
+    <a class="right-next"
+       href="08_arcillas.html"
+       title="siguiente página">
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">siguiente</p>
+        <p class="prev-next-title"><span class="section-number">8. </span>Arcillas secundarias: mineralogía y familias</p>
+      </div>
+      <i class="fa-solid fa-angle-right"></i>
+    </a>
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item"><div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> Contenido
+  </div>
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#sulfuros">7.1. Sulfuros</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#secuencia-de-reacciones">7.1.1. Secuencia de reacciones</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#cinetica-y-control-por-oxigeno">7.1.2. Cinética y control por oxígeno</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#potencial-de-acidez">7.1.3. Potencial de acidez</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#consecuencias">7.1.4. Consecuencias</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#cuando-el-sulfuro-no-se-oxida">7.1.5. Cuando el sulfuro no se oxida</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#carbonatos">7.2. Carbonatos</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#controles-de-la-tasa">7.2.1. Controles de la tasa</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#residuo-y-suelo">7.2.2. Residuo y suelo</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#karst">7.2.3. Karst</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#calcita-frente-a-dolomita">7.2.4. Calcita frente a dolomita</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#carbonatos-pedogenicos">7.2.5. Carbonatos pedogénicos</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#acido-carbonico-o-acido-sulfurico-el-balance-de-carbono">7.3. Ácido carbónico o ácido sulfúrico: el balance de carbono</a></li>
+</ul>
+  </nav></div>
+
+</div></div>
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+<div class="bd-footer-content__inner container">
+  
+  <div class="footer-item">
+    
+<p class="component-author">
+Por Edier V. Aristizábal G.
+</p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+
+  <p class="copyright">
+    
+      © Copyright 2023.
+      <br/>
+    
+  </p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+</div>
+          </footer>
+        
+
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script defer src="_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb"></script>
+<script defer src="_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb"></script>
+
+  <footer class="bd-footer">
+  </footer>
+  </body>
+</html>
