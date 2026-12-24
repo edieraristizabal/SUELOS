@@ -114,7 +114,7 @@ Los calificadores principales describen rasgos típicos del grupo y se escriben 
 
 Los esquemas de ingeniería responden a una pregunta distinta: ¿cómo se comporta el material al excavarlo, fundar sobre él o dejarlo en un talud? {cite:t}`little1969` propuso para suelos residuales tropicales una graduación en seis clases que está en la base de los sistemas posteriores.
 
-Todos estos esquemas comparten dos supuestos que conviene verificar: que el material es residual y que la meteorización decrece hacia abajo. Ambos fallan con frecuencia. En coluviones meteorizados el grado puede invertirse; en rocas bandeadas o falladas se intercalan franjas de grado V dentro de roca de grado II; y en rocas carbonatadas el paso de suelo a roca es abrupto, sin grados intermedios. Ante esos casos es preferible cartografiar unidades de material con sus propiedades medidas antes que forzar una secuencia de grados.
+Todos estos esquemas comparten dos supuestos que conviene verificar: que el material es residual y que la meteorización decrece hacia abajo. Ambos fallan con frecuencia. En depósitos de vertiente meteorizados el grado puede invertirse; en rocas bandeadas o falladas se intercalan franjas de grado V dentro de roca de grado II; y en rocas carbonatadas el paso de suelo a roca es abrupto, sin grados intermedios. Ante esos casos es preferible cartografiar unidades de material con sus propiedades medidas antes que forzar una secuencia de grados.
 
 ### Historia de las clasificaciones
 

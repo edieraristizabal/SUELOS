@@ -179,7 +179,7 @@ La comparación con las tefras jóvenes muestra que «origen volcánico» no def
 Las cubiertas de ceniza mantelan buena parte de las cordilleras colombianas, sobre basamentos muy variados. Tres preguntas ordenan la descripción de un perfil andino:
 
 1. **¿Hay discontinuidad del material parental?** La delatan un salto de la relación Ti/Zr, minerales volcánicos frescos sobre saprolito muy alterado, cambios de densidad y líneas de piedra.
-2. **¿La cobertura es primaria o retrabajada?** En laderas, las cenizas se redistribuyen; el espesor varía con la curvatura y la pendiente, y los depósitos coluviales mezclan tefra y saprolito.
+2. **¿La cobertura es primaria o retrabajada?** En laderas, las cenizas se redistribuyen; el espesor varía con la curvatura y la pendiente, y los depósitos de vertiente mezclan tefra y saprolito.
 3. **¿Qué coloide domina?** De ello dependen la CIC, el pH, la fijación de fósforo, la sensibilidad y el protocolo de laboratorio.
 
 :::{note}

@@ -69,7 +69,7 @@ Perfil laterítico completo. La coraza puede faltar o haber sido exhumada.
 | Zona pálida | Blanca a gris, pobre en Fe | Reducción y exportación de Fe |
 | Zona moteada | Manchas y concentraciones rojas y ocres | Redistribución redox |
 | Coraza nodular, vermiforme o pisolítica | Cementación por hematita y goethita | Acumulación, deshidratación, disolución y reprecipitación |
-| Cobertura móvil | Nódulos sueltos, suelo arcilloso, a veces *stone line* | Degradación de la coraza, bioturbación, coluviación |
+| Cobertura móvil | Nódulos sueltos, suelo arcilloso, a veces *stone line* | Degradación de la coraza, bioturbación, lavado y reptación en ladera |
 ```
 
 La coraza no es un estado final inmóvil. En su base puede seguir avanzando sobre la zona moteada mientras en el techo se desmantela: los óxidos se disuelven bajo la influencia de la materia orgánica, la hematita se rehidrata a goethita y se liberan nódulos que alimentan la cobertura.
@@ -102,7 +102,7 @@ Meteorización en capas concéntricas (de cebolla) conservada en una laterita: l
 
 Si la erosión o el descenso del nivel de base exponen la plintita, esta se seca y endurece. Una coraza formada en una depresión resiste luego más que las laderas vecinas y puede terminar coronando mesetas (**inversión del relieve**). Las superficies escalonadas con corazas de distinta edad son por ello marcadores geomorfológicos de antiguos niveles de base.
 
-La secuencia tiene implicaciones para la cartografía: una coraza en una cima actual puede registrar un antiguo fondo de valle, y los clastos ferruginosos en coluviones aguas abajo indican su desmantelamiento. Para reconstruir la historia se combinan la morfología escalonada, la petrografía de los óxidos y las edades de las distintas generaciones.
+La secuencia tiene implicaciones para la cartografía: una coraza en una cima actual puede registrar un antiguo fondo de valle, y los clastos ferruginosos en depósitos de vertiente aguas abajo indican su desmantelamiento. Para reconstruir la historia se combinan la morfología escalonada, la petrografía de los óxidos y las edades de las distintas generaciones.
 
 ## ¿Hierro o aluminio?
 

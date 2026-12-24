@@ -29,7 +29,7 @@ Cada posición combina una pendiente, una curvatura y un balance de materia. En 
 Modelo de nueve unidades de la superficie del terreno, redibujado de forma simplificada a partir del concepto de {cite:t}`dalrymple1968`.
 ```
 
-Su valor práctico es obligar a preguntar qué proceso domina cada tramo: infiltración y lavado vertical, lixiviación lateral, reptación, caída, transporte en masa, depósito coluvial, depósito aluvial o erosión de la orilla. En laderas andinas, con quiebres múltiples y depósitos de movimientos en masa, es frecuente encontrar varias secuencias anidadas.
+Su valor práctico es obligar a preguntar qué proceso domina cada tramo: infiltración y lavado vertical, lixiviación lateral, reptación, caída, transporte en masa, depósito de vertiente, depósito aluvial o erosión de la orilla. En laderas andinas, con quiebres múltiples y depósitos de movimientos en masa, es frecuente encontrar varias secuencias anidadas.
 
 ### Curvatura y convergencia
 
@@ -148,6 +148,6 @@ La posición de los puntos debe fijarse según los cambios de forma y no a dista
 
 ## Aplicaciones
 
-En **cartografía**, la catena es la base de la predicción de suelos a partir de atributos del terreno. En **amenaza por movimientos en masa**, localiza dónde converge el agua, dónde hay coluviones sobre saprolito y dónde los contrastes de permeabilidad generan presiones de poro. En **hidrología**, explica por qué la escorrentía por saturación nace en las posiciones bajas. En **exploración geoquímica**, indica cómo se dispersan lateralmente los elementos desde una mineralización.
+En **cartografía**, la catena es la base de la predicción de suelos a partir de atributos del terreno. En **amenaza por movimientos en masa**, localiza dónde converge el agua, dónde hay depósitos de vertiente sobre saprolito y dónde los contrastes de permeabilidad generan presiones de poro. En **hidrología**, explica por qué la escorrentía por saturación nace en las posiciones bajas. En **exploración geoquímica**, indica cómo se dispersan lateralmente los elementos desde una mineralización.
 
 En los modelos físicos de estabilidad de laderas, la catena aporta la distribución espacial de espesor, conductividad y resistencia que suele suponerse uniforme. Asignar parámetros por posición topográfica y material, y no solo por unidad geológica, es una mejora de bajo costo cuando se dispone de unas pocas transectas bien descritas.

@@ -22,7 +22,8 @@ Libro web en español (Jupyter Book 1.x) para pregrado avanzado y posgrado en ge
 - El CIA publicado de la muestra M69B (9) parece errata; el cálculo da ~49.
 
 ## Registro de cambios
-- 2026-12-24: capítulo 1: se distingue «depósito de vertiente» (gravedad) de «coluvial» (erosión y lavado de ladera) en texto, tablas y figura `insitu_transportado`. Pendiente: revisar el uso de «coluvión» en los demás capítulos (p. ej. 16 catena y figuras de `figuras.py` línea ~548 y `figuras2.py`).
+- 2026-12-24: capítulo 1: se distingue «depósito de vertiente» (gravedad) de «coluvial» (erosión y lavado de ladera) en texto, tablas y figura `insitu_transportado`. 
+- 2026-12-24: «coluvión/coluvial» revisado en los capítulos 2, 3, 14, 15 y 16: lo generado por gravedad pasa a «depósito de vertiente»; se conserva «coluvial» donde se habla de lavado y acumulación al pie de ladera (catena, tabla 16 y figuras).
 - 2026-12-20: definición del protón (H⁺, hidronio, pH) en `intro.md` y en el capítulo 5, donde se usa «ataque protónico».
 - 2026-12-20: fotografías de Wikimedia Commons (licencias en cada pie) junto a los esquemas de los capítulos 1, 3 y 11 (saprolito, monolito de Alisol, bloques graníticos). Los gráficos cuantitativos (Eh-pH, CIA, cinética, CIC, etc.) se mantienen porque no tienen equivalente fotográfico.
 - 2026-12-20: capítulo 4: el esquema de mecanismos de meteorización física se sustituye por cuatro fotografías de Wikimedia Commons (gelifracción, exfoliación, tafoni, raíces) con créditos y licencias en el pie; se retira `images/meteorizacion_fisica.png`. Las figuras de Pinterest del curso de Geomorfología no se usaron porque son de terceros con marca de agua.
