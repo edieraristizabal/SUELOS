@@ -4,8 +4,6 @@ Los silicatos constituyen cerca del 90 % de la corteza. Su meteorización produc
 
 Para cada grupo se examinan tres preguntas: qué enlaces se rompen primero, qué productos se forman según el drenaje y cómo se reconoce la alteración en muestra de mano y lámina delgada. La respuesta combina química (qué es soluble), estructura (qué parte de la red puede heredarse) y microambiente (cuánta agua llega al grano).
 
-## Estructura y resistencia
-
 La unidad básica es el tetraedro $\mathrm{SiO_4^{4-}}$. El grado en que los tetraedros comparten oxígenos define las familias.
 
 ```{table} Familias de silicatos y vulnerabilidad
@@ -23,8 +21,6 @@ La unidad básica es el tetraedro $\mathrm{SiO_4^{4-}}$. El grado en que los tet
 ```
 
 A mayor polimerización, más enlaces Si–O deben romperse para desintegrar la estructura. La sustitución de Si por Al debilita la red, porque el enlace Al–O es menos fuerte y requiere cationes compensadores.
-
-### Por qué unos enlaces ceden antes
 
 En términos atómicos, la velocidad la limita la ruptura del enlace más difícil que mantiene unida la estructura. Los cationes en sitios octaédricos o interlaminares salen con rapidez porque sus enlaces son débiles y el protón puede sustituirlos; las uniones Al–O–Si se rompen con más facilidad que las Si–O–Si; y cuanto más tetraedros comparta cada tetraedro, más rupturas se necesitan para liberar una unidad de sílice. De ahí que la anortita (Al/Si = 1, todos los puentes Si–O–Al) se disuelva mucho antes que la albita (Al/Si = 1/3), y que el olivino, sin puentes Si–O–Si, sea el más rápido {cite:p}`wilson2004`.
 
@@ -58,13 +54,11 @@ La explicación habitual es que los minerales formados a mayor temperatura está
 
 Son valores teóricos derivados de tasas de laboratorio, que sirven para comparar minerales; en campo las tasas son mucho menores {cite:p}`white2003`.
 
-## Mecanismos de transformación
+## Mecanismos
 
 Los estudios de microscopía distinguen tres vías {cite:p}`velde2008,delvigne1998`. En la **disolución–precipitación**, el primario se disuelve y el secundario cristaliza desde la solución, a veces a distancia, dejando figuras de corrosión (*etch pits*). En la **transformación** o herencia estructural, parte de la red se conserva, como en el paso de biotita a vermiculita. En las reacciones **topotácticas**, el producto crece con orientación cristalográfica controlada por el precursor. Las tres pueden coexistir en una misma lámina delgada.
 
 La distinción tiene consecuencias para los balances. En la disolución–precipitación el Al puede desplazarse micrómetros o metros antes de precipitar, y los revestimientos de halloysita o gibbsita en poros alejados del feldespato lo demuestran. En la transformación el producto permanece en el sitio, ocupa el volumen del grano y conserva su forma. En el campo, los **pseudomorfos** blandos de feldespato o biotita son la prueba de que la roca se alteró sin cambiar de volumen.
-
-### Meteorización en el grano: lo que muestra la lámina
 
 La secuencia de alteración de un grano puede describirse por su **estado y patrón**: inalterado, con alteración en bordes y fracturas (patrón de red), con alteración irregular en parches, con un núcleo relicto o completamente pseudomorfizado. El atlas de {cite:t}`delvigne1998` sistematiza esta terminología. Registrar el porcentaje relicto de cada mineral a lo largo del perfil permite cuantificar la secuencia real de destrucción, que no siempre coincide con la serie teórica porque cada grano vive en un **microsistema** propio: según esté junto a una fractura abierta o encerrado en cuarzo, su solución de poro es distinta {cite:p}`velde2008,wilson1999`.
 
@@ -88,8 +82,6 @@ La alteración comienza en maclas, exsoluciones y dislocaciones. La sericitizaci
 
 La aritmética de las tres ecuaciones permite anticipar el quimismo del agua. Una cuenca donde domina la meteorización de plagioclasa sódica a caolinita exporta Na⁺, HCO₃⁻ y H₄SiO₄ en proporción aproximada 1:1:2. Si la relación H₄SiO₄/Na⁺ medida es menor, parte de la sílice está quedando en esmectita; si se aproxima a 3, el producto es gibbsita. Las desviaciones deben interpretarse tras restar el aporte de la lluvia y considerar la sílice absorbida por las plantas y devuelta como fitolitos.
 
-### Qué arcilla produce el feldespato
-
 ```{figure} images/estabilidad_feldespato.png
 :name: fig-estabilidad
 :width: 80%
@@ -100,8 +92,6 @@ Campos de estabilidad esquemáticos en el sistema K₂O–Al₂O₃–SiO₂–H
 Al aumentar el lavado, bajan simultáneamente la actividad de sílice y la relación K⁺/H⁺, y la solución se desplaza desde el campo del feldespato hacia el de la caolinita y finalmente el de la gibbsita. En el trópico es común que aparezca primero halloysita y que la caolinita predomine en los estados avanzados {cite:p}`aristizabal2005,joussein2005`.
 
 El diagrama se lee por trayectorias. Un agua que entra muy diluida y reacciona con feldespato en un sistema cerrado se desplaza desde la esquina inferior izquierda: precipita primero gibbsita, al acumular sílice pasa a caolinita y, si el tiempo es suficiente, alcanza el campo de la mica o la esmectita. En un sistema abierto y lavado, la solución es renovada antes de avanzar y el producto queda detenido en gibbsita o caolinita. El espesor de un perfil reproduce esta secuencia invertida: arriba, el agua es nueva y agresiva; abajo, evolucionada y más cercana a la saturación.
-
-### Composición y orden de destrucción en las plagioclasas
 
 La plagioclasa es una solución sólida entre albita y anortita. Al ser la fracción cálcica más soluble, en cristales zonados los núcleos cálcicos desaparecen antes que los bordes sódicos y dejan granos huecos; en intercrecimientos, las láminas ricas en Ca se disuelven preferentemente. Los feldespatos alcalinos, con exsoluciones pertíticas, se corroen a lo largo de las lamelas sódicas {cite:p}`wilson2004`.
 
@@ -128,8 +118,6 @@ El aumento de volumen que acompaña las primeras etapas es el principal mecanism
 La clorita sigue una ruta análoga: pierde la lámina hidroxílica interlaminar y pasa a interestratificados clorita–vermiculita {cite:p}`wilson1999`.
 
 El comportamiento de la biotita cambia con la posición en el perfil. En la base, con poca agua y oxígeno limitado, predomina la oxidación parcial con pérdida lenta de K, que expande el cristal y fractura la roca. En el saprolito, con lavado activo, aparecen hidrobiotita y vermiculita. Cerca de la superficie la estructura 2:1 se destruye y quedan láminas de caolinita y goethita. En corte fresco, la secuencia se lee como paso de láminas negras elásticas a láminas bronceadas, luego doradas y sin elasticidad, y finalmente blanquecinas u ocres.
-
-### Interestratificados y el destino del potasio
 
 Entre la biotita y la vermiculita aparece con frecuencia la **hidrobiotita**, interestratificado regular de ambas. La transformación puede ser topotáctica en la base del perfil, donde se conserva el armazón 2:1, y por disolución y precipitación de halloysita o caolinita más arriba {cite:p}`wilson2004`. El K liberado es absorbido por las plantas o fijado de nuevo en vermiculitas, lo que explica que la pérdida de K en el perfil sea mucho más lenta que la de Na y Ca.
 
@@ -158,8 +146,6 @@ $$\mathrm{Mg_2SiO_4 + 4CO_2 + 4H_2O \rightarrow 2Mg^{2+} + 4HCO_3^- + H_4SiO_4}$
 El componente fayalítico se oxida y precipita óxidos de hierro en las fracturas. El producto pardo-rojizo conocido como **iddingsita** es una mezcla submicroscópica de esmectita y goethita orientada según el cristal original.
 
 La rapidez tiene explicación estructural: los tetraedros están aislados, de modo que basta extraer los cationes octaédricos para que la red se desintegre, sin romper enlaces Si–O–Si. La disolución libera Mg y sílice en proporción 2:1 y consume cuatro moles de CO₂ por mol de mineral, la mayor capacidad entre los silicatos comunes. Por ello el olivino es el candidato principal en las propuestas de captura de carbono por meteorización acelerada, limitadas en la práctica por el tamaño de grano, el agua disponible y la liberación de Ni y Cr ({doc}`capítulo 18 <18_clima>`).
-
-### Alteración orientada de olivino y piroxeno
 
 Los estudios de microscopía electrónica muestran que parte de la alteración no pasa por la disolución completa. En el olivino se forman canales de disolución que se rellenan con cristales de saponita orientados respecto al mineral huésped, acompañados de goethita; en una segunda etapa el agua circula con más libertad por los canales y ambas fases siguen creciendo. En piroxenos se ha descrito el paso de hedenbergita a nontronita con continuidad óptica y volumen constante {cite:p}`wilson2004`. La forma y la orientación del producto informan así sobre el mecanismo, algo que un análisis químico total no puede distinguir.
 
