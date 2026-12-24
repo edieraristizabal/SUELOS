@@ -92,7 +92,7 @@ De abajo hacia arriba se distinguen la roca serpentinizada con fracturas oxidada
 
 ## Espesor: no siempre perfiles delgados
 
-La falta de cuarzo y de un armazón residual, el colapso y el sellado de poros por óxidos tienden a limitar el espesor y a generar un material poco resistente a la erosión en laderas empinadas. Pero en superficies estables y roca fracturada las lateritas ultramáficas alcanzan decenas de metros, y en el Valle de Aburrá se reportan de 50 a 80 m sobre rocas ultrabásicas y metamórficas {cite:p}`aristizabal2005`. El espesor es el balance local entre avance del frente y erosión.
+La falta de cuarzo y de un armazón residual, el colapso y el sellado de poros por óxidos tienden a limitar el espesor y a generar un material poco resistente a la erosión en laderas empinadas. El espesor es el balance local entre avance del frente y erosión.
 
 La observación de perfiles delgados en laderas activas y muy gruesos en mesetas sobre el mismo tipo de roca es un ejemplo directo de la distinción entre regímenes limitados por transporte y por erosión ({doc}`capítulo 17 <17_paisaje>`). En orógenos como la Cordillera Central, la conservación de perfiles profundos apunta a remanentes de superficies de baja erosión, que la incisión posterior va consumiendo.
 
@@ -110,9 +110,9 @@ Para la meteorización esto implica que la roca de partida no es una dunita homo
 
 Para el trabajo de campo, la recomendación es cartografiar dentro del cuerpo dominios por mineralogía y fábrica, muestrear en cada uno la roca más fresca y evitar usar un único análisis como protolito de todos los perfiles.
 
-## Formas kársticas y pseudokarst
+## Pseudokarst en rocas ultramáficas
 
-Las peridotitas serpentinizadas pueden desarrollar dolinas, sumideros, conductos y cavidades. Se invocan dos mecanismos complementarios: la **disolución química** de brucita, olivino y serpentina, que retira la mayor parte de la masa, y la **erosión interna** (tubificación) del residuo ferruginoso poco cohesivo, con colapso de los techos. Como en estas formas interviene la disolución de la roca, corresponden a **karst** aunque la roca no sea carbonatada, pues el criterio es el proceso y no la litología; solo se hablaría de **pseudokarst** cuando una cavidad se generara únicamente por erosión interna u otro proceso no disolutivo (ver el {doc}`capítulo 7 <07_sulfuros_carbonatos>`). Su desarrollo es muy heterogéneo porque depende de la densidad de fracturas y cizallas, del grado de serpentinización, de la proporción de brucita y talco, del drenaje y del sellado por óxidos y esmectitas.
+Las peridotitas serpentinizadas pueden desarrollar dolinas, sumideros, conductos y cavidades. En los cuerpos ultramáficos del Valle de Aburrá estas formas son **pseudokarst** y no karst, porque el proceso principal que las genera no es la disolución sino la **hidrólisis** de olivino, piroxeno y serpentina, que transforma la roca en un saprolito y un residuo ferruginoso poco cohesivo. Sobre ese residuo actúa después la **erosión interna** (tubificación), que lo arrastra hacia conductos y provoca el colapso de los techos. La disolución interviene en mucho menor grado, sobre todo la de los carbonatos secundarios (magnesita, calcita y dolomita) que precipitan en fracturas y en el saprolito; por ser secundaria y subordinada no cambia la clasificación, pues el criterio es el proceso dominante y no la litología (ver el {doc}`capítulo 7 <07_sulfuros_carbonatos>`). Su desarrollo es muy heterogéneo porque depende de la densidad de fracturas y cizallas, del grado de serpentinización, de la proporción de brucita y talco, del drenaje y del sellado por óxidos y esmectitas.
 
 La exploración de estas cavidades combina fotointerpretación de depresiones cerradas, georradar y resistividad, y sondeos de verificación. Los cambios de drenaje producidos por obras (cortes que interceptan flujo, descargas concentradas de agua lluvia, fugas) pueden activar la tubificación en pocos años, por lo que el manejo del agua es la principal medida preventiva.
 
@@ -135,6 +135,6 @@ La vegetación sobre estos suelos es a menudo rala y distinta de la circundante,
 
 ## Implicaciones geotécnicas
 
-La serpentinita cizallada contiene talco y serpentina alineados con fricción residual muy baja; combinada con esmectitas en zonas mal drenadas, produce deslizamientos lentos y profundos. El saprolito ultramáfico es muy compresible y de baja densidad seca. Las cavidades kársticas y las de erosión interna introducen riesgo de colapso y vías de flujo rápido. Las fibras de crisotilo y anfíboles asbestiformes obligan a medidas de protección durante la excavación.
+La serpentinita cizallada contiene talco y serpentina alineados con fricción residual muy baja; combinada con esmectitas en zonas mal drenadas, produce deslizamientos lentos y profundos. El saprolito ultramáfico es muy compresible y de baja densidad seca. Las cavidades pseudokársticas introducen riesgo de colapso y vías de flujo rápido. Las fibras de crisotilo y anfíboles asbestiformes obligan a medidas de protección durante la excavación.
 
 Los parámetros de diseño deben obtenerse en las superficies cizalladas y no en la roca intacta: la resistencia residual medida en ensayos de corte anular sobre el material de las zonas de falla es la pertinente para deslizamientos reactivados. En excavaciones se esperan cambios bruscos de excavabilidad entre lentes competentes y matriz alterada.
