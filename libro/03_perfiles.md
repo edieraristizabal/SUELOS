@@ -4,6 +4,8 @@ El **perfil** es la sección vertical desde la superficie hasta la roca fresca. 
 
 Ninguna de las dos es una versión simplificada de la otra. El mismo metro de material puede ser un horizonte B óxico para el pedólogo y suelo residual de grado VI para el geotecnista; los 30 m subyacentes son un único horizonte C para el primero y, para el segundo, varias zonas con comportamientos muy distintos. Un informe completo de un sitio tropical suele necesitar ambos lenguajes y una tabla de correspondencia explícita.
 
+## Horizontes según la pedología
+
 ```{figure} images/horizontes.png
 :name: fig-horizontes
 :width: 85%
@@ -114,6 +116,8 @@ Los esquemas de ingeniería responden a una pregunta distinta: ¿cómo se compor
 
 Todos estos esquemas comparten dos supuestos que conviene verificar: que el material es residual y que la meteorización decrece hacia abajo. Ambos fallan con frecuencia. En depósitos de vertiente meteorizados el grado puede invertirse; en rocas bandeadas o falladas se intercalan franjas de grado V dentro de roca de grado II; y en rocas carbonatadas el paso de suelo a roca es abrupto, sin grados intermedios. Ante esos casos es preferible cartografiar unidades de material con sus propiedades medidas antes que forzar una secuencia de grados.
 
+### Historia de las clasificaciones
+
 La necesidad de describir la roca meteorizada con fines de ingeniería surgió en las obras sobre granitos profundamente alterados. {cite:t}`moye1955`, en el proyecto hidroeléctrico de las Snowy Mountains (Australia), y {cite:t}`ruxton1957`, en Hong Kong, propusieron las primeras divisiones del perfil granítico. {cite:t}`little1969` planteó después un perfil para suelos residuales tropicales afín al de Moye, con límites entre horizontes por lo general poco claros, y {cite:t}`deere1971` lo redujeron a tres unidades principales: suelo residual, roca meteorizada y roca no meteorizada.
 
 La etapa siguiente fue la normalización y la extensión a cualquier tipo de roca, lo que llevó a preferir el término **suelo residual** sobre «suelo granítico». La comisión de cartografía geotécnica de la IAEG {cite:p}`iaeg1981`, la norma británica BS 5930 {cite:p}`bs5930_1981`, la oficina geotécnica de Hong Kong {cite:p}`gco1988` y los grupos de trabajo de la Sociedad Geológica de Londres {cite:p}`anon1990,anon1995` consolidaron y revisaron la escala de seis grados, de I (roca fresca) a VI (suelo residual). Más tarde se buscaron criterios específicos para suelos residuales que incluyeran composición mineralógica, microestructura y estructura heredada {cite:p}`wesley1997,blight1997,fookes1997`.
@@ -134,6 +138,8 @@ La etapa siguiente fue la normalización y la extensión a cualquier tipo de roc
 | 1995 | Grupo de trabajo, Sociedad Geológica | Revisión de la clasificación de rocas meteorizadas |
 | 1997 | Wesley e Irfan | Clasificación de suelos residuales por composición y estructura |
 ```
+
+### El límite entre comportamiento de suelo y de roca
 
 El perfil básico puede reducirse a cuatro elementos: horizontes móviles, roca totalmente meteorizada, roca parcialmente meteorizada y roca fresca. Lo decisivo para el ingeniero es qué controla la deformación: en la parte alta, la masa de suelo; en la baja, las discontinuidades del macizo. Entre ambas existe una zona de transición que no puede tratarse con seguridad solo como suelo ni solo como roca {cite:p}`aristizabal2011`.
 
