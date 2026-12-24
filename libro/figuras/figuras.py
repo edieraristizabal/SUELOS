@@ -156,6 +156,58 @@ def dearman_deere():
     save(fig, "dearman_deere")
 
 
+def dearman_talud():
+    """Corte de talud con los seis grados de meteorización de Dearman y su comportamiento."""
+    fig, ax = lienzo(11, 6.6); rng = np.random.default_rng(11)
+    x = np.linspace(8, 52, 200)
+    base = [4, 20, 36, 50, 64, 80, 94]
+    cols = [ROCA, "#b7b0a5", "#c8b59c", "#d6aa76", SAPR, RES]
+    kinds = ["diaclasas", "diaclasas", "nucleos", "nucleos", "estructura", "puntos"]
+    def borde(k):
+        return base[k] + 2.2 * np.sin(x / 5.5 + k * 1.3) + (k > 0) * 0
+    for k in range(6):
+        lo = borde(k) if k > 0 else np.full_like(x, base[0]); hi = borde(k + 1) if k < 5 else np.full_like(x, base[6])
+        ax.fill_between(x, lo, hi, color=cols[k], ec="none", zorder=1)
+        ax.plot(x, hi, color=INK, lw=.9, zorder=3)
+        ym = (lo.mean() + hi.mean()) / 2
+        if kinds[k] == "diaclasas":
+            for xx in np.linspace(11, 49, 7):
+                ax.plot([xx, xx + 1.5], [lo[np.abs(x - xx).argmin()] + .3, hi[np.abs(x - xx).argmin()] - .3], color=INK, lw=.6, zorder=2)
+            for f in (.35, .7):
+                ax.plot(x, lo + f * (hi - lo), color=INK, lw=.6, zorder=2)
+        elif kinds[k] == "nucleos":
+            n = 9 if k == 2 else 6
+            for _ in range(n):
+                xx = rng.uniform(11, 49); i = np.abs(x - xx).argmin(); yy = lo[i] + rng.uniform(.3, .7) * (hi[i] - lo[i])
+                a = np.linspace(0, 2 * np.pi, 8, endpoint=False) + rng.uniform(0, 1); r = (2.3 if k == 2 else 1.7) * rng.uniform(.6, 1, 8)
+                ax.add_patch(Polygon(np.c_[xx + r * np.cos(a), yy + .9 * r * np.sin(a)], fc=ROCA, ec=INK, lw=.5, zorder=2))
+        elif kinds[k] == "estructura":
+            for f in (.2, .4, .6, .8):
+                ax.plot(x, lo + f * (hi - lo), color="#8a5a3b", lw=.7, ls="--", zorder=2)
+        else:
+            for _ in range(70):
+                xx = rng.uniform(9, 51); i = np.abs(x - xx).argmin()
+                ax.plot(xx, rng.uniform(lo[i] + .5, hi[i] - .5), ".", color="#4a2a1a", ms=2, zorder=2)
+    datos = [("I", "Fresca", "Sin decoloración; martillo rebota", "Roca"),
+             ("II", "Ligeramente", "Decoloración de la roca y de las juntas", "Roca"),
+             ("III", "Moderadamente", "< 50 % descompuesto; núcleos en armazón continuo", "Roca con suelo"),
+             ("IV", "Altamente", "> 50 % descompuesto; núcleos aislados en matriz", "Suelo con bloques"),
+             ("V", "Completamente", "Todo suelo; fábrica del macizo intacta", "Suelo con fábrica"),
+             ("VI", "Suelo residual", "Fábrica destruida; suelo homogéneo", "Suelo")]
+    ax.text(30, 98.5, "Corte de talud (esquema)", ha="center", fontweight="bold")
+    ax.text(56, 98.5, "Grado", ha="left", fontweight="bold"); ax.text(66, 98.5, "Descripción", ha="left", fontweight="bold")
+    for k, (g, n, d, c) in enumerate(datos):
+        ym = (base[k] + base[k + 1]) / 2
+        ax.plot([52, 55], [ym, ym], color=INK, lw=.7)
+        ax.text(56, ym, f"{g}", ha="left", va="center", fontsize=11, fontweight="bold")
+        ax.text(60, ym + 2.3, n, ha="left", va="center", fontsize=9.5, fontweight="bold")
+        ax.text(60, ym - 2, d, ha="left", va="center", fontsize=8.3, color=GRIS)
+    ax.annotate("", xy=(5, 92), xytext=(5, 6), arrowprops=dict(arrowstyle="->", color=INK, lw=1.1))
+    ax.text(3.2, 49, "aumenta la meteorización", rotation=90, ha="center", va="center", fontsize=9, color=GRIS)
+    ax.text(30, 1, "Basado en la graduación de Dearman (1976); los límites reales son graduales e irregulares.", ha="center", fontsize=8, color=GRIS)
+    save(fig, "dearman_talud")
+
+
 def superficie_especifica():
     fig, (a, b) = plt.subplots(1, 2, figsize=(10, 3.6), gridspec_kw={"width_ratios": [1.3, 1]})
     a.axis("off"); a.set_xlim(0, 30); a.set_ylim(0, 10)
@@ -600,7 +652,7 @@ def logo():
     save(fig, "logo")
 
 
-for f in [perfil_regolito, insitu_transportado, procesos_pedogeneticos, horizontes, dearman_deere, superficie_especifica,
+for f in [dearman_talud, perfil_regolito, insitu_transportado, procesos_pedogeneticos, horizontes, dearman_deere, superficie_especifica,
           meteorizacion_fisica, eh_ph, solubilidad, goldich, rutas_arcillas, estabilidad_feldk, micas, estructuras, cic,
           carga_ph, amortiguacion, ternarios, tau, perfiles, secuencia_cenizas, serpentinizacion, catena,
           erosion_meteorizacion, produccion_suelo, carbono, logo]:

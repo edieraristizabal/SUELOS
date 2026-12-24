@@ -28,9 +28,7 @@ donde $cl$ es el clima, $o$ los organismos, $r$ el relieve, $p$ el material pare
 | Tiempo | Edad de la superficie, tasa de erosión | Superficies estables acumulan Oxisoles; laderas activas rejuvenecen |
 ```
 
-El clima no actúa de forma independiente: el suelo también modifica el clima al almacenar carbono, emitir gases de efecto invernadero y controlar el albedo y la evapotranspiración {cite:p}`certini2023`. El efecto del clima y del tiempo puede combinarse. En cronosecuencias de terrazas costeras de Costa Rica, la secuencia de Inceptisol a Oxisol avanza entre tres y cuatro veces más rápido con 4250 mm anuales que con 3200 mm, y probablemente cinco a diez veces más rápido que con 2700 mm y una estación seca marcada {cite:p}`pincus2017`.
-
-### Lectura crítica de la ecuación de estado
+El clima no actúa de forma independiente: el suelo también modifica el clima al almacenar carbono, emitir gases de efecto invernadero y controlar el albedo y la evapotranspiración {cite:p}`certini2023`. El efecto del clima y del tiempo puede combinarse.
 
 La formulación de Jenny supone factores **independientes**, cosa que rara vez se cumple: el relieve modifica el clima local, los organismos dependen del clima y del suelo, y el material parental condiciona la forma del relieve. Además, el resultado depende de la **historia**: un mismo conjunto actual de factores puede dar suelos distintos si uno de ellos cambió en el pasado. Por eso las cronosecuencias y climosecuencias deben verificarse con evidencia de que los demás factores fueron realmente constantes.
 
@@ -68,8 +66,6 @@ Los cuatro grupos no tienen la misma intensidad ni la misma velocidad. Las adici
 
 La distinción tiene consecuencias analíticas. Las pérdidas y adiciones netas se detectan con balances de masa respecto a un elemento inmóvil ({doc}`capítulo 10 <10_indices>`); las translocaciones se reconocen porque el déficit de un horizonte reaparece como exceso en otro, de modo que la integral sobre todo el perfil es cercana a cero; las transformaciones solo se ven con mineralogía y micromorfología, porque no alteran la química total.
 
-### Pedogénesis como balance
-
 El modelo de Simonson puede escribirse para cualquier constituyente $j$ de una capa como
 
 $$\Delta m_j = A_j - P_j + T_{j,\text{entra}} - T_{j,\text{sale}} + F_j$$
@@ -98,8 +94,6 @@ Como ejemplo, considérese el aluminio en un perfil con E y Bt. Si el E tiene un
 | Pedoturbación | Mezcla por fauna, raíces o arcillas | Actividad biológica | Borrado de la estructura heredada |
 ```
 
-### Cómo se reconoce cada proceso
-
 ```{table} Evidencias de campo, laboratorio y micromorfología
 :name: tab-evidencias-procesos
 
@@ -122,8 +116,6 @@ Es el proceso característico de las superficies tropicales antiguas. Los cation
 El proceso requiere tres condiciones sostenidas: un excedente de agua que mantenga baja la sílice disuelta, drenaje libre que retire los productos y una superficie lo bastante estable para que el tiempo de residencia del material sea largo. Si el drenaje se interrumpe, la sílice se acumula y predominan las esmectitas; si la erosión es rápida, el material sale del perfil con minerales primarios todavía presentes. Por eso los Ferralsoles se asocian a superficies antiguas y de bajo relieve más que a la sola temperatura actual.
 
 La estructura microgranular, o *pseudoarena*, explica una paradoja geotécnica: un suelo con más de 60 % de arcilla puede drenar como una arena porque los óxidos cementan la arcilla en agregados de décimas de milímetro. El remoldeo y la compactación destruyen parte de los agregados, por lo que la granulometría, los límites de Atterberg y la permeabilidad dependen de la preparación de la muestra y del secado previo.
-
-### Argiluviación y ferralitización no son lo mismo
 
 Un horizonte rico en arcilla puede haberla recibido por iluviación (Bt, con revestimientos en poros y agregados) o haberla formado en el sitio (arcilla residual o neoformada). La distinción requiere observar revestimientos en campo o en lámina delgada.
 
