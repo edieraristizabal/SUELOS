@@ -100,7 +100,7 @@ def insitu_transportado():
         ax.add_patch(Circle((xx, np.interp(xx, x, top) - rng.uniform(2, 10)), rng.uniform(.3, .9), fc=ROCA, ec=INK, lw=.4))
     ax.plot(x, top, color=VE, lw=2.5)
     for xx, yy, t in [(14, 72, "Suelo residual y saprolito\n(in situ)"), (20, 24, "Roca madre"),
-                      (61, 66, "Coluvión\n(transportado por gravedad)"), (87, 46, "Aluvión\n(transportado por agua)")]:
+                      (61, 66, "Depósito de vertiente\n(transportado por gravedad)"), (87, 46, "Aluvión\n(transportado por agua)")]:
         ax.text(xx, yy, t, ha="center", va="center", fontsize=9.5,
                 bbox=dict(fc="white", ec=GRIS, boxstyle="round", alpha=.92))
     flecha(ax, 61, 58, 60, 38); flecha(ax, 87, 39, 86, 21)

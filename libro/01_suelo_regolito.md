@@ -16,8 +16,8 @@ Para la **geomorfología y la geoquímica de la zona crítica**, interesa el con
 | Disciplina | Criterio que define el suelo | Base del perfil | Ejemplo que incluye |
 |---|---|---|---|
 | Pedología | Horizontes y actividad biológica | Límite inferior de la pedogénesis (solum o C) | Horizonte Bo de un Ferralsol |
-| Geotecnia | Comportamiento mecánico (disgregable) | Contacto con material con comportamiento de roca | Saprolito, coluvión, ceniza |
-| Geomorfología | Capa móvil sobre el lecho o el saprolito | Base de la capa mezclada | Manto coluvial de una ladera |
+| Geotecnia | Comportamiento mecánico (disgregable) | Contacto con material con comportamiento de roca | Saprolito, depósito de vertiente, ceniza |
+| Geomorfología | Capa móvil sobre el lecho o el saprolito | Base de la capa mezclada | Manto de depósitos de vertiente de una ladera |
 | Geoquímica | Sistema agua–mineral reactivo | Frente de meteorización | Roca oxidada a 20 m de profundidad |
 ```
 
@@ -37,7 +37,7 @@ Para el trabajo aplicado, la zona crítica ofrece un esquema de balance. En una 
 
 ## El regolito
 
-El **regolito** es todo el manto de material no consolidado o alterado que recubre la roca fresca, cualquiera que sea su origen. Incluye el suelo pedológico, el saprolito, la roca parcialmente meteorizada y los depósitos transportados (aluviales, coluviales, eólicos, volcánicos, glaciares). En el trópico húmedo puede superar el centenar de metros. En el Valle de Aburrá, los perfiles sobre granitoides alcanzan más de 50 m de suelo residual y saprolito sobre hasta 100 m de roca meteorizada y desintegrada, mientras que sobre rocas ultrabásicas y metamórficas se reportan espesores totales entre 50 y 80 m {cite:p}`aristizabal2005`.
+El **regolito** es todo el manto de material no consolidado o alterado que recubre la roca fresca, cualquiera que sea su origen. Incluye el suelo pedológico, el saprolito, la roca parcialmente meteorizada y los depósitos transportados (aluviales, de vertiente, coluviales, eólicos, volcánicos, glaciares). En el trópico húmedo puede superar el centenar de metros. En el Valle de Aburrá, los perfiles sobre granitoides alcanzan más de 50 m de suelo residual y saprolito sobre hasta 100 m de roca meteorizada y desintegrada, mientras que sobre rocas ultrabásicas y metamórficas se reportan espesores totales entre 50 y 80 m {cite:p}`aristizabal2005`.
 
 ```{figure} images/perfil_regolito.png
 :name: fig-regolito
@@ -115,8 +115,10 @@ La distinción decisiva para interpretar un perfil es si el material parental es
 :name: fig-insitu
 :width: 95%
 
-Suelos residuales en las partes altas, coluviones en el pie de ladera y aluviones en el fondo del valle.
+Suelos residuales en las partes altas, depósitos de vertiente (transportados por gravedad) en el pie de ladera y aluviones en el fondo del valle.
 ```
+
+El término **depósito de vertiente** se reserva aquí para los materiales generados por movimientos gravitacionales sobre la ladera (caídas, deslizamientos, flujos y reptación), que llegan al pie de ladera sin que el agua sea el agente principal de transporte. El término **coluvial** se usa en el sentido estricto de material removido por la erosión de la ladera, es decir, por lavado superficial, y depositado más abajo. En la bibliografía en inglés *colluvium* suele englobar ambos procesos; en este libro se separan porque sus rasgos de campo, su espesor y su comportamiento geotécnico difieren.
 
 ```{table} Suelos residuales y transportados
 :name: tab-transportados
@@ -124,7 +126,8 @@ Suelos residuales en las partes altas, coluviones en el pie de ladera y aluvione
 | Tipo | Agente | Rasgos de campo | Implicación |
 |---|---|---|---|
 | Residual | Ninguno (in situ) | Estructura heredada en profundidad; transición gradual a roca; vetas continuas | La composición refleja la roca subyacente |
-| Coluvial | Gravedad | Mezcla mal gradada, clastos angulares flotantes en matriz, líneas de piedra, contacto basal neto | Puede haber paleosuelos enterrados y superficies de debilidad |
+| Depósito de vertiente | Gravedad (caídas, deslizamientos, flujos, reptación) | Mezcla mal gradada, clastos angulares flotantes en matriz, líneas de piedra, contacto basal neto | Puede haber paleosuelos enterrados y superficies de debilidad |
+| Coluvial | Erosión en ladera (lavado superficial y escorrentía difusa) | Material más fino y mejor seleccionado que el de vertiente, estratificación difusa, espesor delgado y lenticular al pie de la ladera | Registra la erosión de los suelos de la parte alta; puede cubrir suelos enterrados |
 | Aluvial | Agua | Estratificación, selección, clastos redondeados e imbricados | Heterogeneidad lateral; niveles permeables |
 | Eólico (loess, dunas) | Viento | Muy buena selección | Aporta minerales frescos a suelos viejos |
 | Piroclástico de caída | Atmósfera | Capas que mantelan el relieve, gradación | Material parental muy reactivo, independiente del basamento |
