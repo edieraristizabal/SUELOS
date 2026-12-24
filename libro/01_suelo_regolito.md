@@ -1,5 +1,14 @@
 # Suelo y regolito
 
+El espesor y la composición del manto de meteorización no se reparten al azar sobre la Tierra: siguen la zonación climática. La figura siguiente resume esa distribución desde el desierto polar hasta el trópico húmedo y sirve de mapa mental para todo el libro.
+
+```{figure} images/web/perfil_zonas_climaticas.png
+:name: fig-zonas-climaticas
+:width: 95%
+
+Distribución del manto de meteorización según la zona climática. Arriba, curvas de precipitación (mm), evaporación, temperatura (°C) y producción de hojarasca; abajo, perfil de meteorización con su mineralogía dominante: roca fresca, poca alteración química, ilita–montmorillonita, caolinita, Fe₂O₃ + Al₂O₃ y Al₂O₃ (óxidos de hierro y aluminio, y óxido de aluminio). El espesor máximo y la alteración más profunda coinciden con el trópico húmedo; hacia los polos y los desiertos el manto es delgado y poco alterado. Figura aportada por el autor; fuente original por confirmar.
+```
+
 ## Qué es el suelo
 
 La palabra *suelo* designa objetos distintos según la disciplina, y buena parte de las confusiones en campo provienen de no declarar cuál se está usando.
